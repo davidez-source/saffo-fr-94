@@ -22,16 +22,17 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--croco);outline-offs
 .slide.qui{opacity:1;visibility:visible;transition:opacity .45s;z-index:1}
 .slide.scuro{color:#f4f0fa}
 .arte{position:absolute;inset:0;width:100%;height:100%;display:block}
-.txt{position:absolute;left:90px;top:0;width:610px;height:844px;display:flex;flex-direction:column;justify-content:center;gap:26px}
-.txt h2,.txt h1{font:400 68px/1.08 var(--gr);text-wrap:balance}
+.txt{position:absolute;left:84px;top:0;width:640px;height:844px;display:flex;flex-direction:column;justify-content:center;gap:22px;font-size:29px;line-height:1.34}
+.txt h2,.txt h1{font:400 64px/1.08 var(--gr);text-wrap:balance}
 .txt h1{font-size:92px}
 .txt h2 small{font:400 28px/1 var(--it);margin-left:16px;opacity:.75;white-space:nowrap}
 .txt p{text-wrap:pretty}
 .sotto{font:400 38px/1.3 var(--gr)}
-.greco{font:400 39px/1.58 var(--gr);margin-left:-2px;word-spacing:-3px}
+.greco{font:400 39px/1.5 var(--gr);margin-left:-2px;word-spacing:-3px}
 .greco p{white-space:nowrap}
 .trad{white-space:pre-line}
-.nota{text-wrap:balance;border-top:2px solid currentColor;padding-top:20px;font-size:30px}
+.trad{font-size:31px;line-height:1.32}
+.nota{border-top:2px solid currentColor;padding-top:18px;font-size:28px;line-height:1.32}
 .w{padding:0 2px;border-radius:5px;transition:background .2s}
 .w:hover{background:#8d7cae44}
 .w.img{text-decoration:underline;text-decoration-color:var(--segno,var(--croco));text-decoration-thickness:4px;text-underline-offset:9px}
@@ -42,40 +43,43 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--croco);outline-offs
 /* aperture delle due parti */
 .apre .txt{left:0;width:100%;align-items:center;text-align:center;gap:14px}
 .apre h2{font-size:150px}.apre .sotto{font-size:40px}
-#s-apertura1 .txt{justify-content:flex-start;padding-top:112px}
+#s-apertura1 .txt{justify-content:flex-start;padding-top:84px}
+.tesi{font-size:33px;line-height:1.36;max-width:760px}#s-apertura1 .tesi{margin-top:218px}#s-apertura2 .tesi{max-width:620px;margin-top:14px}
+.quattro{display:grid;grid-template-columns:1fr 1fr;gap:34px 40px;margin-top:10px}.quattro h3{font:400 38px/1.2 var(--gr);color:var(--viola);margin-bottom:6px}
+#s-legame .txt{width:740px}#s-tiaso .txt{width:590px}#s-coltri .txt{width:600px}#s-riti .txt{justify-content:flex-start;padding-top:28px}#s-bosco .txt{width:610px}#s-percorso strong{display:block}#s-partenza .txt{width:650px}
 #s-apertura2 .txt{left:90px;width:700px;align-items:flex-start;text-align:left}
 
 /* percorso */
-#s-percorso .txt{width:1420px;justify-content:flex-start;padding-top:70px}
-.tappe{position:absolute;left:0;top:640px;width:100%;height:180px;list-style:none;padding:0}
-.tappe li{position:absolute;width:270px;font-size:28px;line-height:1.25;text-align:center;transform:translateX(-50%);transition:opacity .5s}
+#s-percorso .txt{width:1420px;justify-content:flex-start;padding-top:56px}
+.tappe{position:absolute;left:0;top:632px;width:100%;height:180px;list-style:none;padding:0}
+.tappe li{position:absolute;width:310px;font-size:27px;line-height:1.28;text-align:center;transform:translateX(-50%);transition:opacity .5s}
 .tappe b{display:block;font:400 38px/1.2 var(--gr);margin-bottom:4px}
 #s-percorso.p1 .tappe li:not(.qui-94){opacity:.45}
 .parte{transform-box:fill-box;transform-origin:50% 100%;transition:transform .7s}
-#s-percorso.p1 .parte{transform:translateX(34px) scale(1.14)}
+#s-percorso.p1 .parte{transform:translateX(34px)}
 
 /* foglio */
 .riga{font:400 21.5px var(--gr);fill:#3a2233}.num{font:400 17px var(--it);fill:#8a7350}.int{fill:#a08a5e;fill-opacity:.75}
 .zona{opacity:0;transition:opacity .6s}.z1{fill:#6d5a96;fill-opacity:.34}.z2{fill:#e58aa4;fill-opacity:.42}
 .p1 .zona{opacity:1}
-.parti{display:grid;gap:12px;font:400 44px/1.2 var(--gr)}
+.parti{display:grid;gap:14px;font:400 40px/1.2 var(--gr)}
 .parti span{padding-left:22px;border-left:14px solid #a99bc6}.parti span+span{border-color:#e58aa4}
-.parti small{font:400 28px var(--it);opacity:.8;margin-left:10px}
-.piccola{font-size:25px;opacity:.8}
+.parti i{display:block;font:italic 400 27px/1.3 var(--it);opacity:.9}.parti small{font:400 28px var(--it);opacity:.8;margin-left:10px}
+.piccola{font-size:23px;opacity:.8}
 
 /* svolta */
-#s-svolta .txt{width:470px;left:80px;justify-content:flex-start;padding-top:150px;color:#f4f0fa}
-#s-svolta .txt.dopo{left:730px;width:800px;color:var(--notte)}
+#s-svolta .txt{width:470px;left:80px;justify-content:flex-start;padding-top:76px;color:#f4f0fa}
+#s-svolta .txt.dopo{left:710px;width:810px;color:var(--notte)}
 .verbo{font:400 78px/1.1 var(--gr)}.dopo .verbo{font-size:104px}
-.verbo+p{font-size:40px;margin-top:-14px}
+.reso{font-size:40px;line-height:1.2}
 #s-svolta .greco{font-size:34px;line-height:1.5}
 
 /* confronto */
-#s-confronto .txt{width:1420px;gap:44px}
-.voci{display:grid;grid-template-columns:340px repeat(3,1fr);gap:30px 36px;align-items:baseline}
+#s-confronto .txt{width:1430px;gap:32px}
+.voci{display:grid;grid-template-columns:340px repeat(3,1fr);gap:20px 36px;align-items:baseline}
 .voci dt,.voci dd{margin:0}.voci .chi{font-weight:700;color:var(--viola);font-size:28px}
-.voci .gr{font:400 48px/1.15 var(--gr)}.voci .gr small{display:block;font:400 26px/1.4 var(--it);color:#655a78}
-.voci .v{font-size:42px;line-height:1.15}.voci hr{grid-column:1/-1;border:0;border-top:2px solid #cdc4dc;width:100%}
+.voci .gr{font:400 44px/1.15 var(--gr)}.voci .gr small{display:block;font:400 26px/1.4 var(--it);color:#655a78}
+.voci .chi small{display:block;font-weight:400;font-size:25px;line-height:1.28;color:#4a3f60;margin-top:4px}.voci .v{font-size:38px;line-height:1.15}.voci hr{grid-column:1/-1;border:0;border-top:2px solid #cdc4dc;width:100%}
 
 /* disegni che si completano al clic */
 .boccia{transform:scale(0);transition:transform .55s cubic-bezier(.3,1.5,.5,1)}
@@ -120,12 +124,14 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--croco);outline-offs
 #note{position:absolute;z-index:6;right:24px;bottom:76px;width:640px;max-height:640px;overflow:auto;background:#fbfafd;color:var(--notte);border-radius:10px;padding:26px 30px;font-size:26px}
 #note h3{font:400 34px/1.2 var(--gr);margin-bottom:10px}#note p+p{margin-top:10px}
 
-#s-ragazza .txt,#s-saluto .txt{width:680px}
+#s-ragazza .txt{width:740px}#s-saluto .txt{width:690px}
 
 /* telefono in verticale: disegno sopra, testo sotto */
+.vert .slide .txt{width:800px!important}.vert #s-riti .txt{padding-top:44px}
+#s-svolta .dopo .reso{margin-top:12px}
 .vert .arte{height:46%}
 .vert .txt,.vert #s-percorso .txt,.vert #s-confronto .txt,.vert #s-apertura2 .txt{left:50px;width:800px;top:46%;height:auto;bottom:120px;justify-content:flex-start;padding-top:44px;gap:30px}
-.vert{font-size:40px}.vert .greco{font-size:46px}.vert .nota{text-wrap:balance;font-size:36px}.vert .txt h2{font-size:76px}.vert .txt h2 small{font-size:34px}
+.vert .txt{font-size:36px}.vert .trad{font-size:38px}.vert .tesi{font-size:40px;margin-top:0!important}.vert .quattro h3{font-size:46px}.vert .greco{font-size:46px}.vert .nota{font-size:35px}.vert .txt h2{font-size:76px}.vert .txt h2 small{font-size:34px}
 .vert #s-apertura1 .txt{padding-top:44px;align-items:flex-start;text-align:left}.vert .apre h2{font-size:130px}
 .vert .tappe{position:static;height:auto;display:grid;gap:22px}.vert .tappe li{position:static;transform:none;width:auto;text-align:left;font-size:36px}.vert .tappe b{font-size:46px}
 .vert #s-svolta{background:linear-gradient(var(--notte) 32%,var(--bg) 32%)}.vert #s-svolta .arte{top:33%;height:12%}
@@ -143,7 +149,8 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--croco);outline-offs
  @page{size:1600px 900px;margin:0}
  html,body{height:auto;overflow:visible}
  #palco{position:static;transform:none!important;height:auto;overflow:visible}
- .slide{position:relative;inset:auto;width:1600px;height:900px;opacity:1;visibility:visible;break-after:page;break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .slide{position:relative;inset:auto;width:1600px;height:900px;opacity:1;visibility:visible;break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .slide+.slide{break-before:page}
  *{transition:none!important}#filo,#note,#analisi{display:none!important}
 }
 </style>
@@ -163,63 +170,142 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--croco);outline-offs
 <script>
 // Versi e analisi: stessi dati della pagina di lettura (index.html)
 const S=[["vv. 1-2", [[["Τεθνάκην", "vB", "Infinito perfetto di θνήσκω (att. τεθνηκέναι): «essere morta», uno stato e non l’atto di morire."], ["δ’", "c", "Per δέ: particella che lega o contrappone. Qui mostra che prima c’era almeno un altro verso."], ["ἀδόλως", "a", "Avverbio: «senza inganno» (ἀ privativo + δόλος)."], ["θέλω·", "vB", "Presente, 1ª singolare: «voglio» (att. anche ἐθέλω)."]], [["ἄ", "e", "Articolo con valore di pronome (att. ἡ): «lei»."], ["με", "", "Accusativo del pronome di 1ª persona: «me», oggetto di κατελίμπανεν."], ["ψισδομένα", "ve", "Participio presente del raro ψίζομαι, «piangere» (att. ψιζομένη)."], ["κατελίμπανεν", "ve", "Imperfetto di καταλιμπάνω, corrisponde a καταλείπω: «abbandonava»."]]], "{3:Voglio} {2:francamente} {0:essere morta}:\n{4:lei} {6:piangendo} {5:mi} {7:abbandonava},", "Lo dico senza fingere: vorrei\nessere morta. Lei si separava\nda me piangendo e fra molte parole", "voglio certo essere morta;\ne tra i singhiozzi lei mi abbandonava e", "«Francamente» rende ἀδόλως, «senza inganno». «Essere morta» conserva il perfetto τεθνάκην.", "ἀδόλως: «francamente», «senza fingere», «certo». Solo il libro fa sentire l’idea di «inganno»."], ["vv. 3-5", [[["πόλλα", "", "Neutro plurale, anche avverbiale: «molte cose» oppure «molto, spesso»."], ["καὶ", "c", "«E», qui «anche»."], ["τόδ’", "", "Dimostrativo: «questo», anticipa il discorso diretto."], ["ἔειπέ", "vB", "Aoristo II di un verbo di dire, forma epica per εἶπε: «disse»."], ["[μοι·", "B", "Dativo del pronome di 1ª persona: «a me». Integrato."]], [["ᾤμ’", "a", "Esclamazione di dolore, per οἴμοι: «ahimè»."], ["ὠς", "", "Esclamativo (att. ὡς): «come»."], ["δεῖνα", "", "Neutro plurale di δεινός (att. δεινά): «cose tremende»."], ["πεπ[όνθ]αμεν,", "v", "Perfetto di πάσχω, 1ª plurale: «abbiamo sofferto, soffriamo»."]], [["Ψάπφ’,", "", "Vocativo di Ψάπφω: la poetessa si nomina per bocca della ragazza."], ["ἦ μάν", "e", "Formula asseverativa di origine omerica: «davvero»."], ["σ’", "", "Per σε: «te»."], ["ἀέκοισ’", "", "Participio/aggettivo femminile (att. ἄκουσα): «contro voglia»."], ["ἀπυλιμπάνω.", "ve", "Presente, per ἀπολιμπάνω: «ti lascio»."]]], "{0:e molte cose} (fra cui) {1:anche} {2:questo} {4:mi} {3:disse}:\n{5:Ahimè}, {6:come} (sono) {7:tremende} (le cose che) {8:soffriamo},\n{9:o Saffo}, e {10:davvero} {12:controvoglia} {11:ti} {13:lascio}.", "mi diceva anche queste: «Ah, quale pena\ntremenda noi soffriamo, o Saffo mia,\ned a lasciarti mi si spezza il cuore».", "tra molto altro mi disse:\n«Saffo, quanto soffriamo,\ndavvero contro voglia io ti lascio».", "Le parentesi rendono visibile ciò che in italiano va aggiunto. «Controvoglia» traduce ἀέκοισα senza aggiungere immagini.", "ἀέκοισα: «controvoglia» per noi, «contro voglia» per Neri; il libro cambia immagine: «mi si spezza il cuore»."], ["vv. 6-8", [[["Τὰν", "U", "Articolo con valore di pronome (att. τήν): «a lei»."], ["δ’", "c", "Per δέ: segna il cambio di interlocutrice."], ["ἔγω", "", "«Io» (att. ἐγώ), con l’accento ritratto tipico dell’eolico."], ["τάδ’", "", "Neutro plurale del dimostrativo: «queste cose»."], ["ἀμειβόμαν·", "veU", "Imperfetto medio di ἀμείβομαι (att. ἠμειβόμην): «rispondevo»."]], [["χαίροισ’", "ve", "Participio di χαίρω (att. χαίρουσα): «lieta». Per alcuni è solo un saluto, come il latino vale."], ["ἔρχεο", "ve", "Imperativo presente di ἔρχομαι: «va’»."], ["κἄμεθεν", "e", "Crasi di καὶ ἐμέθεν: «e di me»."]], [["μέμναισ’,", "ve", "Imperativo perfetto medio di μιμνήσκω: «ricordati»."], ["οἶσθα", "v", "Perfetto di οἶδα, 2ª singolare: «sai»."], ["γὰρ", "c", "«Infatti»."], ["ὤς", "c", "«Come, quanto»."], ["‹σ›ε", "", "«Te»: il sigma è restituito dagli editori."], ["πεδήπομεν·", "ve", "Imperfetto di μεθέπω (πεδά = μετά): da «seguire» a «avere a cuore»."]]], "{1:Ε} {2:io} {0:le} {4:rispondevo} {3:queste cose}:\n{5:rallegrandoti} {6:vai} e {7:di me} {8:ricordati}, {9:sai} {10:infatti} {11:come} {12:ti} {13:stavamo vicino}.", "E io le rispondevo: «Va’, sii lieta\ne ricordami sempre. Lo sai bene\nquanto t’amammo. E se non vuoi, sarò", "Ed io le rispondevo:\n«Va’ e sta’ bene, e ricordati\ndi me: ché sai quanto ci stavi a cuore.", "«Rallegrandoti» conserva il participio χαίροισα; «stavamo vicino» resta vicino al senso di «seguire» e mantiene il plurale.", "πεδήπομεν: «stavamo vicino», «t’amammo», «ci stavi a cuore». Il libro aggiunge anche «sempre»."], ["vv. 9-11", [[["αἰ", "e", "Per εἰ: «se»."], ["δὲ", "c", "«Invece, ma»."], ["μή,", "", "Negazione: «se no», cioè se non ricordi."], ["ἀλλά", "c", "«Ebbene, allora»: apre la conseguenza."], ["σ’", "", "Per σε: «ti»."], ["ἔγω", "", "«Io»."], ["θέλω", "v", "«Voglio»: lo stesso verbo del v. 1, ora rivolto alla vita."]], [["ὄμναισαι", "ve", "Infinito aoristo di ἀναμιμνήσκω (att. ἀναμνῆσαι): «ricordare»."], ["[… (.)]. [..(.)].ε̣αι", "", "Lacuna: si leggono solo le ultime lettere di una parola. Le integrazioni proposte non convincono."]], [["ὄσ[σα", "U", "«Quante cose» (ὅσα)."], ["μόλθακα]", "U", "«Tenere» (att. μαλθακά): in gran parte integrato."], ["καὶ", "c", "«E»."], ["κάλ’", "U", "«Belle»."], ["ἐπάσχομεν·", "v", "Imperfetto di πάσχω in senso positivo: «provavamo»."]]], "{0:Se} {1:invece} {2:no}, {3:ma} {5:io} {4:ti} {6:voglio} {7:ricordare}{8:…} {9:quante cose} {10:tenere} {11:e} {12:belle} {13:provavamo}.", "io sola a ricordarti, a ricordare\ngli istanti dolci e teneri goduti", "Se no, io voglio almeno\nrichiamarti alla mente …\n… e belle esperienze facevamo;", "«Provavamo» sceglie il senso positivo di πάσχω, opposto a «soffriamo» del v. 4.", "ἐπάσχομεν: «provavamo», «goduti», «facevamo esperienze». Neri lascia i puntini dove il testo manca."], ["vv. 12-14", [[["πό[λλοις", "", "Accusativo plurale eolico (att. πολλούς): «molte». Il supplemento πόλλοις γὰρ στεφάνοις è di Wilamowitz."], ["γὰρ", "c", "«Infatti»: introduce gli esempi."], ["στεφάν]οις", "", "Accusativo plurale (att. στεφάνους): «corone»."], ["ἴων", "", "Genitivo plurale di ἴον: «di viole»."]], [["καὶ", "c", "«E»."], ["βρ[όδων", "e", "Eolico per ῥόδων: «di rose». Integrazione di Schubart e Sitzler, come κροκίων."], ["κρο]κίων", "", "«Di crochi»: congettura (altri: σφακίων, «di salvie»). La congettura è di Schubart e Sitzler."], ["τ’", "c", "Per τε: «e»."], ["ὔμοι", "e", "Per ὁμοῦ: «insieme»."]], [["κά[ρᾳ", "", "Dativo di κάρα: «sul capo». Integrato. L’integrazione κάρᾳ σῷ è di Perrotta."], ["σῷ]", "B", "«Tuo», integrato."], ["πὰρ", "", "Per παρά: «presso, accanto a»."], ["ἔμοι", "", "«A me» (att. ἐμοί)."], ["π‹ε›ρεθήκα‹ο›", "vB", "Aoristo medio di περιτίθημι (att. περιέθου): «ti mettesti intorno». La forma è una correzione di Jurenka e Blass."]]], "{1:infatti} {0:molte} {2:corone} {3:di viole}\n{4:e} {5:di rose} e {6:di crochi} (zafferano) {8:insieme} {13:ponesti} {9:sul capo} {11:accanto a} {12:me},", "quando mi stavi accanto e sul tuo capo\nmettevi molti cèrcini di viole\ne rose e crochi, e intorno al collo tenero", "molti serti di viole\ne di rose, con crochi (?)\n… accanto a me tu ti cingesti", "«Zafferano» spiega «crochi». «Accanto a me» conserva πὰρ ἔμοι.", "π‹ε›ρεθήκαο: «ponesti», «mettevi», «ti cingesti». Neri segna con (?) i crochi e non ha «sul tuo capo»."], ["vv. 15-17", [[["καὶ", "c", "«E»."], ["πόλλαις", "eB", "Accusativo plurale (att. πολλάς): «molte»."], ["ὐπαθύμιδας", "B", "Ghirlande da portare al collo (att. ὑποθυμίδας)."]], [["πλέκταις", "B", "Accusativo plurale (att. πλεκτάς), da πλέκω: «intrecciate»."], ["ἀμφ’", "U", "«Intorno a»."], ["ἀπάλᾳ", "eU", "«Delicato» (att. ἁπαλῇ): parola chiave di Saffo."], ["δέρᾳ", "U", "«Collo» (att. δέρῃ)."]], [["ἀνθέων", "", "Genitivo plurale di ἄνθος (att. ἀνθῶν): «di fiori»."], ["ἠ[αρίνων]", "", "«Primaverili»: integrazione di Blass. È proposta da Blass; altri: ἔβαλες (Theander), ἐράτων (Schubart)."], ["πεποημμέναις", "ve", "Participio perfetto di ποιέω in forma eolica (att. πεποιημένας): «fatte»."]]], "{0:e} {1:molte} {2:ghirlande}\n{3:intrecciate} {4:attorno} al {5:delicato} {6:collo},\n{9:fatte} {7:di fiori} {8:primaverili}", "intrecciavi ghirlande di corolle,\ndono di primavera. Quante volte", "e pur molte ghirlande\nal tuo tenero collo\nintrecciate … fatte di fiori", "«Primaverili» accoglie l’integrazione di Blass; «delicato» rende ἀπαλός, parola cara a Saffo.", "ἠαρίνων: «primaverili», che il libro dilata in «dono di primavera»; Neri non lo integra."], ["vv. 18-20", [[["καὶ", "c", "«E»."], ["πόλλῳ", "e", "Per πολλῷ: «con molto»."], ["[ ]. μύρῳ", "", "Dativo di μύρον: «unguento»."]], [["βρενθείῳ.[ ]ρυ[..]ν", "", "βρενθεῖον è un profumo pregiato di fiori; il resto del verso è perduto."]], [["ἐξαλείψαο", "ve", "Aoristo medio di ἐξαλείφω: «ti ungesti»."], ["κα[ὶ", "c", "«E»."], ["βασ]ιληίῳ", "e", "«Regale»: un unguento pregiato, che Plinio collega ai re di Persia."]]], "{0:e} {1:con molto} {2:unguento}\n{3:profumato}\n{4:ti ungesti}, {5:e anche} con uno {6:da re},", "désti luce al tuo corpo con unguenti\nprofumati di fiori e con prezioso\nolio da re. Poi, stesa sopra morbide", "e … con unguento\nprezioso … e\ndegno di re tutta ti cospargesti,", "Tra «unguento» e «profumo» scegliamo «unguento», perché ci si ungeva. «Da re» rende βασιληίῳ alla lettera ed è chiaro anche in italiano.", "βασιληίῳ: «da re» per noi, «prezioso olio da re» per il libro, «degno di re» per Neri. Il libro aggiunge la «luce» sul corpo."], ["vv. 21-23", [[["καὶ", "c", "«E»."], ["στρώμν[αν", "eU", "Coltre, giaciglio: qui con valore di genitivo plurale."], ["ἐ]πὶ", "", "«Su»."], ["μολθάκαν", "eU", "«Morbidi» (att. μαλθακῶν)."]], [["ἀπάλαν", "eU", "Genitivo plurale (att. ἁπαλῶν): «delicate», con νεανίδων."], ["παρ.[ ]ονων", "", "Parole in gran parte perdute: non se ne ricava un senso sicuro. Secondo una ricostruzione qui c’era un richiamo a Sardi, capitale della Lidia, allora importante per Lesbo sul piano culturale e commerciale."]], [["ἐξίης", "ve", "2ª singolare di ἐξίημι: «scacciavi, appagavi»."], ["πόθο[ν", "", "«Desiderio»: la mancanza di chi è assente o non ancora raggiunto."], ["νεα]νίδων", "", "«Di fanciulle»: integrata."]]], "{0:e} {2:su} un {3:morbido} {1:letto}\n{5:…}\n{6:appagavi} {7:il desiderio}\n{4:di delicate} {8:fanciulle}", "coltri, placavi spasimi d’amore\ndi fanciulle; né nozze o sacri riti", "e su giacigli morbidi\ndi tenere …\nscacciavi il desiderio …", "«Appagavi» conserva la seconda persona di ἐξίης, riferita alla ragazza; «delicate» va con «fanciulle», come ἀπάλαν con νεανίδων. I puntini segnano ciò che è perduto.", "ἐξίης πόθον: «appagavi», «placavi spasimi d’amore», «scacciavi il desiderio»."], ["vv. 24-26", [[["κωὔτε", "", "Crasi di καὶ οὔτε: «e né»."], ["τις", "B", "«Qualche»: con la negazione, «nessuna»."], ["[γάμος.]…", "B", "«Nozze, festa nuziale»: integrazione di Bowra."], ["τι", "U", "Indefinito in un punto lacunoso."]], [["ἶρον", "U", "Eolico per ἱερόν: «rito» o «santuario»."], ["οὐδ’", "c", "Per οὐδέ: «né»."], ["ὐ[ ]", "", "Inizio di parola perduta."]], [["ἔπλετ’", "v", "Aoristo medio, 3ª singolare, di πέλω: «c’era»."], ["ὄππ[οθεν", "a", "«Da dove»."], ["ἄμ]μες", "e", "Eolico per ἡμεῖς: «noi»."], ["ἀπέσκομεν", "v", "Imperfetto iterativo di ἄπειμι: «eravamo assenti»."]]], "{0:e non} (crasi per καὶ οὔτε) {7:c’era} {1:alcuna} {2:festa nuziale}\n{5:nè} alcun {4:rito sacro}\n(nè) {8:da dove} {9:noi} {10:eravamo assenti}", "c’erano, ove non fossimo anche noi.", "e non c’era … né tempio\nalcuno, né …\nda dove noi restassimo lontani,", "La serie di negazioni resta come nel greco, con «nozze» integrato.", "γάμος: «festa nuziale» per noi, «nozze» per il libro; in Neri è lacuna."], ["vv. 27-29", [[["οὐκ", "", "Negazione: «non»."], ["ἄλσος.[…", "", "«Bosco sacro»: una delle poche parole sicure."], ["χ]όρος", "", "«Danza, coro»: integrazione di Lobel e Page."]], [["… [κροτάλων]", "", "«Dei crotali», strumenti a percussione: integrazione di Theander."], ["ψόφος", "", "«Strepito, suono»."]], [["]…οιδιαι", "", "Lettere finali di una parola perduta."]]], "{0:non} {1:bosco sacro}... non {2:danza}\n...{4:lo strepito} {3:dei crotali}\n....", "Non c’era bosco sacro o danza, in cui\nnon si udisse lo strepito dei cròtali\n…", "non boschetto …\n… suono …\n…", "I puntini lasciano vedere le lacune invece di riempirle.", "κροτάλων: presente nella nostra e nel libro; Neri lascia solo «suono»."]];
-// ---------- Disegni ----------
-// Figure di profilo, come nella ceramica greca arcaica: incarnato chiaro, occhio a mandorla, vesti a campiture piatte.
+// ---------- Figure ----------
+// Proporzioni naturali (circa 7 teste e mezza), panneggio a pieghe, volti di profilo. Unità: figura in piedi alta 600.
 const PAL={
- notte:{contorno:'#4a3a70',pelle:'#cfc6e0',linea:'#2b2042',labbra:'#a99bc6'},
- luce:{pelle:'#fbeee2',linea:'#3a2233',labbra:'#ad3660'}};
+ notte:{pelle:'#cdc3e0',pelleO:'#a596c6',linea:'#2b2042',labbra:'#9484b8',labbra2:'#a596c6',gota:'gotaN',bianco:'#eeebf3',oro:'#a99bc6'},
+ luce:{pelle:'#f4d3bc',pelleO:'#dfae93',linea:'#3b2230',labbra:'#b5485c',labbra2:'#cb6673',gota:'gotaL',bianco:'#fffaf4'}};
 const VESTI={
- saffoN:{veste:'#6d5a96',ombra:'#5b4982',bordo:'#a99bc6',capelli:'#3b2d59',benda:'#8c7ab4'},
- lei_N:{veste:'#9c8dbd',ombra:'#8878ad',bordo:'#d5cce6',capelli:'#3b2d59',benda:'#d5cce6'},
- saffo:{veste:'#4f3878',ombra:'#3e2b62',bordo:'#e3a21f',capelli:'#3a2233',benda:'#e3a21f'},
- lei:{veste:'#ad3660',ombra:'#93294f',bordo:'#f6d9a0',capelli:'#5b2f2a',benda:'#fbf4ea'},
- a:{veste:'#3f6b4a',ombra:'#335a3d',bordo:'#f0c45f',capelli:'#3a2233',benda:'#f0c45f'},
- b:{veste:'#d9822b',ombra:'#c26f1d',bordo:'#fbeee2',capelli:'#5b2f2a',benda:'#fbeee2'},
- c:{veste:'#3f6d94',ombra:'#335c80',bordo:'#fbeee2',capelli:'#3a2233',benda:'#ad3660'},
- d:{veste:'#8a6fd0',ombra:'#755ab9',bordo:'#f0c45f',capelli:'#5b2f2a',benda:'#fbeee2'}};
+ saffoN:{veste:'#7663a3',ombra:'#5f4d8a',chiaro:'#8a78b5',manto:'#54437d',mantoO:'#43346a',bordo:'#a99bc6',capelli:'#33264f',ciocca:'#5a4a80',benda:'#a99bc6'},
+ lei_N:{veste:'#a89ac9',ombra:'#8b7bb1',chiaro:'#bcb0d8',bordo:'#ded6ec',capelli:'#3f3163',ciocca:'#6a5a94',benda:'#ded6ec'},
+ saffo:{veste:'#8468b8',ombra:'#6a4f9c',chiaro:'#9a80ca',manto:'#4f3878',mantoO:'#3c2a60',bordo:'#e3a21f',capelli:'#2e1f33',ciocca:'#5b4560',benda:'#e3a21f'},
+ lei:{veste:'#c04a72',ombra:'#9c3258',chiaro:'#d0668a',bordo:'#f6d9a0',capelli:'#6b3a2a',ciocca:'#95583f',benda:'#fbf4ea'},
+ a:{veste:'#5b8a63',ombra:'#416d4b',chiaro:'#74a07a',bordo:'#f0c45f',capelli:'#3a2430',ciocca:'#654653',benda:'#f0c45f'},
+ b:{veste:'#e09a48',ombra:'#c07a28',chiaro:'#ecb36c',bordo:'#fbeee2',capelli:'#7a4a2c',ciocca:'#a56d45',benda:'#fbeee2'},
+ c:{veste:'#5b8bb3',ombra:'#416e95',chiaro:'#76a2c6',bordo:'#fbeee2',capelli:'#3a2430',ciocca:'#654653',benda:'#c04a72'},
+ d:{veste:'#a28bdc',ombra:'#8269c0',chiaro:'#b8a5e8',bordo:'#f0c45f',capelli:'#6b3a2a',ciocca:'#95583f',benda:'#fbeee2'}};
+const SFUMATURE='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>'+[['gotaL','#e58f82',.5],['gotaN','#9484b8',.55]].map(([i,c,o])=>`<radialGradient id="${i}"><stop offset="0" stop-color="${c}" stop-opacity="${o}"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>`).join('')+'</defs></svg>';
 const mix=(k,l)=>({...PAL[l],...VESTI[k]});
-// Testa di profilo verso destra: centro (0,0), mento a y=49, sommità a y=-54.
-function testa(p,{chioma='raccolta',occhio='aperto',fine=false}={}){
- const l=p.linea;let h='';
- const trecce=chioma=='lunga';
- if(trecce)h+=`<path d="M-30-22C-50-4-48 26-50 56C-52 88-60 112-54 144C-46 152-38 146-32 150C-26 142-18 148-14 138C-20 104-10 76-12 44L-2 6Z" fill="${p.capelli}"/>`
-  +`<path d="M-38 10C-40 50-46 90-44 146M-28 14C-28 56-34 96-32 148M-18 18C-16 60-24 100-22 143" fill="none" stroke="${p.pelle}" stroke-opacity=".28" stroke-width="1.6"/>`;
- h+=`<path d="M10-44C24-41 30-31 31.5-21C32-15 33.5-10 36-4C38.5 2 42 7 43.5 10.5C44.5 14 41 16 36 16.3C35.2 18.4 36.4 20 37.8 21.8C39.4 24 38 25.6 34.4 26C37.4 27 38 29.4 36 31.4C34 33.2 34 35 35 37.6C36.6 43 32.6 48.6 26 49.4C17 50.4 8 46 1 39.5C-1.4 48-1 60 3 74L-31 78C-27 58-27 42-29 26L-32-20Z" fill="${p.pelle}"/>`;
- h+=`<path d="M34.4 26C31.6 26.6 29.4 26.2 27.2 25C30 22.4 33.6 21.4 37.8 21.8C39.4 24 38 25.6 34.4 26C37.4 27 38 29.4 36 31.4C32.6 32 29.6 29.4 27.2 25Z" fill="${p.labbra}"/>`;
- if(occhio=='aperto')h+=`<path d="M11.5-5C16-11.4 24.6-11.4 29.4-5.4C24.4-1.4 16.6-1 11.5-5Z" fill="#fff" stroke="${l}" stroke-width="1.7" stroke-linejoin="round"/><circle cx="22" cy="-6" r="3.7" fill="${l}"/>`;
- else h+=`<path d="M11.5-6.4C16-1.4 24-1.2 29.4-5" fill="none" stroke="${l}" stroke-width="2" stroke-linecap="round"/>`+(fine?`<path d="M14.6-3.6l-2 3M19-1.9l-1 3.6M23.6-1.9l.6 3.6" stroke="${l}" stroke-width="1.3" stroke-linecap="round"/>`:'');
- h+=`<path d="M9.5-14.4C16-20.6 25-20 30.4-14.6" fill="none" stroke="${l}" stroke-width="2.2" stroke-linecap="round"/>`;
- h+=`<path d="M36 16.3C33.6 16.6 32 15.4 32 13.4" fill="none" stroke="${l}" stroke-opacity=".55" stroke-width="1.3" stroke-linecap="round"/>`;
- if(chioma=='sakkos'){
-  h+=`<path d="M22-41C10-52-12-58-30-48C-48-38-50-16-44 0C-42 14-32 30-20 28C-10 26-9 14-8 6C-2-2 6-8 10-16C13-24 17-34 22-41Z" fill="${p.capelli}"/>`;
-  h+=`<path d="M4-51C-10-56-26-52-36-42C-50-28-52-8-46 6C-44 22-34 34-22 30C-14 27-13 18-13 9C-10-10-2-32 4-51Z" fill="${p.benda}"/>`;
-  h+=`<path d="M-10-51C-24-34-32-8-30 29M-24-48C-38-30-44-6-41 18" fill="none" stroke="${l}" stroke-opacity=".5" stroke-width="1.6"/><path d="M4-51C-2-32-10-10-13 9" fill="none" stroke="${l}" stroke-width="2"/>`;
- }else{
-  h+=`<path d="M22-41C10-54-14-59-31-48C-49-36-50-12-42 4C-38 14-30 24-22 24C-12 24-9 14-8 6C-2-2 6-8 10-16C13-24 17-34 22-41Z" fill="${p.capelli}"/>`;
-  if(chioma=='raccolta')h+=`<path d="M-34 2C-50-2-62 8-58 22C-54 34-36 36-28 24Z" fill="${p.capelli}"/>`;
-  h+=`<path d="M17-32C4-44-22-46-44-24" fill="none" stroke="${p.benda}" stroke-width="5"/>`;
-  h+=`<path d="M14-26C2-34-16-34-34-18M11-19C0-25-14-24-28-10" fill="none" stroke="${p.pelle}" stroke-opacity=".3" stroke-width="1.5"/>`;
- }
- h+=`<path d="M-6 0C-1-5 5-2 4 4C3 9-1 10-3 13C-6 12-8 5-6 0Z" fill="${p.pelle}" stroke="${l}" stroke-opacity=".6" stroke-width="1.3"/><circle cx="-1" cy="18" r="3.2" fill="${p.bordo}"/>`;
+const N1=v=>+v.toFixed(1);
+// curva morbida che passa per tutti i punti
+function liscia(P,chiusa,k=1){const n=P.length,q=i=>chiusa?P[(i+n)%n]:P[Math.max(0,Math.min(n-1,i))];let d=`M${N1(P[0][0])} ${N1(P[0][1])}`;
+ for(let i=0;i<(chiusa?n:n-1);i++){const a=q(i-1),b=q(i),c=q(i+1),e=q(i+2);d+=`C${N1(b[0]+(c[0]-a[0])/6*k)} ${N1(b[1]+(c[1]-a[1])/6*k)} ${N1(c[0]-(e[0]-b[0])/6*k)} ${N1(c[1]-(e[1]-b[1])/6*k)} ${N1(c[0])} ${N1(c[1])}`}
+ return d+(chiusa?'Z':'')}
+// arto affusolato: tre punti (attacco, giuntura, estremità) e profilo di spessore
+function arto(A,B,C,prof,pieno='',ombra='',lato=1){const pt=[],L=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t],r=.2,B1=L(B,A,r),B2=L(B,C,r);
+ for(let i=0;i<=8;i++)pt.push([...L(A,B1,i/8),i/8*.42]);for(let i=1;i<6;i++){const t=i/6;pt.push([...L(L(B1,B,t),L(B,B2,t),t),.42+t*.13])}for(let i=0;i<=9;i++)pt.push([...L(B2,C,i/9),.55+i/9*.45]);
+ const w=t=>{for(let i=1;i<prof.length;i++)if(t<=prof[i][0]){const[a,x]=prof[i-1],[b,y]=prof[i],u=(t-a)/(b-a);return x+(y-x)*(u*u*(3-2*u))}return prof[prof.length-1][1]};
+ const nor=pt.map((p,i)=>{const a=pt[Math.max(0,i-1)],b=pt[Math.min(pt.length-1,i+1)],h=Math.hypot(b[0]-a[0],b[1]-a[1])||1;return[-(b[1]-a[1])/h,(b[0]-a[0])/h]});
+ const S=(k0,k1)=>{const l=pt.map((p,i)=>[p[0]+nor[i][0]*w(p[2])*k0,p[1]+nor[i][1]*w(p[2])*k0]),m=pt.map((p,i)=>[p[0]+nor[i][0]*w(p[2])*k1,p[1]+nor[i][1]*w(p[2])*k1]).reverse();return liscia([...l,...m],true,.9)};
+ return `<path d="${S(1,-1)}" fill="${pieno}"/>`+(ombra?`<path d="${S(lato,lato*.35)}" fill="${ombra}" opacity=".6"/>`:'')}
+const DITA={
+ tesa:[[[23,-5],[36,-7.5],[48,-6]],[[24.5,-1.5],[39,-2.5],[52,0]],[[23.5,2.2],[37,3],[48,6]],[[21,5.6],[31,8],[39,11]],[[5,-5],[15,-12.5],[27,-15]]],
+ molle:[[[23,-5],[36,-4.5],[46,1]],[[24.5,-1.5],[38,1],[47,8.5]],[[23.5,2.2],[35,6.5],[42,14]],[[21,5.6],[29,11],[34,17.5]],[[5,-5],[17,-10.5],[28,-8]]],
+ presa:[[[23,-5],[34,-5.5],[31,4]],[[24.5,-1.5],[35.5,0],[31,8.5]],[[23.5,2.2],[33.5,5],[28,12]],[[21,5.6],[29,9.5],[24,15]],[[5,-5],[18,-10.5],[29,-3.5]]],
+ unita:[[[23,-4.6],[36,-5.6],[49,-4.6]],[[24.5,-1.4],[39,-1.6],[53,-.6]],[[23.5,1.9],[38,2.4],[50,3.4]],[[21,5],[32,6],[41,7]],[[5,-5],[14,-11.5],[24,-12.5]]]};
+const mano=(x,y,a,p,posa='tesa',s=1,flip=1)=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s} ${s*flip})"><path d="M-3-5.6C6-7.5 13-9.4 23-8.400C27.5-4 27.5 4 21 8.700C13 9.6 5 7.2-3 5.600Z" fill="${p.pelle}"/>${DITA[posa].map(([A,B,C],i)=>`<g stroke="${p.pelleO}" stroke-width=".9" stroke-opacity=".6">${arto(A,B,C,[[0,i==4?4.2:3.5],[.5,i==4?3.6:3.1],[1,i==4?2.6:2.3]],p.pelle)}</g><circle cx="${C[0]}" cy="${C[1]}" r="${i==4?2.7:2.4}" fill="${p.pelle}"/>`).join('')}<path d="M-3-5.200C5-7 12-8.9 20-8L21 8C13 8.9 5 6.8-3 5.200Z" fill="${p.pelle}"/><path d="M-2 5.300C6 7 13 9 21 8.300L20.5 5.500C13 6.5 6 5-2 3.500Z" fill="${p.pelleO}" opacity=".5"/></g>`;
+const BR=[[0,11.5],[.2,11.6],[.42,8.8],[.62,9.6],[1,5.7]];
+// braccio con mano; m = {posa, ang, manica}
+function braccio(p,A,B,C,m={}){const g=m.ang??Math.atan2(C[1]-B[1],C[0]-B[0])*180/Math.PI;let h=arto(A,B,C,BR,p.pelle,p.pelleO,m.lato??1);if(m.posa!==null)h+=mano(C[0],C[1],g,p,m.posa||'tesa',m.s||.98,m.flip||1);
+ if(m.manica!==0){const u=m.manica||.52,D=[A[0]+(B[0]-A[0])*u,A[1]+(B[1]-A[1])*u],L=Math.hypot(B[0]-A[0],B[1]-A[1]),n=[-(B[1]-A[1])/L,(B[0]-A[0])/L],d=[(B[0]-A[0])/L,(B[1]-A[1])/L],P=(o,k,j)=>[o[0]+n[0]*k+d[0]*j,o[1]+n[1]*k+d[1]*j];
+  const S=[P(A,-13,-10),P(A,-17,8),P(D,-16,-6),P(D,-17,4),P(D,-6,9),P(D,5,3),P(D,17,8),P(D,18,-6),P(A,17,6),P(A,12,-11)];
+  h+=`<path d="${liscia(S,true)}" fill="${p.veste}"/><path d="${liscia([P(A,3,-4),P(A,7,20),P(D,5,3)])}M${P(A,-7,2).map(N1)}L${P(D,-7,8).map(N1)}M${P(A,12,8).map(N1)}L${P(D,13,5).map(N1)}" fill="none" stroke="${p.ombra}" stroke-width="2.6" stroke-linecap="round"/><path d="${liscia([P(D,-17,4),P(D,-6,9),P(D,5,3),P(D,17,8)])}" fill="none" stroke="${p.bordo}" stroke-width="3.4" stroke-linecap="round"/>`}
  return h}
-const greca=(x,y,w,n,c,s=2)=>{let d='',u=w/n;for(let i=0;i<n;i++)d+=`M${x+i*u} ${y+u*.8}v${-u*.8}h${u*.75}v${u*.55}h${-u*.38}v${-u*.25}`;return `<path d="${d}" fill="none" stroke="${c}" stroke-width="${s}"/>`};
-const braccio=(d,p,w=19)=>`${p.contorno?`<path d="${d}" fill="none" stroke="${p.contorno}" stroke-width="${w+5}" stroke-linecap="round" stroke-linejoin="round"/>`:''}<path d="${d}" fill="none" stroke="${p.pelle}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
-// Figura in piedi, piedi a y=0, testa a y=-545, verso destra.
-function figura(p,{passo=0,dietro='',davanti='',capo={},girata=false,china=0}={}){
- let h='';h+=dietro;
- h+=`<path d="M-26-14c-4 8-2 14 4 14h40c4-4 0-8-8-10l-12-8zM${22+passo*.5}-14c-4 8-2 14 4 14h42c4-4 0-8-8-10l-14-8z" fill="${p.pelle}"/>`;
- h+=`<path d="M-37-466C-18-478 6-478 24-466C41-448 47-414 43-380C39-350 38-326 41-300C54-200 ${58+passo*.6}-104 ${64+passo}-12L${-66-passo*.5}-10C-64-110-58-214-47-300C-45-336-54-404-37-466Z" fill="${p.veste}"/>`;
- h+=`<path d="M-30-296C-36-200-42-110-44-11M-10-296C-12-200-14-110-14-11M12-296C16-200 ${20+passo*.3}-110 ${22+passo*.4}-12M30-296C38-200 ${42+passo*.5}-110 ${46+passo*.7}-12" fill="none" stroke="${p.ombra}" stroke-width="5"/>`;
- h+=`<path d="M${-66-passo*.5}-34L${63+passo}-36L${64+passo}-12L${-66-passo*.5}-10Z" fill="${p.bordo}"/>`;
- h+=`<path d="M${-58-passo*.5}-23H${57+passo}" stroke="${p.veste}" stroke-width="6" stroke-dasharray="9 9"/>`;
- h+=`<path d="M-37-466C-18-478 6-478 24-466C41-448 47-414 44-380C41-344 44-316 50-290C20-280-24-280-56-288C-48-324-54-404-37-466Z" fill="${p.ombra}"/>`;
- h+=`<path d="M50-290C20-280-24-280-56-288L-53-303C-24-296 18-296 47-305Z" fill="${p.bordo}"/>`;
- h+=`<path d="M-43-372C-14-364 18-364 43-374" fill="none" stroke="${p.bordo}" stroke-width="7"/>`;
- h+=`<g transform="translate(-4 -545) ${girata?'scale(-1 1)':''} rotate(${china} -10 60)">${testa(p,capo)}</g>`;
- h+=`<path d="M-36-466C-18-458 6-458 23-466L20-474C6-468-18-468-33-474Z" fill="${p.bordo}"/>`;
+// Testa di profilo verso destra: centro (0,0), mento a y=48, sommità a y=-55. chioma: 'raccolta' | 'lunga'
+function testa(p,{chioma='raccolta',occhio='aperto',sorriso=0,collo=1,benda=1,sopra='',china=0}={}){
+ const l=p.linea;let h='';
+ if(chioma=='lunga')h+=`<g transform="rotate(${-china*.85} -24 6)"><path d="${liscia([[-20,-30],[-44,-14],[-52,14],[-50,42],[-58,72],[-56,104],[-66,136],[-58,170],[-62,196],[-46,186],[-34,196],[-30,170],[-18,146],[-22,112],[-14,84],[-18,56],[-8,30]],true)}" fill="${p.capelli}"/><path d="${liscia([[-40,4],[-42,44],[-48,84],[-48,124],[-52,176]])}${liscia([[-30,20],[-32,60],[-38,100],[-36,146],[-42,182]])}${liscia([[-20,30],[-24,70],[-26,110],[-26,150]])}" fill="none" stroke="${p.ciocca}" stroke-width="2.4" stroke-linecap="round"/></g>`;
+ if(collo)h+=`<path d="M13 40C8 50 5 62 8 78C10 88-20 94-34 86C-25 72-23 48-26 16Z" fill="${p.pelle}"/><path d="M12 41C7.5 50 4.8 58 5.4 67C1 60-5 50-10 32C-3 37 5 41 12 41Z" fill="${p.pelleO}" opacity=".6"/>`;
+ h+=`<path d="M12-42C23-41 29.5-33 30.6-23C31.2-18 32-15 31.6-11.500C31.3-8.5 30-6.8 30.6-4.200C32.2 1.8 37 6 40.4 11C41.6 13.4 39.6 15.7 36 16C34 16.2 33 17.2 33.5 18.800C34.2 20.2 36 21 36.3 22.800C36.5 24.3 35.3 25 34 25.500C35.5 26.2 36 27.7 35.3 29.200C34.5 31 32 31.6 31.7 33.600C31.5 35.8 33.5 38 33 41.500C32.2 46 27.6 48.6 22.5 48.300C15 47.6 6 42 0 33C-6 26-10 14-10 4L-22-30Z" fill="${p.pelle}"/>`;
+ h+=`<path d="M33 41.500C32.2 46 27.6 48.6 22.5 48.300C15 47.6 6 42 0 33C-3 29-6 23-8 17C-2 27 8 37 19 41C25 43 30 43 33 41.500Z" fill="${p.pelleO}" opacity=".55"/><ellipse cx="16.5" cy="14.5" rx="13" ry="10" fill="url(#${p.gota})"/>`;
+ // labbra
+ const u=sorriso?-1.6:0;
+ h+=`<path d="M25.5 ${25+u}C28.5 23.6 32 21.2 36.3 22.800C36.5 24.3 35.3 25 34 25.500C31 25.7 28 25.8 25.5 ${25+u}Z" fill="${p.labbra}"/><path d="M25.5 ${25+u}C28 25.9 31 25.8 34 25.500C35.5 26.2 36 27.7 35.3 29.200C34.5 30.7 32.6 31 31.3 30.600C28.6 29.6 27 27.4 25.5 ${25+u}Z" fill="${p.labbra2}"/>`;
+ // naso
+ h+=`<path d="M33.6 9.500C30.6 9.2 29 11.2 29.3 13.400C29.6 15.2 31.2 16 33 15.6" fill="none" stroke="${p.pelleO}" stroke-width="1.3" stroke-linecap="round"/><path d="M33.5 15C34.5 13.8 36.2 13.8 37 14.8" fill="none" stroke="${l}" stroke-opacity=".6" stroke-width="1.2" stroke-linecap="round"/>`;
+ // occhio di profilo
+ if(occhio=='aperto')h+=`<path d="M26.6-7.600C28-5 27.7-1.6 25.8.6C22 .9 18-.2 15-2.600C18-6.6 22-8.6 26.6-7.600Z" fill="${p.bianco}"/><path d="M26.6-7.600C28-5 27.7-1.6 25.8.6C23.6 0 22.7-1.8 22.8-4C22.9-6 24.2-7.6 26.6-7.600Z" fill="${l}"/><circle cx="25.6" cy="-5" r=".9" fill="#fff"/><path d="M29.8-10.200C28.4-8.6 27.6-8 26.4-8.100C21.6-9 17.2-6.4 13.6-2.200C17.6-4.8 21.8-6.8 26.8-6.300C28.2-6.4 29.2-8 29.8-10.200Z" fill="${l}"/><path d="M26.2-11.600C21.6-12.6 17.4-10.4 14.4-6.8" fill="none" stroke="${p.pelleO}" stroke-width="1.2" stroke-linecap="round"/><path d="M25.6 1.200C22.6 1.7 19.6 1 17 -.6" fill="none" stroke="${l}" stroke-opacity=".5" stroke-width=".9" stroke-linecap="round"/>`;
+ else h+=`<path d="M27.8-6C24-9.6 18-8.2 14.6-3C18 .4 24 1.2 27.6-2Z" fill="${p.pelleO}" opacity=".55"/><path d="M14.2-3C18 .6 23.6 1.3 27.4-1.600L30.4 1.400C28.8 1.2 27.8 .8 27 .2C26.8 1.4 27.4 2.6 28 3.400C26.4 2.8 25.4 1.8 24.8 .9C24.2 1.9 24.4 2.9 24.7 3.700C23.4 3 22.7 2 22.3 1C18.6 1 16-.4 14.2-3Z" fill="${l}"/>`;
+ h+=`<path d="M30.6-14.600C25-18.8 17-18.6 10.6-13C16.6-16 23.6-16.4 29.8-13Z" fill="${p.capelli}"/>`;
+ // orecchio e capelli
+ h+=`<path d="M-7-7C-3.5-11 3-9 3.2-3C3.4 1.6 .6 4 .2 8C-.2 11.6-3.6 12.6-5.6 10C-8 6-9-3-7-7Z" fill="${p.pelle}"/><path d="M-4.6-5C-2-7.4 1-5.6 .8-2.400C.6 .8-2 2-2.2 5.4" fill="none" stroke="${p.pelleO}" stroke-width="1.4" stroke-linecap="round"/><path d="M-1.6 11.500v4" stroke="${p.oro||'#d9961a'}" stroke-width="1.2"/><circle cx="-1.6" cy="18" r="2.6" fill="${p.oro||'#d9961a'}"/>`;
+ h+=`<path d="${liscia([[27,-37],[18,-49],[2,-56],[-18,-55],[-36,-45],[-47,-28],[-49,-8],[-44,10],[-34,22],[-22,24],[-13,15],[-9,3],[-9,-7],[-2,-11],[5,-13],[11,-21],[19,-29]],true)}" fill="${p.capelli}"/>`;
+ h+=`<path d="${liscia([[24,-37],[10,-37],[0,-27],[-6,-13]])}${liscia([[20,-43],[2,-45],[-12,-33],[-16,-14],[-14,6]])}${liscia([[8,-51],[-12,-49],[-27,-34],[-30,-12],[-25,10]])}${liscia([[-14,-52],[-32,-40],[-41,-20],[-38,4]])}" fill="none" stroke="${p.ciocca}" stroke-width="1.9" stroke-linecap="round"/>`;
+ if(chioma=='lunga')h+=`<g transform="rotate(${-china*.85} -24 6)"><path d="${liscia([[-12,12],[-17,28],[-21,48],[-24,70],[-31,96],[-46,100],[-50,60],[-46,16],[-30,6]],true)}" fill="${p.capelli}"/><path d="${liscia([[-20,20],[-26,48],[-31,82]])}${liscia([[-32,18],[-37,50],[-40,90]])}" fill="none" stroke="${p.ciocca}" stroke-width="2.2" stroke-linecap="round"/></g>`;
+ if(chioma=='raccolta')h+=`<path d="${liscia([[-34,-2],[-46,-6],[-60,2],[-65,16],[-59,30],[-45,35],[-32,28],[-26,14]],true)}" fill="${p.capelli}"/><path d="${liscia([[-34,4],[-46,2],[-56,12],[-52,24],[-42,26]])}${liscia([[-32,14],[-42,10],[-47,17]])}" fill="none" stroke="${p.ciocca}" stroke-width="1.9" stroke-linecap="round"/><path d="${liscia([[-20,22],[-24,34],[-18,42],[-22,52]])}" fill="none" stroke="${p.capelli}" stroke-width="2.2" stroke-linecap="round"/>`;
+ if(benda)h+=`<path d="${liscia([[21,-41],[4,-41],[-16,-34],[-34,-18],[-43,2]])}" fill="none" stroke="${p.benda}" stroke-width="4.2" stroke-linecap="round"/>`+(benda>1?`<path d="${liscia([[8,-52],[-14,-48],[-33,-34],[-46,-14]])}" fill="none" stroke="${p.benda}" stroke-width="3.6" stroke-linecap="round"/>`:'');
+ h+=`<path d="${liscia([[7,-14],[8,-6],[5,2],[7,9]])}" fill="none" stroke="${p.capelli}" stroke-width="1.5" stroke-linecap="round"/>`;
+ return h+sopra}
+const lerp=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t];
+// pieghe affusolate dalla cintura all'orlo
+const pieghe=(A,B,C,D,n,col,curva=0,w=.34)=>{let h='';for(let i=0;i<n;i++){const t=(i+.5)/n,a=lerp(A,B,t),c=lerp(C,D,t),lw=Math.hypot(D[0]-C[0],D[1]-C[1])/n*w,k=curva*(t-.5)*2,my=(a[1]+c[1])/2;h+=`M${N1(a[0])} ${N1(a[1])}C${N1(a[0]+k*.5)} ${N1(a[1]+(my-a[1])*.8)} ${N1(c[0]-lw+k*.4)} ${N1(my+(c[1]-my)*.4)} ${N1(c[0]-lw)} ${N1(c[1])}L${N1(c[0]+lw)} ${N1(c[1])}C${N1(c[0]+lw+k*.2)} ${N1(my+(c[1]-my)*.4)} ${N1(a[0]+3+k*.5)} ${N1(a[1]+(my-a[1])*.8)} ${N1(a[0]+2)} ${N1(a[1])}Z`}return `<path d="${h}" fill="${col}"/>`};
+const orlo=(C,D,n,prof=7)=>{const P=[];for(let i=0;i<=n*2;i++){const q=lerp(C,D,i/(n*2));P.push([q[0],q[1]+(i%2?prof*(.5+.5*((i*7)%5)/4):0)])}return P};
+const piede=(x,y,p)=>`<path d="M${x-16} ${y-16}C${x-4} ${y-20} ${x+8} ${y-14} ${x+20} ${y-9}C${x+30} ${y-6} ${x+39} ${y-6} ${x+41} ${y-2}C${x+41} ${y+1} ${x+38} ${y+2} ${x+34} ${y+2}H${x-18}Z" fill="${p.pelle}"/><path d="M${x+33} ${y-6}l1 4M${x+28} ${y-7}l1 5" stroke="${p.pelleO}" stroke-width="1.2"/><path d="M${x-20} ${y+3}H${x+40}" stroke="${p.manto||p.ombra}" stroke-width="4" stroke-linecap="round"/><path d="M${x+8} ${y+1}C${x+10} ${y-8} ${x+16} ${y-12} ${x+22} ${y-8}" fill="none" stroke="${p.manto||p.ombra}" stroke-width="2.6"/>`;
+// Figura in piedi di tre quarti, verso destra, piedi a y=0. passo 0..1, manto, testa: opzioni di testa(), china: gradi
+function figura(p,{passo=0,dietro='',davanti='',capo={},girata=false,china=0,manto=0,ciocche=0}={}){
+ const k=passo,H1=[-64-k*42,-13],H2=[58+k*48,-11],g=k*14;let h=dietro;
+ h+=piede(-30-k*46,-2+k*1,p)+piede(26+k*44,0,p);
+ const dorso=[[-24,-487],[-42,-482],[-54,-464],[-54,-432],[-46,-400],[-37,-374],[-42,-346],[-55,-312],[-58,-262],[-56-k*8,-190],[-56-k*24,-100],H1],fronte=[H2,[52+k*40,-84],[50+k*30,-150],[52+k*22,-196],[51+k*8,-250],[46,-302],[40,-340],[33,-374],[40,-398],[51,-428],[48,-452],[38,-474],[24,-484]];
+ const sotto=orlo(H1,H2,6,4).slice(1,-1);
+ h+=`<path d="${liscia([...dorso,...sotto,...fronte],true,.95)}" fill="${p.veste}"/>`;
+ h+=pieghe([-36,-352],[36,-356],[H1[0]+8,H1[1]-1],[H2[0]-8,H2[1]-1],7,p.ombra,10+g,.3)+pieghe([-20,-330],[42,-340],[H1[0]+26,H1[1]-3],[H2[0]+4,H2[1]-3],6,p.chiaro,10+g,.12);
+ h+=`<path d="${liscia(orlo(H1,H2,6,4))}" fill="none" stroke="${p.bordo}" stroke-width="5" stroke-linejoin="round"/>`;
+ // sbuffo sopra la cintura
+ h+=`<path d="${liscia([[-50,-462],[-53,-430],[-47,-398],[-41,-368],[-46,-350],[-34,-340],[-20,-348],[-6,-338],[10,-347],[24,-340],[38,-350],[36,-372],[42,-398],[52,-428],[48,-454],[36,-476],[0,-470],[-36,-482]],true)}" fill="${p.veste}"/>`;
+ h+=`<path d="${liscia([[-41,-368],[-46,-350],[-34,-340],[-20,-348],[-6,-338],[10,-347],[24,-340],[38,-350],[36,-368],[22,-360],[8,-364],[-8,-358],[-24,-364]],true)}" fill="${p.ombra}"/>`;
+ h+=pieghe([-34,-474],[30,-470],[-38,-368],[34,-370],6,p.ombra,-6,.16)+`<path d="${liscia([[14,-416],[30,-404],[48,-416]])}${liscia([[-10,-404],[10,-394],[34,-398]])}" fill="none" stroke="${p.ombra}" stroke-width="2.8" stroke-linecap="round"/>`;
+ h+=`<path d="M-40-371C-16-362 14-363 35-374" fill="none" stroke="${p.bordo}" stroke-width="5.5" stroke-linecap="round"/>`;
+ if(manto){h+=`<path d="${liscia([[-50,-476],[-28,-486],[-14,-470],[-4,-430],[16,-388],[42,-352],[54,-300],[56+k*8,-230],[52+k*20,-160],[26+k*14,-118],[-8,-92],[-44-k*10,-78],[-66-k*20,-84],[-68-k*10,-170],[-66,-260],[-62,-340],[-60,-420]],true)}" fill="${p.manto}"/>`;
+  h+=`<path d="${liscia([[-40,-470],[-26,-400],[4,-342],[50,-300]])}${liscia([[-48,-440],[-38,-360],[-6,-298],[53,-252]])}${liscia([[-54,-390],[-46,-300],[-10,-240],[54+k*8,-204]])}${liscia([[-60,-320],[-52,-240],[-16,-184],[44+k*14,-156]])}${liscia([[-64,-240],[-54,-170],[-24,-134],[20,-122]])}" fill="none" stroke="${p.mantoO}" stroke-width="4" stroke-linecap="round"/>`;
+  h+=`<path d="${liscia([[52+k*20,-160],[26+k*14,-118],[-8,-92],[-44-k*10,-78],[-66-k*20,-84]])}" fill="none" stroke="${p.bordo}" stroke-width="5" stroke-linecap="round"/><path d="${liscia([[-28,-486],[-14,-470],[-4,-430],[16,-388],[42,-352],[54,-300]])}" fill="none" stroke="${p.bordo}" stroke-width="4" stroke-linecap="round"/>`}
+ // collo e testa
+ const T=`translate(-3 -553) ${girata?'scale(-1 1)':''} rotate(${china} -8 50) scale(.8)`;
+ h+=`<path d="${liscia([[-30,-484],[-20,-496],[-14,-512],[8,-512],[12,-497],[26,-484],[14,-466],[0,-461],[-16,-468]],true)}" fill="${p.pelle}"/><path d="M-6-480C2-476 10-478 16-484" fill="none" stroke="${p.pelleO}" stroke-width="2" stroke-linecap="round"/>`;
+ h+=`<g transform="${T}">${testa(p,{china,...capo})}</g>`;
+ h+=`<path d="${liscia([[-32,-484],[-16,-467],[0,-460],[15,-465],[28,-483]])}" fill="none" stroke="${p.bordo}" stroke-width="4.5" stroke-linecap="round"/>`;
  return h+davanti}
 const metti=(x,y,s,h,flip,cls='')=>`<g ${cls} transform="translate(${x} ${y}) scale(${flip?-s:s} ${s})">${h}</g>`;
-const mano=(x,y,a,p,s=1)=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})"><path d="M-6-9C4-11 14-9 26-5C31-3 30 1 25 1C28 3 26 6 21 6C22 9 17 10 12 9C4 10-4 10-8 8Z" fill="${p.pelle}"/><path d="M4-9C8-16 14-18 18-15C18-11 13-8 10-6Z" fill="${p.pelle}"/><path d="M12-1L25 1M11 4L21 6" stroke="${p.linea}" stroke-opacity=".45" stroke-width="1.2"/></g>`;
+
+// braccio definito dagli angoli (0 avanti, 90 in basso, -90 in alto)
+const bra=(p,A,a1,a2,m={})=>{const c=x=>Math.cos(x*Math.PI/180),q=x=>Math.sin(x*Math.PI/180),B=[A[0]+(m.l1||108)*c(a1),A[1]+(m.l1||108)*q(a1)],C=[B[0]+(m.l2||88)*c(a2),B[1]+(m.l2||88)*q(a2)];return braccio(p,A,B,C,m)};
+// Figura seduta, china in avanti, la fronte appoggiata alla mano; piedi a y=0
+function seduta(p,{filoMano=''}={}){
+ let h=`<path d="M-48-4L-40-144M66-4L56-144M-44-60H61" fill="none" stroke="${p.bordo}" stroke-width="8" stroke-linecap="round"/><path d="M-62-152H78C82-146 82-140 78-138H-62C-66-140-66-146-62-152Z" fill="${p.bordo}"/>`;
+ h+=piede(92,-4,p)+piede(116,0,p);
+ h+=`<path d="${liscia([[26,-376],[2,-360],[-26,-328],[-46,-280],[-56,-226],[-60,-178],[-56,-150],[-20,-146],[40,-146],[66,-138],[76,-90],[74,-40],[70,-12],[92,-8],[112,-13],[134,-8],[152,-13],[146,-60],[142,-110],[142,-156],[130,-184],[98,-200],[62,-208],[52,-236],[64,-272],[72,-300],[64,-328],[50,-348],[46,-368]],true,.95)}" fill="${p.veste}"/>`;
+ h+=pieghe([80,-176],[136,-172],[76,-13],[148,-14],6,p.ombra,4,.32)+pieghe([92,-170],[138,-160],[88,-13],[150,-14],4,p.chiaro,4,.14);
+ h+=`<path d="${liscia([[72,-12],[92,-8],[112,-13],[134,-8],[152,-13]])}" fill="none" stroke="${p.bordo}" stroke-width="5" stroke-linecap="round"/><path d="${liscia([[64,-312],[48,-296],[30,-300]])}${liscia([[60,-262],[36,-252],[14,-262]])}${liscia([[52,-236],[30,-226],[0,-232]])}" fill="none" stroke="${p.ombra}" stroke-width="3" stroke-linecap="round"/>`;
+ // manto: dalla spalla ai fianchi, poi sulle ginocchia
+ h+=`<path d="${liscia([[20,-372],[0,-360],[-28,-330],[-48,-282],[-58,-226],[-64,-172],[-60,-120],[-30,-104],[0,-120],[34,-112],[60,-92],[92,-100],[122,-92],[146,-104],[146,-150],[134,-186],[100,-203],[60,-212],[28,-222],[14,-262],[14,-310],[26,-350]],true,.95)}" fill="${p.manto}"/>`;
+ h+=`<path d="${liscia([[6,-352],[-14,-300],[-20,-250],[4,-208],[60,-196]])}${liscia([[-18,-330],[-36,-270],[-36,-210],[0,-172],[70,-170],[128,-178]])}${liscia([[-40,-290],[-52,-220],[-44,-168],[-8,-144],[60,-142],[136,-152]])}${liscia([[-56,-190],[-50,-146],[-24,-126]])}${liscia([[40,-128],[80,-120],[140,-126]])}" fill="none" stroke="${p.mantoO}" stroke-width="4" stroke-linecap="round"/><path d="${liscia([[-60,-120],[-30,-104],[0,-120],[34,-112],[60,-92],[92,-100],[122,-92],[146,-104]])}${liscia([[26,-350],[14,-310],[14,-262],[28,-222]])}" fill="none" stroke="${p.bordo}" stroke-width="4.5" stroke-linecap="round"/>`;
+ h+=arto([54,-222],[84,-206],[116,-190],[[0,9],[1,6]],p.pelle,p.pelleO)+mano(116,-190,28,p,'molle',.95)+filoMano;
+ h+=`<path d="${liscia([[18,-370],[30,-392],[52,-392],[56,-368],[58,-348],[38,-338],[22,-350]],true)}" fill="${p.pelle}"/>`;
+ h+=`<g transform="translate(60 -406) rotate(30) scale(.8)">${testa(p,{chioma:'raccolta',occhio:'chiuso',benda:2})}</g><path d="${liscia([[14,-366],[26,-346],[42,-338],[58,-346]])}" fill="none" stroke="${p.bordo}" stroke-width="4.5" stroke-linecap="round"/>`;
+ h+=braccio(p,[34,-322],[90,-216],[99,-324],{posa:'unita',ang:-110,flip:-1,manica:.5,lato:-1});
+ return h}
+// Busto frontale (dal naso in giù), centro x=0, per le ghirlande
+function busto(p){let h='';const sim=a=>[...a,...a.map(q=>[-q[0],q[1]]).reverse()];
+ h+=`<path d="${liscia(sim([[-60,-80],[-118,-60],[-150,60],[-146,170],[-160,280],[-164,380],[-186,470],[-176,560],[-190,640],[-150,700],[-90,640]]),true)}" fill="${p.capelli}"/>`;
+ const pelle=[[-62,150],[-60,220],[-66,280],[-86,322],[-140,350],[-222,378],[-292,420],[-330,500],[-346,620],[-350,900]];
+ h+=`<path d="${liscia(sim(pelle),true,.8)}" fill="${p.pelle}"/>`;
+ h+=`<path d="M-66 168C-40 214 40 214 66 168C64 214 62 238 62 252C34 292-20 288-60 236C-61 214-64 196-66 168Z" fill="${p.pelleO}" opacity=".75"/>`;
+ // sternocleidomastoidei, clavicole
+ h+=`<path d="${liscia([[-58,236],[-44,300],[-16,360]])}${liscia([[58,236],[44,300],[16,360]])}" fill="none" stroke="${p.pelleO}" stroke-width="6" stroke-linecap="round" opacity=".55"/><path d="${liscia([[-14,366],[-54,360],[-120,376],[-206,398]])}${liscia([[14,366],[54,360],[120,376],[206,398]])}${liscia([[-12,362],[0,384],[12,362]])}" fill="none" stroke="${p.pelleO}" stroke-width="6" stroke-linecap="round" opacity=".7"/>`;
+ // viso
+ h+=`<path d="${liscia([[-110,-80],[-111,-20],[-104,44],[-88,104],[-58,154],[-26,180],[0,186],[26,180],[58,154],[88,104],[104,44],[111,-20],[110,-80]],true,.95)}" fill="${p.pelle}"/><path d="M-104 44C-98 96-62 160-26 180C-10 187 10 187 26 180C62 160 98 96 104 44C96 92 64 138 28 158C10 166-10 166-28 158C-64 138-96 92-104 44Z" fill="${p.pelleO}" opacity=".5"/>`;
+ h+=`<ellipse cx="-68" cy="20" rx="42" ry="34" fill="url(#${p.gota})"/><ellipse cx="68" cy="20" rx="42" ry="34" fill="url(#${p.gota})"/>`;
+ h+=`<path d="M-15-60C-13-20-20 4-27 18C-33 32-22 42-12 36C-6 44 6 44 12 36C22 42 33 32 27 18C20 4 16-10 14-30C15 0 17 10 14 22C6 32-8 32-14 24C-12 0-13-30-15-60Z" fill="${p.pelleO}" opacity=".6"/><path d="M-19 35C-16 30-9 31-7 36M19 35C16 30 9 31 7 36" fill="none" stroke="${p.linea}" stroke-opacity=".55" stroke-width="3.6" stroke-linecap="round"/><path d="M-5 50L-6 68M5 50L6 68" stroke="${p.pelleO}" stroke-width="3" stroke-linecap="round" opacity=".7"/>`;
+ h+=`<path d="M-44 87C-30 82-18 72-9 71C-5 71-3 74 0 74C3 74 5 71 9 71C18 72 30 82 44 87C28 90 14 91 0 89C-14 91-28 90-44 87Z" fill="${p.labbra}"/><path d="M-44 87C-28 90-14 91 0 89C14 91 28 90 44 87C34 104 18 112 0 112C-18 112-34 104-44 87Z" fill="${p.labbra2}"/><path d="M-46 86C-28 91-14 92 0 90C14 92 28 91 46 86" fill="none" stroke="#7d2a3c" stroke-width="2.6" stroke-linecap="round"/><path d="M-14 102C-4 105 6 105 16 101" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="4" stroke-linecap="round"/><path d="M-20 124C-8 129 8 129 20 124" fill="none" stroke="${p.pelleO}" stroke-width="4" stroke-linecap="round" opacity=".8"/>`;
+ // veste: scollo morbido, fibule, pieghe
+ const vd=[[-262,392],[-222,470],[-150,540],[-70,584],[0,598],[70,584],[150,540],[222,470],[262,392],[312,424],[352,500],[372,620],[380,900],[-380,900],[-372,620],[-352,500],[-312,424]];
+ h+=`<path d="${liscia(vd,true,.8)}" fill="${p.veste}"/>`;
+ h+=`<path d="${[-1,1].map(s=>[[258,410,190,600,40,660],[266,416,220,640,90,740],[274,420,250,680,150,820],[284,424,290,660,232,880],[296,428,330,660,310,890]].map(([a,b,c,d,e,f])=>`M${s*a} ${b}C${s*(a-6)} ${b+80} ${s*(c+26)} ${d} ${s*e} ${f}C${s*(c+44)} ${d+10} ${s*(a+8)} ${b+90} ${s*(a+4)} ${b}Z`).join('')).join('')}" fill="${p.ombra}"/><path d="M-60 690C-20 706 20 706 60 690M-100 772C-40 798 40 798 100 772" fill="none" stroke="${p.ombra}" stroke-width="7" stroke-linecap="round"/>`;
+ h+=`<path d="${liscia([[-262,392],[-222,470],[-150,540],[-70,584],[0,598],[70,584],[150,540],[222,470],[262,392]],false,.8)}" fill="none" stroke="${p.bordo}" stroke-width="15" stroke-linecap="round"/>`;
+ // ciocche davanti alle spalle
+ for(const s of[-1,1]){const c=[[96,-60],[122,20],[118,110],[134,200],[124,290],[142,380],[130,460],[146,540],[128,610],[112,560],[104,480],[112,400],[96,310],[104,220],[92,130],[104,60]].map(q=>[q[0]*s*1.12,q[1]]);
+  h+=`<path d="${liscia(c,true)}" fill="${p.capelli}"/><path d="${liscia([[108,20],[106,110],[118,210],[110,300],[126,390],[116,480],[130,570]].map(q=>[q[0]*s*1.12,q[1]]))}${liscia([[116,40],[112,130],[126,220],[117,310],[134,400],[124,480]].map(q=>[q[0]*s*1.1,q[1]]))}" fill="none" stroke="${p.ciocca}" stroke-width="5" stroke-linecap="round"/><circle cx="${s*262}" cy="398" r="19" fill="#e3a21f"/><circle cx="${s*262}" cy="398" r="9" fill="#9c3258"/>`}
+ return h}
+const greca=(x,y,w,n,c,s=2)=>{let d='',u=w/n;for(let i=0;i<n;i++)d+=`M${x+i*u} ${y+u*.8}v${-u*.8}h${u*.75}v${u*.55}h${-u*.38}v${-u*.25}`;return `<path d="${d}" fill="none" stroke="${c}" stroke-width="${s}"/>`};
 // Fiori: raggio circa 16
 const F={
  viola:(c=['#5a3fae','#7558cc'])=>[-22,22].map(a=>`<path d="M0 0C-9-6-9-17 0-18C9-17 9-6 0 0" fill="${c[0]}" transform="rotate(${a})"/>`).join('')+[-88,88].map(a=>`<path d="M0 0C-8-6-9-15 0-16C9-15 8-6 0 0" fill="${c[1]}" transform="rotate(${a})"/>`).join('')+`<path d="M0-1C-11 3-12 15-4 17C-2 15 2 15 4 17C12 15 11 3 0-1" fill="${c[1]}"/><path d="M0 2v9M-3 2l-3 7M3 2l3 7" stroke="${c[0]}" stroke-width="1.3" stroke-linecap="round"/><circle r="3.4" fill="#fff3d2"/><circle cy="1.2" r="1.9" fill="#e3a21f"/>`,
@@ -227,7 +313,7 @@ const F={
  croco:(c=['#b79be8','#d3c0f5'])=>[0,120,240].map(a=>`<path d="M0 0C-9-6-8-15 0-20C8-15 9-6 0 0" fill="${c[0]}" transform="rotate(${a})"/>`).join('')+[60,180,300].map(a=>`<path d="M0 0C-8-6-7-14 0-18.5C7-14 8-6 0 0" fill="${c[1]}" transform="rotate(${a})"/><path d="M0-6V-14M-2-6L-3-12M2-6L3-12" stroke="${c[0]}" stroke-width="1" transform="rotate(${a})"/>`).join('')+[10,130,250].map(a=>`<path d="M0 0C-1-5-2-8-1-11.5C1-13 3-12 3-10.5C2-7 1.4-4 0 0" fill="#d3401f" transform="rotate(${a})"/>`).join('')+'<circle r="2.6" fill="#f0b429"/>'};
 const fio=(t,x,y,s=1,a=0,extra='')=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})" ${extra}>${F[t]()}</g>`;
 const fog=(x,y,a,s=1,c='#5f8763')=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})"><path d="M0 0C8-9 20-8 28 0C20 8 8 9 0 0" fill="${c}"/><path d="M2 0H22" stroke="#fff" stroke-opacity=".3" stroke-width="1.2"/></g>`;
-const lira=(p={})=>`<path d="M-30 6C-52-30-46-74-30-98C-24-108-30-120-38-124M30 6C52-30 46-74 30-98C24-108 30-120 38-124" fill="none" stroke="${p.legno||'#e8d3ac'}" stroke-width="8" stroke-linecap="round"/><path d="M-42-98H42" stroke="${p.legno||'#e8d3ac'}" stroke-width="7" stroke-linecap="round"/><path d="M-36 0C-38 34-18 48 0 48C18 48 38 34 36 0C20-8-20-8-36 0Z" fill="${p.guscio||'#8c5f38'}"/><path d="M-18 4L-8 20L-18 36M18 4L8 20L18 36M-8 20H8M0-4V0M-30 18H-19M30 18H19" fill="none" stroke="${p.legno||'#e8d3ac'}" stroke-opacity=".5" stroke-width="2.4"/>`+[-15,-10,-5,0,5,10,15].map(x=>`<path d="M${x*1.2}-98L${x*.8} 26" stroke="${p.corde||'#fff'}" stroke-width="1.3"/>`).join('');
+const lira=(p={})=>`<path d="M-30 6C-52-30-46-74-30-98C-24-108-30-120-38-124M30 6C52-30 46-74 30-98C24-108 30-120 38-124" fill="none" stroke="${p.legno||'#c79a5b'}" stroke-width="8" stroke-linecap="round"/><path d="M-42-98H42" stroke="${p.legno||'#c79a5b'}" stroke-width="7" stroke-linecap="round"/><path d="M-36 0C-38 34-18 48 0 48C18 48 38 34 36 0C20-8-20-8-36 0Z" fill="${p.guscio||'#8c5f38'}"/><path d="M-18 4L-8 20L-18 36M18 4L8 20L18 36M-8 20H8M0-4V0M-30 18H-19M30 18H19" fill="none" stroke="${p.legno||'#c79a5b'}" stroke-opacity=".5" stroke-width="2.4"/>`+[-15,-10,-5,0,5,10,15].map(x=>`<path d="M${x*1.2}-98L${x*.8} 26" stroke="${p.corde||'#fffaf0'}" stroke-width="1.3"/>`).join('');
 // Unguentario corinzio (alabastron): bocca in alto a (0,-150), fondo a (0,150)
 const alabastron=()=>`<path d="M-15-128C-15-112-22-100-36-78C-62-36-84 24-84 70C-84 122-46 152 0 152C46 152 84 122 84 70C84 24 62-36 36-78C22-100 15-112 15-128Z" fill="#f3dcae"/><path d="M36-78C62-36 84 24 84 70C84 122 46 152 0 152C40 140 58 108 56 66C54 20 38-30 18-96Z" fill="#e3c388"/>`
  +`<ellipse cy="-134" rx="42" ry="13" fill="#f3dcae"/><ellipse cy="-136" rx="42" ry="12" fill="#7d2246"/><ellipse cy="-136" rx="14" ry="4.6" fill="#2b1526"/>`
@@ -239,14 +325,6 @@ const alabastron=()=>`<path d="M-15-128C-15-112-22-100-36-78C-62-36-84 24-84 70C
  +'<g transform="translate(-10 36)"><path d="M-46 36L-44 6C-52-4-48-20-32-22C-14-24 6-20 20-26L44 0L48 36H37L31 10C14 14-10 14-24 8L-35 36Z" fill="#4a2036"/><path d="M-44-10C-64-8-70-28-58-40C-54-44-46-42-48-36C-58-34-56-18-42-18Z" fill="#4a2036"/><circle cx="-50" cy="-40" r="6" fill="#a02c52"/>'
  +Array.from({length:12},(_,i)=>`<path d="M0-13L-6-27L6-27Z" transform="translate(32 -22) rotate(${i*30})" fill="#a02c52"/>`).join('')+'<circle cx="32" cy="-22" r="19" fill="#a02c52"/><path d="M22-32C28-40 42-40 47-32C52-31 60-28 60-22C60-18 56-17 50-17L58-13C56-7 44-5 36-8C26-10 20-22 22-32Z" fill="#4a2036"/><circle cx="41" cy="-28" r="2.6" fill="#f3dcae"/><path d="M-30-12C-14-8 2-8 14-12M-38 4L-41 32M36 4L41 32" fill="none" stroke="#f3dcae" stroke-width="1.8"/></g>'
  +[[-46,-8],[54,66],[-14,84],[-6,-14],[-60,62]].map(([x,y])=>Array.from({length:6},(_,i)=>`<circle cx="${x+5.4*Math.cos(i*1.047)}" cy="${y+5.4*Math.sin(i*1.047)}" r="3" fill="#a02c52"/>`).join('')+`<circle cx="${x}" cy="${y}" r="2.6" fill="#e3a21f"/>`).join('');
-// Figura seduta, piedi a y=0, testa a circa y=-455
-function seduta(p,{capo={},china=18}={}){
- return `<path d="M-86-6L-66-150H70L94-6M-76-78H82" fill="none" stroke="${p.bordo}" stroke-width="11" stroke-linecap="round"/><path d="M-76-164H78V-146H-76Z" fill="${p.bordo}"/>`
- +`<path d="M84-16c-2 10 0 16 6 16h52c4-6-2-10-12-12l-22-8z" fill="${p.pelle}"/>`
- +`<path d="M-58-176C-62-250-58-330-30-372C-12-384 14-382 28-368C44-340 46-280 40-232C70-236 108-226 122-196C134-160 126-80 138-14L60-10C58-70 56-110 48-146L-54-156Z" fill="${p.veste}"/>`
- +`<path d="M40-232C20-226 0-214-14-200M122-196C96-188 78-172 66-150M112-150C112-100 112-60 116-14M92-150C90-100 88-60 90-12M72-140C72-100 72-50 74-12" fill="none" stroke="${p.ombra}" stroke-width="5"/>`
- +`<path d="M59-32L137-38L138-14L60-10Z" fill="${p.bordo}"/><path d="M-30-372C-12-384 14-382 28-368L24-358C10-368-10-368-28-360Z" fill="${p.bordo}"/>`
- +`<g transform="translate(6 -452) rotate(${china} -10 60)">${testa(p,capo)}</g>`}
 // Nave arcaica: linea d'acqua a y=0
 const nave=(c)=>`<path d="M-150-46C-120-10-90 6-40 8H80C126 6 148-22 160-64C168-70 172-84 164-92C150-88 146-74 146-60C130-38 110-30 80-30H-60C-96-30-122-38-150-46Z" fill="${c.scafo}"/><path d="M-60-30H80" stroke="${c.riga}" stroke-width="4"/><path d="M-6-30V-214" stroke="${c.scafo}" stroke-width="7"/><path d="M-88-204H76" stroke="${c.scafo}" stroke-width="6" stroke-linecap="round"/><path d="M-84-200C-70-150-72-100-88-60C-40-74 30-74 74-60C92-100 90-150 72-200Z" fill="${c.vela}"/><path d="M-44-200C-34-150-36-100-46-68M-6-200V-71M34-200C44-150 44-100 34-68" fill="none" stroke="${c.piega}" stroke-width="3"/><circle cx="-116" cy="-26" r="4.5" fill="${c.riga}"/>`+[-70,-40,-10,20,50].map(x=>`<path d="M${x}-20l-22 40" stroke="${c.scafo}" stroke-width="4"/>`).join('');
 const tempio=(c)=>{let h=`<path d="M-330 0H330V-20H-330ZM-312-20H312V-40H-312Z" fill="${c.gradino}"/><path d="M-292-40H292V-300H-292Z" fill="${c.cella}"/><path d="M-60-40V-250H60V-40Z" fill="${c.porta}"/>`;
@@ -270,70 +348,73 @@ const filo=(d,c='#d5cce6',w=3,ex='')=>`<path d="${d}" fill="none" stroke="${c}" 
 const suolo=(y,c)=>`<path d="M0 ${y}H1600V900H0Z" fill="${c}"/>`;
 const SC={};
 SC.titolo=()=>corona(1150,410,255,-215,85,19,2.35)+filo('M1172 664C1190 740 1120 770 1090 800S1080 850 1090 900','#c9b88f',4);
-SC.tiaso=()=>{const S=L_('saffo'),a=L_('a'),b=L_('b'),c=L_('c'),l=L_('lei');const s=1.02,y=812;
- let h=suolo(812,'#d9cfe8');
- h+=metti(1462,y,s*.94,figura(c,{capo:{chioma:'raccolta'},passo:12,dietro:braccio('M-18-440L-74-470L-96-528',c)+mano(-96,-528,-70,c),davanti:braccio('M8-440L64-420L102-478',c)+mano(102,-478,-50,c)+crotali(112,-508,0)+crotali(-104,-556,-20)}),1);
- h+=metti(1300,y,s*.92,figura(b,{capo:{chioma:'raccolta'},davanti:braccio('M8-440L30-350L82-366',b)+metti(104,-392,.34,alabastron())+mano(84,-364,-10,b)}),1);
- h+=metti(948,y,s*.94,figura(a,{capo:{chioma:'raccolta'},davanti:corona(92,-368,36,-250,80,9,.62)+braccio('M8-440L26-350L70-380',a)+mano(70,-380,-20,a)}));
- h+=metti(796,y,s*.9,figura(l,{capo:{chioma:'lunga'},davanti:braccio('M6-440L-10-350L44-322',l)+mano(44,-322,0,l)}));
- h+=metti(1108,y,s*1.04,figura(S,{capo:{chioma:'sakkos'},davanti:`<g transform="translate(66 -352) rotate(16)">${lira()}</g>`+braccio('M6-440L10-346L62-352',S)+mano(62,-352,-6,S)}));
- return h};
 const crotali=(x,y,a)=>`<g transform="translate(${x} ${y}) rotate(${a})"><path d="M-5 14C-22-4-22-28-14-42C-6-30-2-10-1 14ZM5 14C22-4 22-28 14-42C6-30 2-10 1 14Z" fill="#8c5f38"/><path d="M-9-4L-12-24M9-4L12-24" stroke="#f0c45f" stroke-width="2"/></g>`;
-SC.percorso=()=>{const y=596,s=.62;const S=L_('saffo'),l=L_('lei'),a=L_('a'),ln=N_('lei_N');
+
+// corona sul capo, in coordinate della testa: segue la fascia dei capelli
+const puntiCapo=n=>Array.from({length:n},(_,i)=>{const t=i/(n-1);return[bz(28,8,-26,-46,t),bz(-39,-47,-38,0,t)]});
+const cor=()=>{let h='';puntiCapo(8).forEach(([x,y],i)=>{h+=fog(x,y,i%2?-70:-130,.62,'#5f8763')+fog(x,y,i%2?120:60,.5,'#4a7353')});puntiCapo(8).forEach(([x,y],i)=>h+=fio(TIPI[i%3],x,y,.6,i*40));return h};
+const cap=(o={})=>({chioma:'raccolta',...o});
+const SF=(o={})=>({benda:2,...o});
+const lyra=(x,y,a,s=1.05)=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})">${lira()}</g>`;
+const veste=(p,c)=>({...p,...c});
+// Saffo con la lira, a mezza figura
+SC.saffo=()=>{const S=L_('saffo');return `<path d="M0 640C240 560 420 600 640 566S980 500 1190 540S1440 600 1600 560V900H0Z" fill="#cfd9ea"/><path d="M0 700H1600V900H0Z" fill="#b3c5de"/><path d="M700 742H980M1300 738H1520M560 780H760M1420 790H1580M860 812H1010" stroke="#dbe5f2" stroke-width="6" stroke-linecap="round"/><circle cx="1180" cy="420" r="350" fill="#f3d9a0"/>`
+ +metti(1120,1330,2.12,figura(S,{manto:1,capo:SF({sorriso:1}),davanti:lyra(95,-374,14,1.18)+bra(S,[2,-458],72,-14,{posa:'molle'})}))};
+SC.tiaso=()=>{const S=L_('saffo'),a=L_('a'),b=L_('b'),c=L_('c'),l=L_('lei'),y=822;let h=suolo(806,'#d9cfe8');
+ h+=metti(1498,y-6,.96,figura(c,{passo:.5,capo:cap({sorriso:1}),dietro:bra(c,[-24,-456],-122,-66,{posa:'presa',manica:.4})+crotali(-34,-668,14),davanti:bra(c,[2,-458],-52,-104,{posa:'presa',manica:.42,lato:-1})+crotali(40,-668,-8)}),1);
+ h+=metti(1386,y,.98,figura(b,{capo:cap({sorriso:1}),davanti:metti(106,-404,.34,alabastron())+bra(b,[2,-458],78,-20,{posa:'presa',l2:78})}),1);
+ h+=metti(938,y,.98,figura(a,{capo:cap(),davanti:corona(132,-388,38,-250,100,10,.66)+bra(a,[2,-458],78,-18,{posa:'presa',l2:78})}));
+ h+=metti(806,y,.96,figura(l,{capo:cap({chioma:'lunga'}),davanti:bra(l,[0,-458],98,52,{posa:'molle'})}));
+ h+=metti(1150,y,1.05,figura(S,{manto:1,capo:SF({sorriso:1}),davanti:lyra(88,-372,14,.95)+bra(S,[2,-458],76,-10,{posa:'molle'})}));return h};
+// guida e allieva
+SC.legame=()=>{const S=L_('saffo'),l=L_('lei');return '<circle cx="1230" cy="420" r="360" fill="#e0d3f3"/>'
+ +metti(1446,1120,1.74,figura(l,{capo:cap({chioma:'lunga'}),davanti:corona(122,-346,40,-250,90,10,.7)+bra(l,[0,-458],82,8,{posa:'presa'})}),1)
+ +metti(1020,1130,1.8,figura(S,{manto:1,capo:SF({sorriso:1}),davanti:bra(S,[2,-458],36,-24,{posa:'molle'})}))};
+SC.percorso=()=>{const y=602,s=.68,S=L_('saffo'),l=L_('lei'),a=L_('a');
  let h=filo('M0 604C120 596 200 606 330 602S600 596 760 604S1000 598 1160 604C1260 608 1330 600 1332 424','#8a7350',4);
- h+=metti(206,y,s,figura(l,{capo:{chioma:'lunga'},passo:16,davanti:braccio('M4-440L-6-350L30-316',l)+mano(30,-316,20,l)}));
- h+=metti(524,y,s,figura(l,{capo:{chioma:'lunga'},davanti:braccio('M8-440L60-396L116-420',l)}))+metti(706,y,s,figura(a,{capo:{chioma:'raccolta'},davanti:braccio('M8-440L64-396L128-420',a)}),1)+metti(614,y,s*.98,figura(S,{capo:{chioma:'sakkos'},davanti:`<g transform="translate(56 -352) rotate(14)">${lira()}</g>`+braccio('M6-440L10-346L54-352',S)}));
- h+=`<g class="parte">${metti(960,y,s,figura({...l,veste:'#8f7fb4',ombra:'#7c6ba3',bordo:'#cfc4e2'},{capo:{chioma:'lunga'},passo:44,davanti:braccio('M6-440L-14-352L18-300',l)+mano(18,-300,40,l)}))}</g>`;
- h+=corona(1332,360,62,-270,86,12,1.02);
- return h};
-SC.adesso=()=>{const S=N_('saffoN');return suolo(800,'#1b1329')+metti(1170,806,1.34,seduta(S,{capo:{chioma:'sakkos',occhio:'chiuso'}})+braccio('M8-350L84-250L58-436',S)+mano(58,-436,-100,S)+braccio('M2-344L-6-240L70-206',{...S,pelle:'#bdb2d3'})+mano(70,-206,20,{...S,pelle:'#bdb2d3'}))+filo('M1284 536C1330 600 1360 760 1420 812S1530 806 1600 822','#eeebf3',3.5,'class="disegna" pathLength="1"')};
-SC.apertura1=()=>{const S=N_('saffoN'),l=N_('lei_N');return suolo(812,'#1b1329')+metti(170,816,1.12,figura(S,{capo:{chioma:'sakkos'},davanti:braccio('M10-440L52-370L120-392',S)+mano(120,-392,-10,S)}))
- +metti(1462,816,1.12,figura(l,{capo:{chioma:'lunga',occhio:'chiuso'},china:8,passo:40,dietro:braccio('M-24-440L-70-372L-112-330',l)+mano(-112,-330,150,l),davanti:braccio('M4-440L6-350L40-300',l)+mano(40,-300,40,l)}))
- +filo('M322 378C560 470 1080 540 1322 448','#eeebf3',3.5,'class="disegna" pathLength="1"')};
+ h+=metti(200,y,s,figura(l,{passo:.7,capo:cap({chioma:'lunga'}),davanti:bra(l,[0,-458],98,58,{posa:'molle'})}));
+ h+=metti(480,y,s,figura(l,{capo:cap({chioma:'lunga'}),davanti:bra(l,[0,-458],76,0,{posa:'tesa'})}))+metti(716,y,s,figura(a,{capo:cap({sorriso:1}),davanti:bra(a,[0,-458],76,-14,{posa:'tesa'})}),1)+metti(592,y,s*1.02,figura(S,{manto:1,capo:SF(),davanti:lyra(80,-376,14,.8)+bra(S,[2,-458],78,-10,{posa:'molle'})}));
+ const lv=veste(l,{veste:'#a89ac9',ombra:'#8b7bb1',chiaro:'#bcb0d8',bordo:'#ded6ec'});
+ h+=`<g class="parte">${metti(960,y,s,figura(lv,{passo:1,china:6,capo:cap({chioma:'lunga'}),davanti:bra(lv,[0,-458],96,52,{posa:'molle'})}))}</g>`;
+ return h+corona(1332,360,62,-270,86,12,1.02)};
+SC.adesso=()=>suolo(806,'#1b1329')+metti(1120,822,1.6,seduta(N_('saffoN')))+filo('M1356 556C1410 640 1420 740 1466 800S1552 814 1600 830','#eeebf3',3.5,'class="disegna"');
+SC.apertura1=()=>{const S=N_('saffoN'),l=N_('lei_N');return suolo(812,'#1b1329')
+ +metti(170,824,1.2,figura(S,{manto:1,capo:SF(),davanti:bra(S,[2,-458],56,-8,{posa:'presa'})}))
+ +metti(1430,824,1.2,figura(l,{passo:1,china:10,capo:cap({chioma:'lunga',occhio:'chiuso'}),dietro:bra(l,[-28,-456],122,140,{posa:'presa',lato:-1}),davanti:bra(l,[2,-458],88,46,{posa:'molle'})}))
+ +filo('M388 372C600 470 1000 560 1224 476','#eeebf3',3.5)};
 SC.ragazza=()=>{const S=N_('saffoN'),l=N_('lei_N');return suolo(812,'#1b1329')
- +metti(1370,818,1.2,figura(S,{capo:{chioma:'sakkos'},china:8}),1)
- +metti(1070,818,1.2,figura(l,{capo:{chioma:'lunga',occhio:'chiuso'},china:16}))
- +metti(1370,818,1.2,braccio('M-6-440L104-382L206-428',S)+mano(206,-428,-22,S),1)
- +filo('M1128 300C1190 470 1120 520 1172 560S1250 440 1192 338','#eeebf3',3)
- +metti(1070,818,1.2,braccio('M-8-436L36-330L50-452',l)+mano(50,-452,-98,l,1.1))
- +`<g class="lacrime">${[[1106,196],[1116,226]].map(([x,y])=>`<path d="M${x} ${y}c7 10 7 17 0 18c-7-1-7-8 0-18z" fill="#fff"/>`).join('')}</g>`};
+ +metti(1376,826,1.3,figura(S,{manto:1,china:6,capo:SF()}),1)
+ +metti(1086,826,1.27,figura(l,{china:18,capo:cap({chioma:'lunga',occhio:'chiuso'})}))
+ +metti(1376,826,1.3,bra(S,[2,-458],42,-22,{posa:'tesa'}),1)
+ +filo('M1168 300C1226 470 1150 540 1204 580S1290 460 1238 326','#eeebf3',3)
+ +metti(1086,826,1.27,bra(l,[0,-458],70,-84,{posa:'unita',ang:-98,flip:-1,lato:-1}))
+ +`<g class="lacrime">${[[1130,146],[1137,172]].map(([x,y])=>`<path d="M${x} ${y}c5 8 5 13 0 14c-5-1-5-6 0-14z" fill="#fff"/>`).join('')}</g>`};
 SC.saluto=()=>{const S=N_('saffoN'),l=N_('lei_N');return suolo(812,'#1b1329')
- +metti(930,818,1.12,figura(S,{capo:{chioma:'sakkos'},davanti:braccio('M10-440L62-398L136-424',S)+mano(136,-424,-16,S)}))
- +metti(1440,818,1.12,figura(l,{capo:{chioma:'lunga'},girata:true,passo:40,dietro:braccio('M-24-440L-78-386L-130-372',l)+mano(-130,-372,170,l),davanti:braccio('M4-440L10-352L44-304',l)+mano(44,-304,40,l)}))
- +filo('M1110 340C1160 420 1230 440 1274 402','#eeebf3',3.5)};
-SC.partenza=()=>{const S=N_('saffoN');let h=`<circle cx="1210" cy="468" r="150" fill="#6d5a96"/><circle cx="1210" cy="468" r="110" fill="#8c7ab4"/><path d="M0 560H1600V900H0Z" fill="#2f2249"/>`;
- for(let i=0;i<9;i++)h+=`<path d="M${1210-150+i*13} ${584+i*24}h${300-i*26}" stroke="#8c7ab4" stroke-opacity="${.75-i*.07}" stroke-width="5" stroke-linecap="round"/>`;
- h+=`<g class="nave">${metti(1330,650,.86,nave({scafo:'#1b1329',riga:'#a99bc6',vela:'#d5cce6',piega:'#a99bc6'}),0)}</g>`;
- h+=`<path d="M640 900C700 800 820 760 960 790C1010 800 1050 850 1060 900Z" fill="#1b1329"/>`+metti(900,792,.62,figura(S,{capo:{chioma:'sakkos'},davanti:braccio('M10-440L62-398L136-424',S)+mano(136,-424,-16,S)}))
- +filo('M1000 526C1040 640 1120 660 1206 612','#eeebf3',3);return h};
-SC.apertura2=()=>{const S=L_('saffo'),l=L_('lei');let h=suolo(812,'#e39db0');
- h+=metti(1010,818,1.14,figura(S,{capo:{chioma:'sakkos'},davanti:''}))+metti(1236,818,1.14,figura(l,{capo:{chioma:'lunga'},davanti:cor(l)+braccio('M8-440L40-356L104-384',l)}),1)+metti(1010,818,1.14,braccio('M10-440L46-362L98-384',S)+mano(98,-384,-14,S));
- const pr=[[760,770,2.2,1],[850,806,1.7,0],[1130,800,1.6,2],[1390,790,2.3,0],[1480,740,2.6,1],[1556,800,2,2],[1330,820,1.5,1],[660,822,1.5,2],[1580,690,1.6,0]];
- pr.forEach(([x,y,s,t],i)=>h+=`<path d="M${x} ${y}q${i%2?8:-8} 40 0 90" stroke="#4a7353" stroke-width="5" fill="none"/>`+fog(x,y+40,i%2?-30:210,s*.8,'#4a7353')+fio(TIPI[t],x,y,s,i*31));return h};
-const cor=()=>{let h='';for(let i=0;i<7;i++){const t=i/6,x=24-68*t,y=-586+(-4)+30*t-14*Math.sin(t*3.14);h+=fog(x-4,y+2,i%2?-60:-120,.6,'#5f8763')+fio(TIPI[i%3],x,y,.56,i*40)}return h};
-SC.corone=()=>{const S=L_('saffo'),l=L_('lei');
- const cap=[];const n=9;for(let i=0;i<n;i++){const t=i/(n-1);cap.push([bz(31,12,-22,-50,t),bz(-39,-30,-32,-12,t)])}
- let w='';cap.forEach(([x,y],i)=>{w+=spunta(x,y,-150+i*9,.72,'#4a7353','2,13',.06*i)+spunta(x,y,-60+i*9,.72,'#5f8763','2,13',.06*i)+spunta(x,y,110-i*8,.5,'#4a7353','2,13',.06*i)});
- const tp=['viola','rosa','croco'],pw={viola:3,rosa:5,croco:6},rit={viola:.5,rosa:1.2,croco:1.9};
- [0,2,4,6,8,1,3,5,7].forEach(i=>{const[x,y]=cap[i],k=tp[i%3];w+=sboccia(k,x,y+(i%2?-3:2),k=='rosa'?.66:.6,i*41,pw[k],rit[k]+i*.05)});
- return `<circle cx="1120" cy="420" r="390" fill="#f3c65c"/>`
- +`<g data-w="11,12">${metti(1512,540,4.7,`<path d="M-31 74C-60 80-84 96-96 130H60C40 96 20 80 3 74Z" fill="${S.veste}"/><path d="M-33 72C-20 82-6 80 5 73L8 82C-6 90-24 90-38 82Z" fill="${S.bordo}"/>`+testa(S,{chioma:'sakkos',fine:1}),1)}</g>`
- +metti(1012,440,6.1,`<path d="M-31 74C-52 76-72 88-84 112H56C40 90 20 78 3 72Z" fill="${l.veste}"/><path d="M-33 72C-20 82-6 80 5 73L8 80C-6 88-24 88-38 80Z" fill="${l.bordo}"/>`+`<g data-w="9,10">${testa(l,{chioma:'lunga',fine:1})}</g>`+w,1)};
-SC.ghirlande=()=>{const l=L_('lei'),cx=1170;let h='<circle cx="1170" cy="430" r="400" fill="#3f7152"/>';
- const lato=k=>`<g transform="translate(${cx} 0) scale(${k} 1)"><path d="M70-20C170-10 176 120 186 240C196 380 236 470 214 640C196 690 170 660 150 700C130 660 116 690 104 650C126 520 96 420 84 300Z" fill="${l.capelli}"/><path d="M150 60C160 240 190 420 176 650M122 90C130 260 160 420 146 660" fill="none" stroke="${l.pelle}" stroke-opacity=".22" stroke-width="5"/></g>`;
- h+=lato(1)+lato(-1);
- h+=`<g data-w="5,6"><path d="M${cx-118}-20C${cx-126} 110 ${cx-90} 196 ${cx} 214C${cx+90} 196 ${cx+126} 110 ${cx+118}-20Z" fill="${l.pelle}"/><path d="M${cx-76} 150C${cx-74} 260 ${cx-70} 330 ${cx-92} 368C${cx-130} 420 ${cx-280} 430 ${cx-340} 500C${cx-372} 560 ${cx-380} 700 ${cx-384} 900H${cx+384}C${cx+380} 700 ${cx+372} 560 ${cx+340} 500C${cx+280} 430 ${cx+130} 420 ${cx+92} 368C${cx+70} 330 ${cx+74} 260 ${cx+76} 150Z" fill="${l.pelle}"/><path d="M${cx-74} 182C${cx-40} 226 ${cx+40} 226 ${cx+74} 182C${cx+66} 262 ${cx-66} 262 ${cx-74} 182Z" fill="#e6c9bb"/><path d="M${cx-118}-20C${cx-126} 110 ${cx-90} 196 ${cx} 214C${cx+90} 196 ${cx+126} 110 ${cx+118}-20Z" fill="${l.pelle}"/><path d="M${cx-60} 432C${cx-34} 424 ${cx-16} 436 ${cx-8} 452M${cx+60} 432C${cx+34} 424 ${cx+16} 436 ${cx+8} 452" fill="none" stroke="#dcb9ab" stroke-width="5" stroke-linecap="round"/></g>`;
- h+=`<path d="M${cx-46} 92C${cx-28} 78 ${cx-12} 76 ${cx} 84C${cx+12} 76 ${cx+28} 78 ${cx+46} 92C${cx+26} 124 ${cx-26} 124 ${cx-46} 92Z" fill="${l.labbra}"/><path d="M${cx-46} 92C${cx-20} 98 ${cx+20} 98 ${cx+46} 92" fill="none" stroke="#6d1f3c" stroke-width="3.4" stroke-linecap="round"/><path d="M${cx-24} 28C${cx-14} 42 ${cx+14} 42 ${cx+24} 28" fill="none" stroke="${l.linea}" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/><path d="M${cx-14} 150C${cx-6} 155 ${cx+6} 155 ${cx+14} 150" fill="none" stroke="#dcb9ab" stroke-width="4" stroke-linecap="round"/>`;
- h+=`<path d="M${cx-250} 452C${cx-200} 640 ${cx+200} 640 ${cx+250} 452L${cx+345} 505C${cx+376} 560 ${cx+384} 700 ${cx+386} 900H${cx-386}C${cx-384} 700 ${cx-376} 560 ${cx-345} 505Z" fill="${l.veste}"/><path d="M${cx-250} 452C${cx-200} 640 ${cx+200} 640 ${cx+250} 452L${cx+270} 463C${cx+216} 672 ${cx-216} 672 ${cx-270} 463Z" fill="${l.bordo}"/><path d="M${cx-190} 640C${cx-170} 730 ${cx-180} 820 ${cx-176} 900M${cx-70} 680C${cx-60} 760 ${cx-66} 830 ${cx-62} 900M${cx+70} 680C${cx+60} 760 ${cx+66} 830 ${cx+62} 900M${cx+190} 640C${cx+170} 730 ${cx+180} 820 ${cx+176} 900" fill="none" stroke="${l.ombra}" stroke-width="9"/>`;
- for(const k of[-1,1])h+=`<circle cx="${cx+k*262}" cy="462" r="19" fill="#e3a21f"/><circle cx="${cx+k*262}" cy="462" r="9" fill="#7d2246"/>`;
- // tre ghirlande intorno al collo
- [[86,300,470,12,1.12,0],[104,322,640,16,1.35,.5],[128,350,850,20,1.5,1.1]].forEach(([dx,y0,prof,n,s,d0],g)=>{
-  h+=`<path data-w="2,3,9" d="M${cx-dx} ${y0}C${cx-dx-20} ${prof} ${cx+dx+20} ${prof} ${cx+dx} ${y0}" fill="none" stroke="#8a7350" stroke-width="5" class="disegna1" pathLength="1" style="--d:${d0}s"/>`;
-  for(let i=0;i<=n;i++){const t=i/n,x=bz(cx-dx,cx-dx-20,cx+dx+20,cx+dx,t),y=bz(y0,prof,prof,y0,t);h+=spunta(x,y,i*67+(g*40),s*.85,i%2?'#5f8763':'#8fb58a','2,3,9',d0+.05*i)}
-  for(let i=0;i<=n;i++){const t=i/n,x=bz(cx-dx,cx-dx-20,cx+dx+20,cx+dx,t),y=bz(y0,prof,prof,y0,t);h+=sboccia(TIPI[(i+g)%3],x,y,s*(.72+.3*Math.sin(t*3.14)),i*41,'7,8,2,3,9',d0+.1+.05*i)}});
- return h};
+ +metti(918,826,1.16,figura(S,{manto:1,capo:SF(),davanti:bra(S,[2,-458],66,-18,{posa:'tesa'})}))
+ +metti(1462,826,1.16,figura(l,{passo:1,girata:true,capo:cap({chioma:'lunga'}),dietro:bra(l,[-26,-456],120,164,{posa:'tesa',flip:-1,lato:-1}),davanti:bra(l,[4,-458],84,54,{posa:'molle'})}))
+ +filo('M1104 372C1130 470 1210 478 1244 428','#eeebf3',3.5)};
+SC.partenza=()=>{const S=N_('saffoN');let h=`<circle cx="1230" cy="468" r="150" fill="#6d5a96"/><circle cx="1230" cy="468" r="110" fill="#8c7ab4"/><path d="M0 560H1600V900H0Z" fill="#2f2249"/>`;
+ for(let i=0;i<9;i++)h+=`<path d="M${1230-150+i*13} ${584+i*24}h${300-i*26}" stroke="#8c7ab4" stroke-opacity="${.75-i*.07}" stroke-width="5" stroke-linecap="round"/>`;
+ h+=metti(1370,650,.8,nave({scafo:'#1b1329',riga:'#a99bc6',vela:'#d5cce6',piega:'#a99bc6'}),0);
+ h+=`<path d="M700 900C740 810 840 772 960 796C1020 806 1070 850 1084 900Z" fill="#1b1329"/>`+metti(916,800,.74,figura(S,{manto:1,capo:SF(),davanti:bra(S,[2,-458],50,-14,{posa:'tesa'})}))
+ +filo('M1050 510C1080 630 1160 660 1254 614','#eeebf3',3);return h};
+SC.apertura2=()=>{const S=L_('saffo'),l=L_('lei');let h=suolo(806,'#e39db0');
+ h+=metti(1040,826,1.24,figura(S,{manto:1,capo:SF({sorriso:1})}))+metti(1318,826,1.21,figura(l,{capo:cap({chioma:'lunga',sorriso:1,benda:0,sopra:cor()}),davanti:bra(l,[0,-458],64,2,{posa:'presa'})}),1)+metti(1040,826,1.24,bra(S,[2,-458],62,0,{posa:'presa'}));
+ [[800,770,2,1],[884,800,1.6,0],[1178,806,1.5,2],[1440,776,2.3,1],[1520,730,1.9,0],[1570,806,2,2],[1400,816,1.4,0],[716,816,1.4,2]].forEach(([x,y,s,t],i)=>h+=`<path d="M${x} ${y}q${i%2?8:-8} 40 0 90" stroke="#4a7353" stroke-width="5" fill="none"/>`+fog(x,y+40,i%2?-30:210,s*.8,'#4a7353')+fio(TIPI[t],x,y,s,i*31));return h};
+SC.corone=()=>{const S=L_('saffo'),l=L_('lei');const P=puntiCapo(9);let w='';
+ P.forEach(([x,y],i)=>{w+=spunta(x,y,-150+i*9,.72,'#4a7353','2,13',.06*i)+spunta(x,y,-60+i*9,.72,'#5f8763','2,13',.06*i)+spunta(x,y,110-i*8,.5,'#4a7353','2,13',.06*i)});
+ const pw={viola:3,rosa:5,croco:6},rit={viola:.5,rosa:1.2,croco:1.9};
+ [0,2,4,6,8,1,3,5,7].forEach(i=>{const[x,y]=P[i],k=TIPI[i%3];w+=sboccia(k,x,y+(i%2?-2:2),k=='rosa'?.62:.58,i*41,pw[k],rit[k]+i*.05)});
+ return `<circle cx="1140" cy="420" r="390" fill="#f3c65c"/><g data-w="11,12">${metti(1490,3700,5.7,figura(S,{manto:1,capo:SF({sorriso:1})}),1)}</g>`
+ +metti(1010,4480,7.3,figura(l,{capo:cap({chioma:'lunga',sorriso:1,benda:0,sopra:w})}),1)};
+SC.ghirlande=()=>{const cx=1180;let h=`<circle cx="${cx}" cy="430" r="400" fill="#3f7152"/><g transform="translate(${cx} 0)"><g data-w="5,6">${busto(L_('lei'))}</g></g>`;
+ [[78,268,452,12,1.05,0],[104,300,640,16,1.3,.5],[130,330,860,20,1.45,1.1]].forEach(([dx,y0,prof,n,s,d0],g)=>{
+  h+=`<path data-w="2,3,9" d="M${cx-dx} ${y0}C${cx-dx-24} ${prof} ${cx+dx+24} ${prof} ${cx+dx} ${y0}" fill="none" stroke="#8a7350" stroke-width="5" class="disegna1" pathLength="1" style="--d:${d0}s"/>`;
+  const pt=t=>[bz(cx-dx,cx-dx-24,cx+dx+24,cx+dx,t),bz(y0,prof,prof,y0,t)];
+  for(let i=0;i<=n;i++){const[x,y]=pt(i/n);h+=spunta(x,y,i*67+(g*40),s*.85,i%2?'#5f8763':'#8fb58a','2,3,9',d0+.05*i)}
+  for(let i=0;i<=n;i++){const t=i/n,[x,y]=pt(t);h+=sboccia(TIPI[(i+g)%3],x,y,s*(.72+.3*Math.sin(t*3.14)),i*41,'7,8,2,3,9',d0+.1+.05*i)}});return h};
 SC.profumi=()=>{const l=L_('lei');let h='<circle cx="1160" cy="430" r="400" fill="#dccff5"/>';
- h+=metti(1005,640,4.5,`<path d="M-31 74C-52 76-72 88-84 112H56C40 90 20 78 3 72Z" fill="${l.veste}"/><path d="M-33 72C-20 82-6 80 5 73L8 80C-6 88-24 88-38 80Z" fill="${l.bordo}"/>`+testa(l,{chioma:'raccolta',occhio:'chiuso',fine:1}));
+ h+=metti(1010,3470,5.1,figura(l,{china:-8,capo:cap({occhio:'chiuso',sorriso:1})}));
  const nastri=[['M1300 330C1250 400 1350 470 1290 540S1230 600 1262 660S1360 720 1300 790S1210 830 1250 900','#ad3660',10,0],['M1290 322C1210 390 1300 450 1236 510S1170 600 1226 676','#e3a21f',8,.15],['M1308 336C1300 430 1400 470 1360 560S1280 640 1350 700S1460 760 1420 850','#8a6fd0',9,.3],['M1284 316C1160 330 1180 220 1060 250S900 330 830 270S760 150 690 180','#ad3660',7,.45],['M1284 312C1190 280 1200 170 1090 160S960 250 880 200','#e3a21f',6,.6],['M1312 340C1360 420 1450 400 1480 470S1440 590 1510 640S1590 640 1620 700','#fbf4ea',7,.5]];
  h+=`<g data-w="1,2,3,4">`+nastri.map(([d,c,w,r])=>`<path class="disegna1" pathLength="1" style="--d:${r}s" d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`).join('');
  [['rosa',1290,540,1.5],['viola',1262,662,1.25],['croco',1384,520,1.4],['rosa',1062,250,1.4],['viola',880,206,1.3],['croco',1480,470,1.3],['viola',1420,800,1.4],['rosa',1540,652,1.3],['croco',760,196,1.1],['rosa',1300,790,1.2]].forEach(([t,x,y,s],i)=>h+=sboccia(t,x,y,s,i*50,null,.5+i*.12));
@@ -361,22 +442,23 @@ SC.coltri=()=>{let h=`<circle cx="1470" cy="250" r="330" fill="#8a2a50" class="v
  +`<path d="M838 440C846 560 820 660 836 790M960 430C950 560 976 660 958 790M1086 430C1094 560 1068 660 1080 790" fill="none" stroke="#7d2246" stroke-opacity=".28" stroke-width="16"/></g>`
  +frangia()+`</g></g>`;
  return h};
+
 SC.riti=()=>{const c={gradino:'#d9cdb8',cella:'#8d86a8',porta:'#4f3878',marmo:'#fbf8f1',riga:'#d8d0c4',fregio:'#ad3660',fregio2:'#3f6d94',oro:'#e3a21f'};
  let h=`<circle cx="1210" cy="200" r="300" fill="#c3d6f0"/>`+suolo(640,'#8fb58a')+`<path d="M0 760H1600V900H0Z" fill="#e6d3ab"/>`;
  h+=cipresso(800,660,1.25,'#3f7152','#2f5a45')+cipresso(1572,660,1.4,'#3f7152','#2f5a45')+`<g data-w="4">${metti(1180,652,.98,tempio(c))}</g>`;
- // altare
- h+=`<g transform="translate(1490 812)"><path d="M-60 0H60V-18H-60ZM-46-18H46V-104H-46ZM-58-104H58V-124H-58Z" fill="#fbf8f1"/><path d="M-46-18H46V-104H-46Z" fill="#ad3660"/>${greca(-38,-74,76,4,'#f0c45f',4)}<path d="M0-124C-26-140-22-168-4-190C-2-174 8-170 8-184C26-164 26-138 0-124Z" fill="#e3a21f"/><path d="M0-124C-10-134-8-148 2-158C12-146 10-132 0-124Z" fill="#fbe08a"/></g>`+filo('M1492 620C1470 570 1520 540 1496 490S1520 410 1500 360','#fbf8f1',10,'stroke-opacity=".8"');
- const y=834,F_=(k,x,s,o)=>metti(x,y,s,figura(L_(k),o));const p=k=>L_(k);
- h+=`<g class="corteo"><g data-w="2">`+F_('c',1376,.6,{passo:26,capo:{chioma:'raccolta'},davanti:braccio('M8-440L62-410L108-446',p('c'))+corona(120,-456,30,-250,80,9,.55)+mano(108,-446,-20,p('c'))})
- +F_('a',1252,.6,{passo:26,capo:{chioma:'raccolta'},dietro:`<path d="M-52-604H44L30-650H-38Z" fill="#c98f2a"/><path d="M-46-618H38M-42-634H34" stroke="#7d2246" stroke-width="4"/>${fio('rosa',-24,-660,1.1)}${fio('viola',4,-666,1.1)}${fio('croco',28,-656,1)}`,davanti:braccio('M8-440L56-480L42-596',p('a'))+mano(42,-596,-100,p('a'))})
- +F_('d',1130,.6,{passo:26,capo:{chioma:'raccolta'},davanti:`<path d="M58-372C80-350 120-350 142-372Z" fill="#e3a21f"/>`+braccio('M8-440L34-352L84-364',p('d'))+mano(84,-364,0,p('d'))})+`</g>`
- +`<g data-w="9,10">`+F_('lei',990,.68,{passo:26,capo:{chioma:'lunga'},davanti:cor()+braccio('M8-440L34-352L84-372',p('lei'))+fio('rosa',98,-392,1)+mano(84,-372,-10,p('lei'))})+F_('saffo',880,.68,{passo:26,capo:{chioma:'sakkos'},davanti:braccio('M10-440L58-392L118-410',p('saffo'))+mano(118,-410,-8,p('saffo'))})+`</g></g>`;return h};
+ h+=`<g transform="translate(1506 812)"><path d="M-60 0H60V-18H-60ZM-58-104H58V-124H-58Z" fill="#fbf8f1"/><path d="M-46-18H46V-104H-46Z" fill="#ad3660"/>${greca(-38,-74,76,4,'#f0c45f',4)}<path d="M0-124C-26-140-22-168-4-190C-2-174 8-170 8-184C26-164 26-138 0-124Z" fill="#e3a21f"/><path d="M0-124C-10-134-8-148 2-158C12-146 10-132 0-124Z" fill="#fbe08a"/></g>`+filo('M1508 620C1486 570 1536 540 1512 490S1536 410 1516 360','#fbf8f1',10,'stroke-opacity=".8"');
+ const y=836,g=(k,x,s,o)=>metti(x,y,s,figura(L_(k),o)),p=L_;
+ h+=`<g class="corteo"><g data-w="2">`+g('c',1384,.68,{passo:.7,capo:cap(),davanti:corona(142,-404,34,-250,100,9,.6)+bra(p('c'),[2,-458],70,-24,{posa:'presa'})})
+ +g('a',1256,.68,{passo:.7,capo:cap({benda:0}),dietro:`<path d="M-56-612H50L34-660H-40Z" fill="#c98f2a"/><path d="M-50-626H44M-46-642H40" stroke="#7d2246" stroke-width="4"/>${fio('rosa',-26,-668,1.1)}${fio('viola',2,-674,1.1)}${fio('croco',28,-664,1)}`,davanti:braccio(p('a'),[2,-458],[78,-528],[40,-598],{posa:'tesa',ang:-120,s:.8,lato:-1})})
+ +g('d',1124,.68,{passo:.7,capo:cap({sorriso:1}),davanti:`<path d="M92-398C108-372 160-372 176-398Z" fill="#e3a21f"/><path d="M88-398H180" stroke="#c98f2a" stroke-width="6" stroke-linecap="round"/>`+bra(p('d'),[2,-458],76,-2,{posa:'tesa'})})+`</g>`
+ +`<g data-w="9,10">`+g('lei',984,.76,{passo:.7,capo:cap({chioma:'lunga',sorriso:1,benda:0,sopra:cor()}),davanti:fio('rosa',134,-404,1.1)+bra(p('lei'),[0,-458],76,-14,{posa:'presa'})})+g('saffo',846,.76,{manto:1,passo:.6,capo:SF({sorriso:1}),davanti:bra(p('saffo'),[2,-458],62,-6,{posa:'tesa'})})+`</g></g>`;return h};
 SC.bosco=()=>{let h=`<circle cx="1360" cy="170" r="150" fill="#1f4a5c"/><circle cx="1360" cy="170" r="92" fill="#f7e6ad"/>`+[[820,90],[930,210],[1090,70],[1180,220],[760,250],[1010,140],[1520,60],[690,60]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4" fill="#f7e6ad"/>`).join('');
  h+=`<g data-w="1"><path d="M0 740C300 640 760 590 1200 580S1500 560 1600 580V900H0Z" fill="#234f45"/>`+[[780,640,1.5],[900,630,1.9],[1230,625,1.7],[1500,620,1.9]].map(([x,y,s])=>cipresso(x,y,s,'#2f6a55','#255746')).join('')+melo(1062,650,1.7,'#3f7152','#2f5a45','#d9628a')+melo(1370,650,1.5,'#3f7152','#2f5a45','#e3a21f')+`</g><path d="M0 860C360 730 860 690 1200 684S1500 690 1600 680V900H0Z" fill="#1b4038"/>`;
- const Y=812,g=(k,x,y,s,o)=>metti(x,y,s,figura(L_(k),o));const br=(k,g_)=>({passo:28,girata:g_,capo:{chioma:k=='lei'||k=='b'?'lunga':'raccolta'},dietro:braccio('M-20-440L-84-404L-146-436',L_(k)),davanti:braccio('M10-440L76-404L146-436',L_(k))});
- h+=`<g class="danza"><g data-w="2">`+g('c',960,760,.5,br('c',1))+g('b',1106,760,.5,br('b'))+g('d',868,Y+10,.62,br('d'))+g('lei',1049,Y+22,.62,br('lei',1))+g('a',1230,Y+10,.62,br('a',1))+`</g>`
- +`<g data-w="3,4">`+metti(1420,Y+16,.66,figura(L_('saffo'),{passo:16,capo:{chioma:'sakkos'},dietro:braccio('M-18-440L-78-470L-100-534',L_('saffo'))+mano(-100,-534,-80,L_('saffo'))+crotali(-108,-572,-14),davanti:braccio('M8-440L64-426L100-492',L_('saffo'))+mano(100,-492,-60,L_('saffo'))+crotali(114,-526,8)}),1)
- +[[1346,474],[1490,440]].map(([x,y],j)=>[34,54,74].map((r,i)=>`<path class="onda" style="--d:${i*.18}s" d="M${x-r*.7} ${y-r*.7}A${r} ${r} 0 0 1 ${x+r*.7} ${y-r*.7}" fill="none" stroke="#f0c45f" stroke-width="5" stroke-linecap="round"/>`).join('')).join('')+`</g></g>`;
+ const g=(k,x,y,s,o)=>metti(x,y,s,figura(L_(k),o)),lun=k=>k=='lei'||k=='b';
+ const dz=(k,gi)=>({passo:.9,girata:gi,capo:cap({chioma:lun(k)?'lunga':'raccolta',sorriso:1,...(k=='lei'?{benda:0,sopra:cor()}:{})}),dietro:bra(L_(k),[-28,-456],134,170,{posa:'presa',manica:.45,lato:-1}),davanti:bra(L_(k),[4,-458],48,8,{posa:'presa',manica:.45})});
+ h+=`<g class="danza"><g data-w="2">`+g('c',984,764,.56,dz('c',1))+g('b',1150,764,.56,dz('b'))+g('d',820,822,.7,dz('d'))+g('lei',1030,832,.7,dz('lei',1))+g('a',1238,822,.7,dz('a',1))+`</g>`
+ +`<g data-w="3,4">`+metti(1440,826,.74,figura(L_('saffo'),{manto:1,passo:.4,capo:SF({sorriso:1}),dietro:bra(L_('saffo'),[22,-456],-34,-76,{posa:'presa',manica:.4})+crotali(150,-650,12),davanti:bra(L_('saffo'),[2,-458],50,-56,{posa:'presa'})+crotali(126,-500,16)}),1)
+ +[[1322,330],[1346,440]].map(([x,y],j)=>[30,48,66].map((r,i)=>`<path class="onda" style="--d:${i*.18}s" d="M${x-r*.9} ${y+r*.45}A${r} ${r} 0 0 1 ${x-r*.45} ${y-r*.9}" fill="none" stroke="#f0c45f" stroke-width="5" stroke-linecap="round"/>`).join('')).join('')+`</g></g>`;
  // lacune: dove manca il testo manca anche il disegno
  h+=`<g class="lacuna"><path d="M1600 330L1572 352L1580 392L1548 420L1562 468L1530 500L1546 552L1516 588L1540 640L1506 672L1518 720L1470 742L1452 782L1392 790L1360 826L1290 822L1262 858L1200 852L1180 900H1600Z" fill="#e6d7b8"/><path d="M1600 330L1572 352L1580 392L1548 420L1562 468L1530 500L1546 552L1516 588L1540 640L1506 672L1518 720L1470 742L1452 782L1392 790L1360 826L1290 822L1262 858L1200 852L1180 900" fill="none" stroke="#b79f73" stroke-width="5"/><path d="M1128 300L1160 318L1196 306L1214 336L1204 372L1172 384L1150 372L1118 380L1104 346Z" fill="#e6d7b8" stroke="#b79f73" stroke-width="4"/><path d="M700 380L736 372L752 400L738 432L704 436L684 410Z" fill="#e6d7b8" stroke="#b79f73" stroke-width="4"/></g>`;
  return h};
@@ -405,76 +487,83 @@ const nostra=k=>S[k][2].replace(/\{[\d,]+:([^}]*)\}/g,'$1');
 const versi=(tit,k,nota,trad)=>`<h2>${tit}<small>${S[k][0]}</small></h2>${greco(k)}<p class="trad" data-p="1">${trad||nostra(k)}</p><p class="nota" data-p="2">${nota}</p>`;
 const SLIDE=[
 {id:'titolo',t:'I giorni della felicità',bg:'#251b38',scuro:1,passi:0,vp:'830 90 640 640',
- h:`<h1>I giorni della felicità</h1><p class="sotto">Saffo, fr. 94 Voigt</p>`,
+ h:`<h1>I giorni della felicità</h1><p class="sotto">Saffo, fr. 94 Voigt</p><p>Un addio, e i ricordi che lo rendono sopportabile.</p>`,
  n:['Il frammento ha due temi: il distacco e i ricordi. La presentazione li segue in quest’ordine.','La corona è aperta: si chiuderà nell’ultima slide. Il filo che la lega è una nostra idea grafica, non un elemento del testo: richiama le ghirlande «intrecciate» del v. 16.']},
-{id:'tiaso',t:'Saffo e il tiaso',bg:'#eeebf3',passi:2,vp:'690 -66 910 910',
- h:`<h2>Saffo e il tiaso</h2><p>Lesbo, tra il VII e il VI secolo a.C. Saffo è la guida di un gruppo di ragazze aristocratiche, unite dal culto di Afrodite e delle Muse.</p><p data-p="1">Insieme vivono il canto, la danza, i riti, le ghirlande, i profumi.</p><p class="nota" data-p="2">«Tiaso» è parola degli studiosi. Saffo dice ${g('ἑταῖραι')}, «compagne» (fr. 160).</p>`,
- n:['Saffo vive a Mitilene, è aristocratica come Alceo, è ostile a Pittaco e conosce l’esilio, probabilmente in Sicilia.','Il tiaso è il corrispettivo femminile dell’eterìa: una cerchia chiusa, con riti di iniziazione. Non era solo un «educandato»: era una comunità legata anche da rapporti omoerotici.','L’immagine di Saffo «maestra» è discussa: Parker (1993) e Stehle (1997) l’hanno contestata.','Nel disegno le ragazze portano già ciò che tornerà nei ricordi: la corona, l’unguentario, i crotali.']},
-{id:'percorso',t:'Il percorso di una ragazza',bg:'#eeebf3',passi:1,vp:'100 190 1360 440',intero:1,
- h:`<h2>Il percorso di una ragazza</h2><ol class="tappe"><li style="left:116px"><b>Arrivo</b>Da Lesbo o dalle città della Ionia</li><li style="left:524px"><b>Vita comune</b>Canto, danza, riti, feste</li><li class="qui-94" style="left:884px"><b>Partenza</b><span data-p="1">Qui nasce il fr. 94</span></li><li style="left:1242px"><b>Ricordo</b>Il canto unisce chi parte e chi resta</li></ol>`,
- n:['La permanenza nel tiaso è un passaggio: la separazione è prevista fin dall’inizio.','Il legame è di philía: chi è amico custodisce il ricordo dell’altro.','Altre compagne nei frammenti: Anattoria (fr. 16), Attide (frr. 49 e 96).']},
+{id:'saffo',t:'Saffo',bg:'#eeebf3',passi:2,vp:'800 40 780 804',
+ h:`<h2>Saffo</h2><p>Vive a Mitilene, sull’isola di Lesbo, tra il VII e il VI secolo a.C. Compone lirica monodica in dialetto eolico: versi per una voce sola, cantati con l’accompagnamento della lira.</p><p data-p="1">È aristocratica, come il contemporaneo Alceo, di cui condivide la posizione politica. A Mitilene le famiglie nobili si contendono il potere: ostile al regime di Pittaco, Saffo conosce l’esilio, probabilmente in Sicilia.</p><p class="nota" data-p="2">In questa società divisa in gruppi chiusi gli uomini si riuniscono nelle eterìe, le ragazze nel tiaso.</p>`,
+ n:['Lesbo è di fronte alla costa dell’Asia Minore, vicina alla Lidia e alla sua capitale, Sardi: un mondo che tornerà nei profumi e, forse, al v. 22.','Saffo potrebbe essere stata coinvolta nelle repressioni politiche: l’esilio è attestato, i dettagli no.']},
+{id:'tiaso',t:'Il tiaso',bg:'#eeebf3',passi:2,vp:'690 110 910 734',
+ h:`<h2>Il tiaso</h2><p>È il gruppo di ragazze aristocratiche riunito intorno a Saffo e legato al culto di Afrodite e delle Muse. Corrisponde, al femminile, all’eterìa di Alceo: una cerchia chiusa, con riti di iniziazione.</p><p data-p="1">A lungo è stato visto come un collegio. L’aspetto educativo c’era, ma il tiaso era soprattutto una comunità, unita anche da rapporti omoerotici, che coltivava un ideale di raffinatezza: canto, danza, ghirlande, profumi, riti.</p><p class="nota" data-p="2">«Tiaso» è parola degli studiosi. Saffo dice ${g('ἑταῖραι')}, «compagne» (fr. 160).</p>`,
+ n:['L’immagine di Saffo «maestra» di una scuola poggia in parte su testimonianze tarde: Parker (1993) e Stehle (1997) l’hanno contestata.','Il lessico bizantino Suda ricorda come allieve Anagora di Mileto, Gongila di Colofone ed Eunica di Salamina.','Nel disegno le ragazze portano già ciò che tornerà nei ricordi: la corona, l’unguentario, i crotali.']},
+{id:'legame',t:'Saffo e le sue ragazze',bg:'#eeebf3',passi:0,vp:'840 40 760 804',
+ h:`<h2>Saffo e le sue ragazze</h2><div class="quattro"><div><h3>Una guida</h3><p>Più adulta, trasmette grazia, eleganza e conoscenza dei riti con il canto, il gesto e l’esempio.</p></div><div><h3>Philía</h3><p>Il legame è reciproco: chi è amico custodisce il ricordo dell’altro.</p></div><div><h3>Eros</h3><p>L’affetto ha anche una dimensione erotica, sotto il segno di Afrodite: lo vedremo ai vv. 21-23.</p></div><div><h3>Memoria</h3><p>La separazione è inevitabile. Ricordare è il modo di far parte del gruppo anche da lontane.</p></div></div>`,
+ n:['Il desiderio, nel frammento, sembra condiviso dal gruppo più che chiuso in una coppia.','I Greci arcaici cantavano l’eros senza i tabù di tanta lirica moderna.','Philía e memoria sono la chiave del fr. 94: Saffo chiede di essere ricordata e, in cambio, ricorda.']},
+{id:'percorso',t:'Il percorso di una ragazza',bg:'#eeebf3',passi:1,vp:'90 170 1350 450',intero:1,
+ h:`<h2>Il percorso di una ragazza</h2><ol class="tappe"><li style="left:116px"><b>Arrivo</b>Le ragazze vengono da Lesbo o anche da altre città della Ionia.</li><li style="left:510px"><b>Vita comune</b>Canto, danza, riti e feste: una preparazione alla vita adulta.</li><li class="qui-94" style="left:878px"><b>Partenza</b>È prevista fin dall’inizio. <span data-p="1"><strong>Qui nasce il fr. 94.</strong></span></li><li style="left:1242px"><b>Ricordo</b>Il canto tiene unite le assenti e chi resta.</li></ol>`,
+ n:['La permanenza nel tiaso è un passaggio: la separazione fa parte del suo scopo.','Altre compagne nei frammenti: Anattoria, lontana e rimpianta (fr. 16); Attide (frr. 49 e 96).']},
 {id:'foglio',t:'Il testo che ci è arrivato',bg:'#4f3878',scuro:1,passi:1,vp:'830 10 690 830',intero:1,
- h:`<h2>Il testo che ci è arrivato</h2><p>Una pergamena rovinata del VI secolo d.C., oggi a Berlino (P. Berol. 9722). I vv. 15-16 li cita anche Ateneo.</p><p class="piccola">In chiaro le parole integrate dagli studiosi. Il foglio qui è un disegno, non l’originale.</p><div class="parti" data-p="1"><span>Il distacco<small>vv. 1-8</small></span><span>I ricordi<small>vv. 9-29</small></span></div>`,
- n:['È uno dei frammenti più estesi di Saffo. Il testo peggiora soprattutto dal v. 18 in poi.','Metro: strofe di due gliconei e un tetrametro eolico.','Ateneo 15, 674d cita i vv. 15-16.','La poesia ha due movimenti: l’addio e, dentro l’addio, la memoria di ciò che c’era prima.']},
-{id:'apertura1',t:'Il distacco',bg:'#251b38',scuro:1,passi:0,apre:1,vp:'0 170 1600 674',intero:1,
- h:`<h2>Il distacco</h2><p class="sotto">vv. 1-8</p>`,
+ h:`<h2>Il testo che ci è arrivato</h2><p>È uno dei frammenti più estesi di Saffo, eppure è pieno di vuoti. Lo conserva una pergamena rovinata del VI secolo d.C., oggi a Berlino (P. Berol. 9722). Ateneo cita i vv. 15-16.</p><p>Il metro: strofe di due gliconei e un tetrametro eolico.</p><div class="parti" data-p="1"><span>Il distacco<small>vv. 1-8</small><i>il dolore di adesso, le parole dell’addio</i></span><span>I ricordi<small>vv. 9-29</small><i>i giorni felici richiamati alla memoria</i></span></div><p class="piccola">In chiaro le parole integrate dagli studiosi. Il foglio è un disegno, non l’originale.</p>`,
+ n:['Di Saffo ci è arrivato ciò che il caso ha salvato: un brandello di foglio, o la citazione di un autore antico.','Il testo peggiora soprattutto dal v. 18 in poi.','La poesia ha due movimenti: l’addio e, dentro l’addio, la memoria di ciò che c’era prima.']},
+{id:'apertura1',t:'Il distacco',bg:'#251b38',scuro:1,passi:0,apre:1,parte:1,vp:'0 150 1600 694',intero:1,
+ h:`<h2>Il distacco</h2><p class="sotto">vv. 1-8</p><p class="tesi">Una ragazza ha lasciato il gruppo. Saffo, rimasta sola, rivive il momento dell’addio e le parole che si sono dette.</p>`,
  n:['Prima parte. Da qui il colore scompare: tornerà con i ricordi.','Tre tempi uno dentro l’altro: adesso (v. 1), l’addio (vv. 2-8), prima (vv. 9-29).']},
-{id:'adesso',t:'Adesso',bg:'#251b38',scuro:1,passi:2,vp:'900 100 700 740',
- h:versi('Adesso',0,`${g('Τεθνάκην')} è un perfetto: non «morire», ma «essere morta».`),
- n:['Il dolore è tale che la morte sembra preferibile.',`${g('δ’')} mostra che prima c’era almeno un altro verso: l’inizio è perduto.`,`${g('κατελίμπανεν')} è un imperfetto: l’abbandono è visto mentre accade.`,'Nel disegno Saffo è già sola: il filo esce dalla scena.']},
-{id:'ragazza',t:'Parla la ragazza',bg:'#251b38',scuro:1,passi:2,vp:'850 24 800 800',
- h:versi('Parla la ragazza',1,'«Soffriamo»: il dolore è di tutte e due.'),
- n:['La poetessa si nomina per bocca della ragazza: «Psappho».',`${g('ἀέκοισα')}, «controvoglia»: la partenza non è una scelta.`,`Ricordate ${g('πεπόνθαμεν')}, «soffriamo»: lo stesso verbo tornerà rovesciato al v. 11.`]},
-{id:'saluto',t:'Risponde Saffo',bg:'#251b38',scuro:1,passi:2,vp:'800 110 800 734',
- h:versi('Risponde Saffo',2,'Non la trattiene: le chiede di andare lieta e di ricordare.'),
- n:['Saffo consola e incoraggia, anche se è lei a soffrire di più.',`${g('πεδήπομεν')} è plurale: «ti stavamo vicino», forse a nome di tutto il gruppo.`,'Per alcuni «rallegrandoti» è solo una formula di saluto, come il latino vale.']},
-{id:'partenza',t:'Una partenza prevista',bg:'#3f2d62',scuro:1,passi:2,vp:'790 140 760 760',
- h:`<h2>Una partenza prevista</h2><p>Finita l’iniziazione, la ragazza lascia il tiaso. Forse per le nozze: il frammento non lo dice.</p><p data-p="1">Nell’<i>Odissea</i> (8, 461 s.) Nausicaa saluta Odisseo chiedendogli di ricordarsi di lei.</p><p class="nota" data-p="2">Saffo chiede la stessa cosa. In cambio, però, offre i ricordi.</p>`,
- n:['Le nozze sono la spiegazione più diffusa, non un dato del testo.','In Omero e in Saffo chi resta, e soffre di più, chiede di non essere dimenticata.','La nave è un’immagine nostra, legata al paragone con Odisseo.','Passaggio alla seconda parte: i ricordi sono il dono di Saffo a chi parte.']},
-{id:'apertura2',t:'I ricordi',bg:'#f2c1cd',passi:0,apre:1,vp:'620 90 980 754',
- h:`<h2>I ricordi</h2><p class="sotto">vv. 9-29</p>`,
+{id:'adesso',t:'Adesso',bg:'#251b38',scuro:1,parte:1,passi:2,vp:'780 70 820 774',
+ h:versi('Adesso',0,`Il frammento si apre su un dolore già presente. Il perfetto ${g('τεθνάκην')} non dice «morire» ma «essere morta»: uno stato, non un gesto. Poi comincia il ricordo: l’imperfetto ${g('κατελίμπανεν')} mostra l’abbandono mentre accade.`),
+ n:['Il dolore è tale che la morte sembra preferibile, e a soffrire di più è la poetessa.',`${g('δ’')} mostra che prima c’era almeno un altro verso: l’inizio è perduto.`,`${g('ἀδόλως')} è «senza inganno»: ${g('ἀ')} privativo e ${g('δόλος')}. Saffo garantisce la sincerità di quello che dice.`,'Nel disegno Saffo è già sola: il filo esce dalla scena.']},
+{id:'ragazza',t:'Parla la ragazza',bg:'#251b38',scuro:1,parte:1,passi:2,vp:'850 24 800 800',
+ h:versi('Parla la ragazza',1,`La poetessa si nomina attraverso la voce dell’altra. «Soffriamo» è al plurale: il dolore è di tutte e due. ${g('Ἀέκοισα')}, «controvoglia», dice che partire non è una scelta, e ${g('ἦ μάν')}, «davvero», è una formula solenne che viene da Omero.`),
+ n:[`Ricordate ${g('πεπόνθαμεν')}, «soffriamo»: lo stesso verbo tornerà rovesciato al v. 11.`,'Il discorso diretto porta la scena dell’addio davanti a chi ascolta.']},
+{id:'saluto',t:'Risponde Saffo',bg:'#251b38',scuro:1,parte:1,passi:2,vp:'800 60 800 784',
+ h:versi('Risponde Saffo',2,`Saffo non la trattiene: la incoraggia ad andare lieta e chiede in cambio di essere ricordata. ${g('Πεδήπομεν')}, «ti stavamo vicino», è al plurale, forse a nome di tutto il gruppo: chi parte lascia una comunità, non una persona sola.`),
+ n:['Saffo consola, anche se è lei a soffrire di più.','Per alcuni «rallegrandoti» è solo una formula di saluto, come il latino vale.',`${g('πεδήπομεν')} parte da «seguire» e arriva ad «avere a cuore».`]},
+{id:'partenza',t:'Una partenza prevista',bg:'#3f2d62',scuro:1,parte:1,passi:2,vp:'790 140 760 760',
+ h:`<h2>Una partenza prevista</h2><p>Finita l’iniziazione, la ragazza torna nel mondo esterno per diventare moglie e madre: il distacco fa parte dello scopo del tiaso. Il frammento però non dice perché parta. Le nozze sono la spiegazione più diffusa, non un dato del testo.</p><p data-p="1">Anche nell’<i>Odissea</i> (8, 461 s.) c’è un addio così: Nausicaa saluta Odisseo e gli chiede di ricordarsi di lei. Chi soffre di più chiede di restare nella memoria dell’altro.</p><p class="nota" data-p="2">Saffo fa la stessa richiesta, ma aggiunge qualcosa: in cambio offre i ricordi.</p>`,
+ n:['La nave è un’immagine nostra, legata al paragone con Odisseo.','Per Saffo l’amore si fa sofferenza e poi ricordo di giorni felici: succede nel fr. 94 e nel fr. 96.','Passaggio alla seconda parte: i ricordi sono il dono di Saffo a chi parte.']},
+{id:'apertura2',t:'I ricordi',bg:'#f2c1cd',passi:0,apre:1,parte:2,vp:'690 60 910 784',
+ h:`<h2>I ricordi</h2><p class="sotto">vv. 9-29</p><p class="tesi">Saffo li riannoda per entrambe, ma forse più per sé: una vita in comune fatta di raffinata sensualità, che torna attraverso la vista, l’olfatto e il tatto.</p>`,
  n:['Seconda parte. Le stesse due figure della prima, ora vicine e a colori: il ricordo annulla la distanza.']},
-{id:'svolta',t:'La svolta',bg:'#f2c1cd',passi:2,vp:'616 690 984 150',
- h:`<p class="verbo" lang="grc">πεπόνθαμεν</p><p>«soffriamo», v. 4</p>`,
- h2:`<div data-p="1"><p class="verbo" lang="grc">ἐπάσχομεν</p><p style="font-size:40px;margin-top:6px">«provavamo», v. 11. È lo stesso verbo, ${g('πάσχω')}.</p></div><div data-p="2">${greco(3)}<p class="trad" style="margin-top:18px">Se invece no, io ti voglio ricordare…\nquante cose tenere e belle provavamo.</p></div>`,
- n:['La consolazione sta in questo passaggio: lo stesso verbo del dolore diventa quello delle cose belle.',`${g('θέλω')}, «voglio», al v. 1 era rivolto alla morte; al v. 9 è rivolto al ricordo.`,'Al v. 10 c’è una lacuna che non si riesce a integrare.']},
-{id:'corone',t:'Le corone',bg:'#e8ae35',segno:'#7d2246',passi:2,vp:'700 0 900 844',
- h:versi('Le corone',4,'La vista. Il ricordo comincia dagli occhi: Saffo la guarda, «accanto a me».'),
- n:[`Fate clic sulle parole sottolineate: ${g('ἴων')} accende le viole, ${g('βρόδων')} le rose, ${g('κροκίων')} i crochi.`,`${g('π‹ε›ρεθήκα‹ο›')}: «ti mettesti intorno». È il gesto che si compie nel disegno.`,'I crochi sono una congettura: altri leggono «salvie». Il croco disegnato è quello dello zafferano, viola chiaro con gli stimmi rossi.']},
-{id:'ghirlande',t:'Le ghirlande',bg:'#2f5a45',scuro:1,segno:'#f0c45f',passi:2,vp:'720 0 880 844',
- h:versi('Le ghirlande',5,`${g('Ἀπαλός')}, «delicato», è parola cara a Saffo: la ritroviamo al v. 22, per le fanciulle.`),
- n:[`${g('ὐπαθύμιδες')}: ghirlande da portare al collo.`,'È la ragazza che si adorna, e Saffo la osserva.','«Primaverili» è un’integrazione di Blass.',`${g('πλέκταις')}, «intrecciate»: è la parola da cui nasce il filo di queste slide.`]},
-{id:'profumi',t:'I profumi',bg:'#c3b0ea',segno:'#7d2246',passi:2,vp:'700 0 900 844',
- h:versi('I profumi',6,'L’olfatto. Un unguento «da re», che Plinio collega ai re di Persia.'),
- n:[`${g('βρενθεῖον')} è un profumo pregiato di fiori.`,`${g('ἐξαλείψαο')}: «ti ungesti». Per questo traduciamo «unguento» e non «profumo».`,'Il vaso è ispirato agli unguentari corinzi dell’epoca di Saffo, decorati con leoni e rosette.']},
-{id:'coltri',t:'Le coltri',bg:'#6b1d3f',scuro:1,segno:'#f0c45f',passi:2,vp:'700 90 900 754',
- h:versi('Le coltri',7,'Il tatto. La morbidezza dei giacigli, la tenerezza, il desiderio appagato.'),
- n:['I Greci arcaici cantavano l’eros senza i tabù di tanta lirica moderna.',`${g('πόθος')} è il desiderio di chi è assente o non ancora raggiunto.`,'Il letto è vuoto: è un ricordo, e il v. 22 è in gran parte perduto. Secondo una ricostruzione qui era nominata Sardi, in Lidia.']},
-{id:'riti',t:'I riti',bg:'#a9c3e6',segno:'#ad3660',passi:2,vp:'720 90 880 754',
- h:versi('I riti',8,'Una catena di negazioni per dire «sempre insieme».',`e non c’era alcuna festa nuziale\nné alcun rito sacro\nné … da dove noi eravamo assenti`),
- n:['Feste e riti a cui le due partecipavano inseparabili: nel corteo sono le ultime due figure.',`${g('ἄμμες')}, «noi»: dopo tanti «tu», ora la coppia è un soggetto solo.`,'«Festa nuziale» è un’integrazione di Bowra.']},
-{id:'bosco',t:'Il bosco e la danza',bg:'#17384a',scuro:1,segno:'#f0c45f',passi:2,vp:'680 0 920 844',
- h:versi('Il bosco e la danza',9,'L’udito. Qui il testo si spezza, e il disegno con lui.',`non bosco sacro … non danza\n… lo strepito dei crotali\n…`),
- n:['Sicuri sono il «bosco sacro» e lo «strepito». «Danza» è un’integrazione di Lobel e Page, «crotali» di Theander.','I crotali sono strumenti a percussione, simili a nacchere.','I pezzi mancanti del disegno sono le lacune del testo.']},
-{id:'confronto',t:'Due parole, tre traduzioni',bg:'#eeebf3',passi:1,
- h:`<h2>Due parole, tre traduzioni</h2><div class="voci"><span class="vuoto"></span><span class="chi">La nostra</span><span class="chi">Libro di testo</span><span class="chi">Camillo Neri</span><hr><span class="gr"><span lang="grc">πεδήπομεν</span><small>Il distacco, v. 8</small></span><span class="v">ti stavamo vicino</span><span class="v">t’amammo</span><span class="v">ci stavi a cuore</span><hr><span class="gr"><span lang="grc">ἐξίης πόθον</span><small>I ricordi, v. 23</small></span><span class="v">appagavi il desiderio</span><span class="v">placavi spasimi d’amore</span><span class="v">scacciavi il desiderio</span></div><p class="nota" data-p="1">La nostra resta vicina al greco. Il libro cerca il ritmo dell’endecasillabo. Neri traduce un testo con meno integrazioni.</p>`,
- n:[`${g('πεδήπομεν')}: da «seguire» a «avere a cuore».`,`${g('ἐξίης')}: letteralmente «mandavi fuori», quindi scacciavi o appagavi.`,'Il confronto completo, strofa per strofa, è nella pagina di lettura.']},
+{id:'svolta',t:'La svolta',bg:'#f2c1cd',parte:2,passi:2,vp:'616 690 984 150',
+ h:`<p class="verbo" lang="grc">πεπόνθαμεν</p><p class="reso">«soffriamo», v. 4</p><p>È il verbo ${g('πάσχω')} al perfetto, detto dalla ragazza nell’addio: un dolore che pesa ancora sul presente.</p>`,
+ h2:`<div data-p="1"><p class="verbo" lang="grc">ἐπάσχομεν</p><p class="reso">«provavamo», v. 11</p><p style="margin-top:14px">Saffo riprende lo stesso verbo e lo rovescia: non più il dolore, ma le cose belle vissute insieme. La consolazione sta in questo passaggio.</p></div><div data-p="2">${greco(3)}<p class="trad" style="margin-top:12px">Se invece no, ma io ti voglio ricordare…\nquante cose tenere e belle provavamo.</p></div>`,
+ n:[`Cambia anche ${g('θέλω')}, «voglio»: al v. 1 era rivolto alla morte, al v. 9 al ricordo.`,'Al v. 10 c’è una lacuna: le integrazioni proposte non convincono.','«Tenere» è in gran parte integrato.']},
+{id:'corone',t:'Le corone',bg:'#e8ae35',segno:'#7d2246',parte:2,fiore:'viola',passi:2,vp:'720 0 880 844',
+ h:versi('Le corone',4,`Il ricordo comincia dagli occhi: viole, rose e crochi posati sul capo, e Saffo che guarda, «accanto a me». Il verbo è al medio, «ti mettesti intorno»: è la ragazza che si adorna. I crochi sono una congettura, altri leggono «salvie».`),
+ n:[`Fate clic sulle parole sottolineate: ${g('ἴων')} accende le viole, ${g('βρόδων')} le rose, ${g('κροκίων')} i crochi.`,'Il croco disegnato è quello dello zafferano: viola chiaro, con gli stimmi rossi.',`${g('βρόδων')} è la forma eolica di ${g('ῥόδων')}.`]},
+{id:'ghirlande',t:'Le ghirlande',bg:'#2f5a45',scuro:1,segno:'#f0c45f',parte:2,fiore:'rosa',passi:2,vp:'740 0 880 844',
+ h:versi('Le ghirlande',5,`Dal capo lo sguardo scende al collo. Le ${g('ὐπαθύμιδες')} erano ghirlande da portare sul petto, vicino al viso. ${g('Ἀπαλός')}, «delicato», è parola cara a Saffo: torna al v. 22, per le fanciulle. «Primaverili» è un’integrazione di Blass.`),
+ n:['È la ragazza che si adorna, e Saffo la osserva.','Altri integrano «gettasti» (Theander) o «amabili» (Schubart) al posto di «primaverili».',`${g('πλέκταις')}, «intrecciate»: è la parola da cui nasce il filo di queste slide.`]},
+{id:'profumi',t:'I profumi',bg:'#c3b0ea',segno:'#7d2246',parte:2,fiore:'croco',passi:2,vp:'700 0 900 844',
+ h:versi('I profumi',6,`Ora la memoria passa per l’olfatto. ${g('Βρενθεῖον')} è un profumo pregiato di fiori; «da re» è un unguento che Plinio collega ai re di Persia. La bellezza curata è un ideale aristocratico e un segno del legame con Afrodite.`),
+ n:[`${g('ἐξαλείψαο')}: «ti ungesti». Per questo traduciamo «unguento» e non «profumo».`,'Il vaso è ispirato agli unguentari corinzi dell’epoca di Saffo, decorati con leoni e rosette.','Da qui in poi il testo è molto danneggiato.']},
+{id:'coltri',t:'Le coltri',bg:'#6b1d3f',scuro:1,segno:'#f0c45f',parte:2,fiore:'viola',passi:2,vp:'700 90 900 754',
+ h:versi('Le coltri',7,`È la memoria del tatto: la morbidezza dei giacigli su cui le ragazze condividono l’intimità amorosa. ${g('Πόθος')} è il desiderio di chi è assente o non ancora raggiunto. I Greci arcaici lo cantavano senza i tabù di tanta lirica moderna.`),
+ n:['Il letto è vuoto: è un ricordo, e il v. 22 è in gran parte perduto.','Secondo una ricostruzione al v. 22 era nominata Sardi, capitale della Lidia, allora importante per Lesbo sul piano culturale e commerciale.']},
+{id:'riti',t:'I riti',bg:'#a9c3e6',segno:'#ad3660',parte:2,fiore:'rosa',passi:2,vp:'740 60 880 784',
+ h:versi('I riti',8,`Feste e riti sacri a cui Saffo e la ragazza partecipavano inseparabili. La serie di negazioni vale un «sempre»: non c’era luogo da cui noi fossimo assenti. E ${g('ἄμμες')}, «noi», unisce l’«io» e il «tu» dei versi precedenti.`,`e non c’era alcuna festa nuziale\nné alcun rito sacro\nné … da dove noi eravamo assenti`),
+ n:['Nel corteo Saffo e la ragazza sono le ultime due figure.','«Festa nuziale» è un’integrazione di Bowra; nell’edizione di Neri qui c’è una lacuna.']},
+{id:'bosco',t:'Il bosco e la danza',bg:'#17384a',scuro:1,segno:'#f0c45f',parte:2,fiore:'croco',passi:2,vp:'680 0 920 844',
+ h:versi('Il bosco e la danza',9,`Alla fine, un suono. Di sicuro si leggono un bosco sacro, dove camminare insieme, e uno strepito. La «danza» è un’integrazione di Lobel e Page, i «crotali» di Theander. Poi il testo si perde, e il disegno con lui.`,`non bosco sacro … non danza\n… lo strepito dei crotali\n…`),
+ n:['I crotali sono strumenti a percussione, simili a nacchere.','I pezzi mancanti del disegno sono le lacune del testo.']},
+{id:'confronto',t:'Tre parole, tre traduzioni',bg:'#eeebf3',passi:1,
+ h:`<h2>Tre parole, tre traduzioni</h2><div class="voci"><span class="vuoto"></span><span class="chi">La nostra<small>Segue l’ordine e le forme del greco, anche a costo di un italiano meno scorrevole.</small></span><span class="chi">Libro di testo<small>Volge il greco in endecasillabi: per il ritmo amplia e riformula.</small></span><span class="chi">Camillo Neri<small>Traduce una sua edizione, che integra molto meno.</small></span><hr><span class="gr"><span lang="grc">ἀδόλως</span><small>Il distacco, v. 1</small></span><span class="v">francamente</span><span class="v">senza fingere</span><span class="v">certo</span><hr><span class="gr"><span lang="grc">πεδήπομεν</span><small>Il distacco, v. 8</small></span><span class="v">ti stavamo vicino</span><span class="v">t’amammo</span><span class="v">ci stavi a cuore</span><hr><span class="gr"><span lang="grc">ἐξίης πόθον</span><small>I ricordi, v. 23</small></span><span class="v">appagavi il desiderio</span><span class="v">placavi spasimi d’amore</span><span class="v">scacciavi il desiderio</span></div><p class="nota" data-p="1">Solo «senza fingere» fa sentire l’inganno negato in ${g('ἀδόλως')}. Dove il nostro testo accoglie una congettura, spesso Neri lascia i puntini.</p>`,
+ n:[`${g('ἐξίης')}: letteralmente «mandavi fuori», quindi scacciavi o appagavi.`,'Il libro aggiunge immagini assenti nel greco: «mi si spezza il cuore» per «controvoglia», la «luce» sul corpo al v. 18.','Il confronto completo, strofa per strofa, è nella pagina di lettura.']},
 {id:'fine',t:'Che cosa resta?',bg:'#251b38',scuro:1,passi:1,vp:'830 90 640 640',
- h:`<h2>Che cosa resta?</h2><p>Noi affidiamo i ricordi a foto e chat. Saffo li affida a fiori, profumi, gesti. E alle parole.</p><div data-p="1"><p class="greco" lang="grc">χαίροισ’ ἔρχεο κἄμεθεν<br>μέμναισ’</p><p style="margin-top:14px">Rallegrandoti vai e di me ricordati.</p></div>`,
- n:['La corona si chiude: il distacco resta, ma la memoria lo tiene insieme.','Domande per la classe: un distacco previsto fa meno male? Che cosa resta di più, una foto o una parola?']}];
+ h:`<h2>Che cosa resta?</h2><p>Anche noi partiamo: la fine del liceo, un anno all’estero. Un distacco previsto fa meno male?</p><p>Noi affidiamo i ricordi a foto e chat. Saffo li affida a fiori, profumi e gesti, e alle parole. Che cosa resta di più?</p><div data-p="1"><p class="greco" lang="grc">χαίροισ’ ἔρχεο κἄμεθεν<br>μέμναισ’</p><p style="margin-top:12px">Rallegrandoti vai e di me ricordati.</p></div>`,
+ n:['La corona si chiude: il distacco resta, ma la memoria lo tiene insieme.','Il tiaso era una comunità con riti e regole che oggi non abbiamo: il sentimento ci è vicino, il mondo in cui nasce molto meno.']}];
 
 const $=id=>document.getElementById(id),palco=$('palco');
-const FIORI={11:'viola',12:'rosa',13:'croco',14:'viola',15:'rosa',16:'croco'};
+document.body.insertAdjacentHTML('afterbegin',SFUMATURE);
+const primo=n=>SLIDE.findIndex(s=>s.parte==n),dopo=SLIDE.findIndex((s,i)=>i>primo(2)&&!s.parte);
 palco.insertAdjacentHTML('afterbegin',SLIDE.map((s,i)=>`<section class="slide ${s.scuro?'scuro':''} ${s.apre?'apre':''}" id="s-${s.id}" style="--bg:${s.bg};${s.segno?`--segno:${s.segno}`:''}" aria-label="${i+1}. ${s.t}">${SC[s.id]?`<svg class="arte" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${SC[s.id]()}</svg>`:''}<div class="txt">${s.h}</div>${s.h2?`<div class="txt dopo">${s.h2}</div>`:''}</section>`).join(''));
 const sez=[...palco.querySelectorAll('.slide')];
 // parole greche collegate a una parte del disegno
 sez.forEach(x=>x.querySelectorAll('.w').forEach(w=>{if([...x.querySelectorAll('[data-w]')].some(d=>d.dataset.w.split(',').includes(w.dataset.i)))w.classList.add('img')}));
-$('nodi').innerHTML=SLIDE.map((s,i)=>(i==4?'<span>Il distacco</span>':i==9?'<span>I ricordi</span>':i==17?'<span aria-hidden="true"></span>':'')+`<button class="nodo ${FIORI[i]?'fiorito':''}" title="${s.t}" aria-label="Vai alla slide ${i+1}, ${s.t}">${FIORI[i]?`<svg viewBox="-20 -20 40 40" aria-hidden="true">${F[FIORI[i]]()}</svg>`:''}</button>`).join('');
+$('nodi').innerHTML=SLIDE.map((s,i)=>(i==primo(1)?'<span>Il distacco</span>':i==primo(2)?'<span>I ricordi</span>':i==dopo?'<span aria-hidden="true"></span>':'')+`<button class="nodo ${s.fiore?'fiorito':''}" title="${s.t}" aria-label="Vai alla slide ${i+1}, ${s.t}">${s.fiore?`<svg viewBox="-20 -20 40 40" aria-hidden="true">${F[s.fiore]()}</svg>`:''}</button>`).join('');
 const nodi=[...document.querySelectorAll('.nodo')],parti=[...document.querySelectorAll('#nodi span')];
 let ora=0,passo=0,vert=false,fin=null;
 function mostra(){sez.forEach((x,i)=>{x.classList.toggle('qui',i==ora);x.inert=i!=ora;const p=i==ora?passo:0;x.classList.toggle('p1',p>0);x.classList.toggle('p2',p>1)});
  nodi.forEach((n,i)=>{n.classList.toggle('fatto',i<=ora);n.classList.toggle('qui',i==ora);i==ora?n.setAttribute('aria-current','step'):n.removeAttribute('aria-current')});
- parti[0].classList.toggle('qui',ora>3&&ora<9);parti[1].classList.toggle('qui',ora>8&&ora<17);
+ parti[0].classList.toggle('qui',SLIDE[ora].parte==1);parti[1].classList.toggle('qui',SLIDE[ora].parte==2);
  history.replaceState(null,'','#'+(ora+1));document.title=SLIDE[ora].t+' | Saffo, fr. 94';chiudi();note()}
 function vai(i,p=0){i=Math.max(0,Math.min(SLIDE.length-1,i));ora=i;passo=Math.min(p,SLIDE[i].passi);mostra()}
 const avanti=()=>{if(passo<SLIDE[ora].passi){passo++;mostra()}else if(ora<SLIDE.length-1)vai(ora+1)};
