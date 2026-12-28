@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I giorni della felicità: Saffo, fr. 94</title>
+<meta name="claude:search" content="Presentazione interattiva sul frammento 94 Voigt di Saffo. Introduce Saffo e il tiaso, spiega il tema del distacco e dei ricordi con immagini cliccabili, offre il testo greco con analisi parola per parola e traduzione affiancata, confronta tre traduzioni e chiude sull'attualità.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<style>
+:root{--notte:#251b38;--viola:#4f3878;--lino:#eeebf3;--carta:#fbfafd;--inch:#221b2f;--tenue:#655a78;--croco:#e3a21f;--rosa:#ad3660;--foglia:#3f6b4a;
+--gr:'GFS Didot','Times New Roman',serif;--it:'Alegreya Sans','Gill Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{background:var(--lino);color:var(--inch);font:20px/1.55 var(--it)}
+h2{font:400 clamp(30px,4vw,46px)/1.1 var(--gr);margin-bottom:22px}h3{font:700 20px/1.3 var(--it);color:var(--viola);margin-bottom:6px}
+section{padding:70px max(22px,calc(50% - 540px))}p{max-width:68ch}p+p{margin-top:12px}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+button:focus-visible,a:focus-visible{outline:3px solid var(--croco);outline-offset:2px}
+.due{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.pill{border:1.5px solid var(--viola);color:var(--viola);border-radius:99px;padding:4px 16px;font-size:17px;text-decoration:none;display:inline-block}
+.pill[aria-pressed=true]{background:var(--viola);color:#fff}
+[hidden]{display:none!important}
+@media(max-width:760px){.due{grid-template-columns:1fr;gap:24px}section{padding-top:44px;padding-bottom:44px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--notte);display:flex;gap:26px;justify-content:center;padding:11px 16px;overflow-x:auto;white-space:nowrap;font-size:17px}
+nav a{color:#ddd4ee;text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{background:var(--notte);color:var(--lino);min-height:calc(100vh - 50px);display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:30px}
+.hero .v{font:400 clamp(28px,3.5vw,50px)/1.4 var(--gr)}
+.hero h1{font:400 26px/1.3 var(--gr);color:#f0c45f;margin-top:30px}
+.hero svg{width:100%;max-height:60vh}
+@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0}}
+</style>
+<nav aria-label="Sezioni"><a href="#saffo">Saffo e il tiaso</a><a href="#poesia">Il componimento</a><a href="#distacco">Il distacco</a><a href="#ricordi">I ricordi</a><a href="#testo">Il testo</a><a href="#confronto">Traduzioni</a><a href="#oggi">Oggi</a></nav>
+<section class="hero">
+<div><p class="v" lang="grc">Τεθνάκην δ’ ἀδόλως θέλω·<br>ἄ με ψισδομένα κατελίμπανεν</p><h1>I giorni della felicità. Saffo, fr. 94 Voigt</h1></div>
+<svg id="corona-hero" viewBox="0 0 200 200" aria-hidden="true"></svg>
+</section>
+
+<style>#saffo .intro{margin-bottom:34px}
+.cerchio{display:grid;grid-template-columns:minmax(0,1.1fr) 1fr;gap:40px;align-items:center}
+.ruota{position:relative;aspect-ratio:1;max-width:520px;width:100%;margin:0 auto}
+.ruota>svg{position:absolute;inset:0;width:100%;height:100%}
+.ruota button{position:absolute;width:29%;aspect-ratio:1;margin:-14.5%;border-radius:50%;background:var(--carta);border:2px solid var(--viola);font:400 clamp(14px,1.5vw,18px)/1.2 var(--gr);padding:4px}
+.ruota button[aria-pressed=true]{background:var(--viola);color:#fff}
+.centro{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:400 clamp(24px,3vw,36px) var(--gr);color:var(--rosa)}
+#att{min-height:220px;border-top:3px solid var(--croco);padding-top:16px}#att .nel{margin-top:14px;font-size:18px;color:var(--tenue)}
+.rapporti{display:grid;grid-template-columns:1fr 1fr;gap:28px 44px;margin:20px 0 10px}.rapporti div{border-top:1px solid #cdc4dc;padding-top:14px}
+.ciclo{display:grid;grid-template-columns:repeat(4,1fr);margin:24px 0 8px;list-style:none;padding:0}
+.ciclo li{position:relative;padding:34px 16px 0 0;font-size:18px}
+.ciclo li::before{content:"";position:absolute;left:0;right:0;top:9px;height:3px;background:var(--viola)}
+.ciclo li::after{content:"";position:absolute;left:0;top:1px;width:19px;height:19px;border-radius:50%;background:var(--lino);border:3px solid var(--viola)}
+.ciclo li.qui::after{background:var(--croco);border-color:var(--croco)}.ciclo b{display:block;font:400 22px var(--gr)}
+.titoletto{margin-top:54px}
+#att .nel a{color:var(--viola);font-weight:700}
+@media(max-width:760px){.cerchio,.rapporti{grid-template-columns:1fr}.ciclo{grid-template-columns:1fr 1fr;row-gap:24px}}</style>
+<section id="saffo"><h2>Saffo e il tiaso</h2>
+<div class="due intro"><p>Saffo vive sull’isola di Lesbo, a Mitilene, tra il VII e il VI secolo a.C. Compone lirica monodica in dialetto eolico, cantata con l’accompagnamento della lira.</p>
+<p>Con «tiaso» si indica il gruppo di ragazze di famiglia aristocratica riunito intorno a lei, legato al culto di Afrodite e delle Muse. La parola è usata dagli studiosi moderni: nei frammenti Saffo parla di ἑταῖραι, «compagne» (fr. 160).</p></div>
+<div style="max-width:70ch;margin-bottom:34px"><h3>Lesbo, un mondo aristocratico</h3><p>Saffo appartiene all’aristocrazia, come il suo contemporaneo Alceo, di cui condivide la posizione politica. A Mitilene le famiglie nobili si contendono il potere: la poetessa è ostile al regime di Pittaco e, forse coinvolta nelle repressioni, conosce l’esilio, probabilmente in Sicilia. In questa società divisa in gruppi chiusi, gli uomini si riuniscono nelle eterìe e le ragazze nel tiaso.</p></div>
+<div class="due" style="margin-bottom:40px"><div><h3>Il corrispettivo dell’eterìa</h3><p>Come il mondo di Alceo è l’eterìa, il gruppo di uomini legati tra loro, così il mondo di Saffo è il tiaso: una cerchia aristocratica femminile, chiusa, unita dal culto di Afrodite, con veri riti di iniziazione.</p></div>
+<div><h3>Più di un «educandato»</h3><p>A lungo è stato visto come una specie di collegio per ragazze. L’aspetto educativo c’era, ma il tiaso era soprattutto una comunità di donne e fanciulle, legate anche da rapporti omoerotici, che coltivava un ideale di raffinatezza.</p></div></div>
+<h3>Che cosa si imparava e si viveva nel tiaso</h3>
+<div class="cerchio"><div class="ruota" id="ruota"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="35" fill="none" stroke="#8d7cae" stroke-width=".5" stroke-dasharray="1.5 1.5"/></svg><span class="centro" lang="grc">Ψάπφω</span></div><div id="att" aria-live="polite"></div></div>
+<h3 class="titoletto">Saffo e le sue ragazze</h3>
+<div class="rapporti">
+<div><h3>Una guida</h3><p>Saffo è più adulta e ha un ruolo di riferimento: con il canto, il gesto e l’esempio trasmette grazia, eleganza, conoscenza dei riti. È una preparazione alla vita adulta.</p></div>
+<div><h3>Un legame reciproco</h3><p>Il rapporto è di <i>philía</i>: chi è amico custodisce il ricordo dell’altro. Nel fr. 94 la ragazza soffre, Saffo consola, e al v. 8 parla al plurale, «ti volevamo bene», forse a nome di tutto il gruppo.</p></div>
+<div><h3>Eros</h3><p>L’affetto ha anche una dimensione erotica, evidente ai vv. 21-23, sotto il segno di Afrodite. I Greci arcaici la cantavano senza i tabù di tanta lirica moderna. Il desiderio qui sembra condiviso dal gruppo più che chiuso in una coppia.</p></div>
+<div><h3>La memoria</h3><p>La separazione è inevitabile. Resta ciò che si è fatto insieme, e la poesia lo conserva: ricordare è il modo di continuare a far parte del gruppo anche da lontane.</p></div></div>
+<h3 class="titoletto">Il percorso di una ragazza</h3>
+<ol class="ciclo"><li><b>Arrivo</b>Da Lesbo o anche da altre città della Ionia.</li><li><b>Vita comune</b>Canto, danza, riti, feste.</li><li class="qui"><b>Partenza</b>Il momento del fr. 94.</li><li><b>Ricordo</b>Il canto tiene unite le assenti e chi resta.</li></ol>
+<div class="due titoletto"><div><h3>Altre compagne nei frammenti</h3><p>Anattoria, lontana e rimpianta (fr. 16); Attide (frr. 49 e 96). Il lessico bizantino Suda ricorda come allieve Anagora di Mileto, Gongila di Colofone ed Eunica di Salamina.</p></div>
+<div><h3>Che cosa è discusso</h3><p>L’immagine di Saffo «maestra» di una scuola poggia in parte su testimonianze tarde: studiosi come Parker (1993) e Stehle (1997) l’hanno contestata.</p></div></div></section>
+
+<style>#poesia{background:var(--carta)}#poesia dt{font-weight:700;color:var(--viola)}#poesia dd{margin:0 0 14px}</style>
+<section id="poesia"><h2>Il componimento</h2><div class="due">
+<div><p>Il ricordo, e il tentativo di recuperare il tempo perduto, è un motivo ricorrente in Saffo. Questo è uno dei frammenti più estesi che abbiamo: i giorni felici con la persona amata aprono uno squarcio sulla vita del tiaso, un piccolo mondo chiuso, con ritmi diversi da quelli esterni.</p>
+<p>La scena ha due tempi: il momento dell’addio e, dentro di esso, la memoria di ciò che c’era stato prima.</p></div>
+<dl><dt>Testimoni</dt><dd>Papiro di Berlino 9722 fol. 2; Ateneo 15, 674d (vv. 15-16)</dd><dt>Metro</dt><dd>Strofe di due gliconei e un tetrametro eolico</dd><dt>Stato del testo</dt><dd>Lacunoso, soprattutto dal v. 18 in poi; le parentesi quadre racchiudono le integrazioni degli studiosi.</dd></dl></div>
+<p style="margin-top:22px;max-width:70ch">Se il testo è pieno di vuoti è anche perché di Saffo ci è arrivato ciò che il caso ha salvato: un brandello di papiro, o la citazione più o meno ampia di un autore antico.</p></section>
+
+<style>#distacco blockquote{border-left:4px solid var(--rosa);padding-left:20px;font:400 30px/1.5 var(--gr);margin-bottom:22px}
+.tempi{margin:8px 0 40px;display:grid;grid-template-columns:1fr 2.2fr 3.4fr;gap:4px}
+.tempi a{display:block;text-decoration:none;color:#fff;padding:14px 16px;font-size:18px;background:var(--rosa)}.tempi a:nth-child(2){background:var(--viola)}.tempi a:nth-child(3){background:var(--notte)}
+.tempi b{display:block;font:400 22px var(--gr)}
+.dialogo{display:grid;gap:14px;margin:40px 0}.voce{max-width:560px;padding:18px 24px;border-radius:22px;background:var(--carta)}
+.voce p.g{font:400 23px/1.6 var(--gr)}.voce small{display:block;color:var(--tenue);font-size:16px;margin-bottom:6px}
+.voce.lei{border-bottom-left-radius:3px}.voce.saffo{justify-self:end;background:var(--viola);color:#fff;border-bottom-right-radius:3px}.voce.saffo small{color:#d8cdee}
+@media(max-width:760px){.tempi{grid-template-columns:1fr}}</style>
+<section id="distacco"><h2>Il distacco</h2>
+<p style="margin-bottom:16px">Il frammento si muove su tre tempi, uno dentro l’altro.</p>
+<div class="tempi"><a href="#s1"><b>Adesso</b>Saffo dice di voler essere morta (v. 1)</a><a href="#s2"><b>L’addio</b>La ragazza piange, Saffo risponde (vv. 2-8)</a><a href="#s4"><b>Prima</b>I giorni felici richiamati alla memoria (vv. 9-29)</a></div>
+<div class="due"><div><p>Una ragazza ha lasciato il gruppo. Il dolore è tale che la morte sembra preferibile, e a soffrire di più è certamente la poetessa.</p>
+<p>Eppure la partenza era prevista: fa parte dello scopo stesso del tiaso. Per questo il dolore si fa più contenuto, e Saffo consola e incoraggia la ragazza verso la sua nuova vita.</p></div>
+<div><blockquote lang="grc">χαίροισ’ ἔρχεο κἄμεθεν<br>μέμναισ’</blockquote><p>In Omero, Nausicaa saluta Odisseo chiedendogli di ricordarsi di lei (<i>Odissea</i> 8, 461 s.). Lì chi soffre di più chiede di restare nella memoria dell’altro; qui è Saffo a chiederlo, e a offrire in cambio i ricordi.</p></div></div>
+<p style="margin-top:28px;max-width:70ch">Terminata l’iniziazione, la ragazza lascia il tiaso per tornare nel mondo esterno e diventare moglie e madre. Per Saffo l’amore si fa allora sofferenza e poi ricordo di giorni felici, che solo la memoria può recuperare: succede nel fr. 94 e nel fr. 96. Il nostro frammento, però, non dice perché la ragazza parta: le nozze sono la spiegazione più diffusa, non un dato del testo.</p>
+<div class="dialogo">
+<div class="voce lei"><small>La ragazza, vv. 4-5</small><p class="g" lang="grc">ᾤμ’ ὠς δεῖνα πεπ[όνθ]αμεν,<br>Ψάπφ’, ἦ μάν σ’ ἀέκοισ’ ἀπυλιμπάνω.</p><p>Ahimè, come sono tremende le cose che soffriamo, o Saffo, e davvero controvoglia ti lascio.</p></div>
+<div class="voce saffo"><small>Saffo, vv. 7-8</small><p class="g" lang="grc">χαίροισ’ ἔρχεο κἄμεθεν<br>μέμναισ’, οἶσθα γὰρ ὤς ‹σ›ε πεδήπομεν·</p><p>Rallegrandoti vai e di me ricordati, sai infatti come ti stavamo vicino.</p></div></div>
+<p>Al «soffriamo» del v. 4 (πεπόνθαμεν) risponde al v. 11 lo stesso verbo, πάσχω, rovesciato in positivo: ἐπάσχομεν, le cose belle che «provavamo». La consolazione sta tutta in questo passaggio.</p></section>
+
+<style>#ricordi{background:var(--notte);color:var(--lino)}
+.immagini{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:30px}
+.immagini button{display:flex;flex-direction:column;align-items:center;padding:14px 6px;border-bottom:4px solid #ffffff22;min-width:0}
+.immagini svg{width:100%;aspect-ratio:1;filter:drop-shadow(0 8px 6px #0008);transition:transform .25s}
+.immagini button:hover svg{transform:translateY(-6px)}
+.immagini button[aria-pressed=true]{border-color:var(--croco);background:#ffffff10}
+.immagini b{font:400 20px/1.2 var(--gr);margin-top:8px}.immagini small{color:#bfb2d4;font-size:15px}
+.racconto{margin-top:26px;min-height:150px}.racconto h3{color:#f0c45f}.racconto .pill{color:#fff;border-color:#bfb2d4;margin-top:16px}
+@media(max-width:760px){.immagini{grid-template-columns:repeat(3,1fr)}}</style>
+<section id="ricordi"><h2>I ricordi</h2>
+<p>Saffo riannoda i ricordi per entrambe, ma forse più per sé: una vita in comune fatta di raffinata sensualità, che torna attraverso la vista, l’olfatto e il tatto. Scegliete un’immagine.</p>
+<div class="immagini" id="immagini"></div>
+<div class="racconto" id="racconto" aria-live="polite"></div></section>
+
+<style>.legenda{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 10px}
+.strofa{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;padding:26px 0;border-top:1px solid #cdc4dc}
+.strofa h3{grid-column:1/-1;margin:0}
+.greco{font:400 clamp(21px,2.1vw,27px)/1.85 var(--gr)}
+.w{font:inherit;padding:0 1px;border-bottom:2px dotted #8d7cae;border-radius:2px}.w:hover,.w.on{background:#ddd3ee}
+body.f-v .v-w,body.f-c .c-w,body.f-e .e-w,body.f-a .a-w,body.f-r .r-B,body.f-r .r-U{border-bottom-style:solid}
+body.f-v .v-w{background:#f9dc7e}body.f-c .c-w{background:#bfe0bd}body.f-e .e-w{color:#b3141f;background:#fbdfe0}body.f-a .a-w{color:#1438c4;background:#dde4fb}
+body.f-v.f-e .v-w.e-w{background:#f9dc7e}body.f-r .r-B{font-weight:700;background:#e4d6f5}body.f-r .r-U{text-decoration:underline;text-underline-offset:6px;background:#f2d9e6}
+.trad{white-space:pre-line}.trad [data-t].on{background:#f9dc7e;border-radius:3px;box-shadow:0 0 0 3px #f9dc7e}.w.on{outline:2px solid var(--viola)}details{margin-top:14px;font-size:18px}summary{cursor:pointer;color:var(--rosa);font-weight:700}details p{margin-top:6px}
+#analisi{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:8;width:min(760px,94vw);background:var(--notte);color:var(--lino);border-radius:8px;padding:16px 20px;box-shadow:0 14px 40px #0007;display:flex;gap:18px;align-items:start}
+#analisi b{font:400 30px/1.3 var(--gr);color:#f0c45f}#analisi div{flex:1}#analisi small{display:block;color:#bfb2d4;font-size:16px}
+@media(max-width:760px){.strofa{grid-template-columns:1fr;gap:14px}}</style>
+<section id="testo"><h2>Il testo</h2>
+<p>Toccate una parola greca: compare l’analisi e si illumina il punto corrispondente della nostra traduzione. I pulsanti colorano le categorie che avete evidenziato nel documento.</p>
+<div class="legenda" id="legenda"></div><div id="strofe"></div></section>
+<div id="analisi" hidden role="status"><div><b id="a-w" lang="grc"></b><small id="a-c"></small><p id="a-t"></p><p id="a-i" style="margin-top:8px;color:#f0c45f"></p></div><button id="a-x">Chiudi</button></div>
+
+<style>#confronto{background:var(--carta)}.scelta{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.tre{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.tre p{white-space:pre-line}
+.punti{margin-top:40px;border-collapse:collapse;width:100%;font-size:18px}.punti th,.punti td{text-align:left;padding:10px 12px 10px 0;border-top:1px solid #cdc4dc;vertical-align:top}.punti th{color:var(--viola)}
+.scorri{overflow-x:auto}@media(max-width:760px){.tre,#profili{grid-template-columns:1fr!important}}</style>
+<section id="confronto"><h2>Tre traduzioni</h2>
+<p>Scegliete i versi: le tre rese compaiono affiancate. La traduzione del libro non segue il greco riga per riga, quindi i confini delle strofe sono approssimati.</p>
+<div class="due" style="grid-template-columns:repeat(3,1fr);margin:24px 0 10px" id="profili">
+<div><h3>La nostra: la più vicina al greco</h3><p>Segue l’ordine e le forme dell’originale, anche a costo di un italiano meno scorrevole. Le parentesi mostrano ciò che abbiamo aggiunto.</p></div>
+<div><h3>Il libro: la più letteraria</h3><p>Volge il greco in endecasillabi. Per il ritmo amplia e riformula («mi si spezza il cuore») e riempie anche i punti incerti.</p></div>
+<div><h3>Neri: un altro testo greco</h3><p>Traduce una sua edizione, che integra molto meno. Dove il nostro testo ha una congettura, spesso la sua resa ha i puntini.</p></div></div>
+<h3 style="margin-top:28px">Verso per verso</h3><div class="scelta" id="scelta"></div>
+<div class="tre"><div><h3>La nostra</h3><p id="t0"></p></div><div><h3>Libro di testo</h3><p id="t1"></p></div><div><h3>Camillo Neri</h3><p id="t2"></p></div></div>
+<p id="diff" style="margin-top:18px;border-left:4px solid var(--croco);padding-left:16px"></p>
+<div class="scorri"><table class="punti"><tr><th>Greco</th><th>La nostra</th><th>Libro</th><th>Neri</th></tr>
+<tr><td lang="grc">ἀδόλως (v. 1)</td><td>francamente</td><td>senza fingere</td><td>certo</td></tr>
+<tr><td lang="grc">πεδήπομεν (v. 8)</td><td>ti stavamo vicino</td><td>t’amammo</td><td>ci stavi a cuore</td></tr>
+<tr><td lang="grc">βασιληίῳ (v. 20)</td><td>da re</td><td>olio da re</td><td>degno di re</td></tr>
+<tr><td lang="grc">ἐξίης πόθον (v. 23)</td><td>appagavi il desiderio</td><td>placavi spasimi d’amore</td><td>scacciavi il desiderio</td></tr></table></div><h3 style="margin-top:44px">Dove il testo di Neri è diverso</h3><div class="scorri"><table class="punti"><tr><th>Verso</th><th>Libro di testo</th><th>Edizione Neri</th></tr>
+<tr><td>11</td><td lang="grc">ὄσ[σα μόλθακα]</td><td>lacuna: manca «tenere»</td></tr><tr><td>14</td><td lang="grc">κά[ρᾳ σῷ]</td><td>lacuna: manca «sul tuo capo»</td></tr>
+<tr><td>17</td><td lang="grc">ἠ[αρίνων]</td><td>lacuna: manca «primaverili»</td></tr><tr><td>24</td><td lang="grc">[γάμος]</td><td>lacuna: mancano le «nozze»</td></tr>
+<tr><td>27</td><td lang="grc">[χ]όρος</td><td>lacuna: manca la «danza»</td></tr><tr><td>28</td><td lang="grc">[κροτάλων]</td><td>lacuna: resta solo «suono»</td></tr></table></div></section>
+
+<section id="oggi"><h2>E oggi?</h2><div class="due">
+<div><h3>Partire</h3><p>La ragazza lascia il gruppo perché comincia una nuova fase. Succede anche a noi con la fine del liceo o un anno all’estero: un distacco previsto fa meno male?</p>
+<h3 style="margin-top:22px">Ricordare</h3><p>Noi affidiamo i ricordi a foto e chat. Saffo li affida a fiori, profumi e gesti, e alle parole. Che cosa resta di più?</p></div>
+<div><h3>Salutare</h3><p>Saffo non trattiene la ragazza: le dice di andare lieta e di ricordare. È un modo di voler bene che riconosciamo ancora?</p>
+<h3 style="margin-top:22px">La distanza</h3><p>Il tiaso era una comunità con riti e regole che oggi non abbiamo. Il sentimento ci è vicino, il mondo in cui nasce molto meno.</p></div></div></section>
+
+<script>
+const $=id=>document.getElementById(id);
+// cats: v verbo, e eolico, c congiunzione, a avverbio, B e U elementi correlati
+const S=[["vv. 1-2", [[["Τεθνάκην", "vB", "Infinito perfetto di θνήσκω (att. τεθνηκέναι): «essere morta», uno stato e non l’atto di morire."], ["δ’", "c", "Per δέ: particella che lega o contrappone. Qui mostra che prima c’era almeno un altro verso."], ["ἀδόλως", "a", "Avverbio: «senza inganno» (ἀ privativo + δόλος)."], ["θέλω·", "vB", "Presente, 1ª singolare: «voglio» (att. anche ἐθέλω)."]], [["ἄ", "e", "Articolo con valore di pronome (att. ἡ): «lei»."], ["με", "", "Accusativo del pronome di 1ª persona: «me», oggetto di κατελίμπανεν."], ["ψισδομένα", "ve", "Participio presente del raro ψίζομαι, «piangere» (att. ψιζομένη)."], ["κατελίμπανεν", "ve", "Imperfetto di καταλιμπάνω, corrisponde a καταλείπω: «abbandonava»."]]], "{3:Voglio} {2:francamente} {0:essere morta}:\n{4:lei} {6:piangendo} {5:mi} {7:abbandonava},", "Lo dico senza fingere: vorrei\nessere morta. Lei si separava\nda me piangendo e fra molte parole", "voglio certo essere morta;\ne tra i singhiozzi lei mi abbandonava e", "«Francamente» rende ἀδόλως, «senza inganno». «Essere morta» conserva il perfetto τεθνάκην.", "ἀδόλως: «francamente», «senza fingere», «certo». Solo il libro fa sentire l’idea di «inganno»."], ["vv. 3-5", [[["πόλλα", "", "Neutro plurale, anche avverbiale: «molte cose» oppure «molto, spesso»."], ["καὶ", "c", "«E», qui «anche»."], ["τόδ’", "", "Dimostrativo: «questo», anticipa il discorso diretto."], ["ἔειπέ", "vB", "Aoristo II di un verbo di dire, forma epica per εἶπε: «disse»."], ["[μοι·", "B", "Dativo del pronome di 1ª persona: «a me». Integrato."]], [["ᾤμ’", "a", "Esclamazione di dolore, per οἴμοι: «ahimè»."], ["ὠς", "", "Esclamativo (att. ὡς): «come»."], ["δεῖνα", "", "Neutro plurale di δεινός (att. δεινά): «cose tremende»."], ["πεπ[όνθ]αμεν,", "v", "Perfetto di πάσχω, 1ª plurale: «abbiamo sofferto, soffriamo»."]], [["Ψάπφ’,", "", "Vocativo di Ψάπφω: la poetessa si nomina per bocca della ragazza."], ["ἦ μάν", "e", "Formula asseverativa di origine omerica: «davvero»."], ["σ’", "", "Per σε: «te»."], ["ἀέκοισ’", "", "Participio/aggettivo femminile (att. ἄκουσα): «contro voglia»."], ["ἀπυλιμπάνω.", "ve", "Presente, per ἀπολιμπάνω: «ti lascio»."]]], "{0:e molte cose} (fra cui) {1:anche} {2:questo} {4:mi} {3:disse}:\n{5:Ahimè}, {6:come} (sono) {7:tremende} (le cose che) {8:soffriamo},\n{9:o Saffo}, e {10:davvero} {12:controvoglia} {11:ti} {13:lascio}.", "mi diceva anche queste: «Ah, quale pena\ntremenda noi soffriamo, o Saffo mia,\ned a lasciarti mi si spezza il cuore».", "tra molto altro mi disse:\n«Saffo, quanto soffriamo,\ndavvero contro voglia io ti lascio».", "Le parentesi rendono visibile ciò che in italiano va aggiunto. «Controvoglia» traduce ἀέκοισα senza aggiungere immagini.", "ἀέκοισα: «controvoglia» per noi, «contro voglia» per Neri; il libro cambia immagine: «mi si spezza il cuore»."], ["vv. 6-8", [[["Τὰν", "U", "Articolo con valore di pronome (att. τήν): «a lei»."], ["δ’", "c", "Per δέ: segna il cambio di interlocutrice."], ["ἔγω", "", "«Io» (att. ἐγώ), con l’accento ritratto tipico dell’eolico."], ["τάδ’", "", "Neutro plurale del dimostrativo: «queste cose»."], ["ἀμειβόμαν·", "veU", "Imperfetto medio di ἀμείβομαι (att. ἠμειβόμην): «rispondevo»."]], [["χαίροισ’", "ve", "Participio di χαίρω (att. χαίρουσα): «lieta». Per alcuni è solo un saluto, come il latino vale."], ["ἔρχεο", "ve", "Imperativo presente di ἔρχομαι: «va’»."], ["κἄμεθεν", "e", "Crasi di καὶ ἐμέθεν: «e di me»."]], [["μέμναισ’,", "ve", "Imperativo perfetto medio di μιμνήσκω: «ricordati»."], ["οἶσθα", "v", "Perfetto di οἶδα, 2ª singolare: «sai»."], ["γὰρ", "c", "«Infatti»."], ["ὤς", "c", "«Come, quanto»."], ["‹σ›ε", "", "«Te»: il sigma è restituito dagli editori."], ["πεδήπομεν·", "ve", "Imperfetto di μεθέπω (πεδά = μετά): da «seguire» a «avere a cuore»."]]], "{1:Ε} {2:io} {0:le} {4:rispondevo} {3:queste cose}:\n{5:rallegrandoti} {6:vai} e {7:di me} {8:ricordati}, {9:sai} {10:infatti} {11:come} {12:ti} {13:stavamo vicino}.", "E io le rispondevo: «Va’, sii lieta\ne ricordami sempre. Lo sai bene\nquanto t’amammo. E se non vuoi, sarò", "Ed io le rispondevo:\n«Va’ e sta’ bene, e ricordati\ndi me: ché sai quanto ci stavi a cuore.", "«Rallegrandoti» conserva il participio χαίροισα; «stavamo vicino» resta vicino al senso di «seguire» e mantiene il plurale.", "πεδήπομεν: «stavamo vicino», «t’amammo», «ci stavi a cuore». Il libro aggiunge anche «sempre»."], ["vv. 9-11", [[["αἰ", "e", "Per εἰ: «se»."], ["δὲ", "c", "«Invece, ma»."], ["μή,", "", "Negazione: «se no», cioè se non ricordi."], ["ἀλλά", "c", "«Ebbene, allora»: apre la conseguenza."], ["σ’", "", "Per σε: «ti»."], ["ἔγω", "", "«Io»."], ["θέλω", "v", "«Voglio»: lo stesso verbo del v. 1, ora rivolto alla vita."]], [["ὄμναισαι", "ve", "Infinito aoristo di ἀναμιμνήσκω (att. ἀναμνῆσαι): «ricordare»."], ["[… (.)]. [..(.)].ε̣αι", "", "Lacuna: si leggono solo le ultime lettere di una parola. Le integrazioni proposte non convincono."]], [["ὄσ[σα", "U", "«Quante cose» (ὅσα)."], ["μόλθακα]", "U", "«Tenere» (att. μαλθακά): in gran parte integrato."], ["καὶ", "c", "«E»."], ["κάλ’", "U", "«Belle»."], ["ἐπάσχομεν·", "v", "Imperfetto di πάσχω in senso positivo: «provavamo»."]]], "{0:Se} {1:invece} {2:no}, {3:ma} {5:io} {4:ti} {6:voglio} {7:ricordare}{8:…} {9:quante cose} {10:tenere} {11:e} {12:belle} {13:provavamo}.", "io sola a ricordarti, a ricordare\ngli istanti dolci e teneri goduti", "Se no, io voglio almeno\nrichiamarti alla mente …\n… e belle esperienze facevamo;", "«Provavamo» sceglie il senso positivo di πάσχω, opposto a «soffriamo» del v. 4.", "ἐπάσχομεν: «provavamo», «goduti», «facevamo esperienze». Neri lascia i puntini dove il testo manca."], ["vv. 12-14", [[["πό[λλοις", "", "Accusativo plurale eolico (att. πολλούς): «molte». Il supplemento πόλλοις γὰρ στεφάνοις è di Wilamowitz."], ["γὰρ", "c", "«Infatti»: introduce gli esempi."], ["στεφάν]οις", "", "Accusativo plurale (att. στεφάνους): «corone»."], ["ἴων", "", "Genitivo plurale di ἴον: «di viole»."]], [["καὶ", "c", "«E»."], ["βρ[όδων", "e", "Eolico per ῥόδων: «di rose». Integrazione di Schubart e Sitzler, come κροκίων."], ["κρο]κίων", "", "«Di crochi»: congettura (altri: σφακίων, «di salvie»). La congettura è di Schubart e Sitzler."], ["τ’", "c", "Per τε: «e»."], ["ὔμοι", "e", "Per ὁμοῦ: «insieme»."]], [["κά[ρᾳ", "", "Dativo di κάρα: «sul capo». Integrato. L’integrazione κάρᾳ σῷ è di Perrotta."], ["σῷ]", "B", "«Tuo», integrato."], ["πὰρ", "", "Per παρά: «presso, accanto a»."], ["ἔμοι", "", "«A me» (att. ἐμοί)."], ["π‹ε›ρεθήκα‹ο›", "vB", "Aoristo medio di περιτίθημι (att. περιέθου): «ti mettesti intorno». La forma è una correzione di Jurenka e Blass."]]], "{1:infatti} {0:molte} {2:corone} {3:di viole}\n{4:e} {5:di rose} e {6:di crochi} (zafferano) {8:insieme} {13:ponesti} {9:sul capo} {11:accanto a} {12:me},", "quando mi stavi accanto e sul tuo capo\nmettevi molti cèrcini di viole\ne rose e crochi, e intorno al collo tenero", "molti serti di viole\ne di rose, con crochi (?)\n… accanto a me tu ti cingesti", "«Zafferano» spiega «crochi». «Accanto a me» conserva πὰρ ἔμοι.", "π‹ε›ρεθήκαο: «ponesti», «mettevi», «ti cingesti». Neri segna con (?) i crochi e non ha «sul tuo capo»."], ["vv. 15-17", [[["καὶ", "c", "«E»."], ["πόλλαις", "eB", "Accusativo plurale (att. πολλάς): «molte»."], ["ὐπαθύμιδας", "B", "Ghirlande da portare al collo (att. ὑποθυμίδας)."]], [["πλέκταις", "B", "Accusativo plurale (att. πλεκτάς), da πλέκω: «intrecciate»."], ["ἀμφ’", "U", "«Intorno a»."], ["ἀπάλᾳ", "eU", "«Delicato» (att. ἁπαλῇ): parola chiave di Saffo."], ["δέρᾳ", "U", "«Collo» (att. δέρῃ)."]], [["ἀνθέων", "", "Genitivo plurale di ἄνθος (att. ἀνθῶν): «di fiori»."], ["ἠ[αρίνων]", "", "«Primaverili»: integrazione di Blass. È proposta da Blass; altri: ἔβαλες (Theander), ἐράτων (Schubart)."], ["πεποημμέναις", "ve", "Participio perfetto di ποιέω in forma eolica (att. πεποιημένας): «fatte»."]]], "{0:e} {1:molte} {2:ghirlande}\n{3:intrecciate} {4:attorno} al {5:delicato} {6:collo},\n{9:fatte} {7:di fiori} {8:primaverili}", "intrecciavi ghirlande di corolle,\ndono di primavera. Quante volte", "e pur molte ghirlande\nal tuo tenero collo\nintrecciate … fatte di fiori", "«Primaverili» accoglie l’integrazione di Blass; «delicato» rende ἀπαλός, parola cara a Saffo.", "ἠαρίνων: «primaverili», che il libro dilata in «dono di primavera»; Neri non lo integra."], ["vv. 18-20", [[["καὶ", "c", "«E»."], ["πόλλῳ", "e", "Per πολλῷ: «con molto»."], ["[ ]. μύρῳ", "", "Dativo di μύρον: «unguento»."]], [["βρενθείῳ.[ ]ρυ[..]ν", "", "βρενθεῖον è un profumo pregiato di fiori; il resto del verso è perduto."]], [["ἐξαλείψαο", "ve", "Aoristo medio di ἐξαλείφω: «ti ungesti»."], ["κα[ὶ", "c", "«E»."], ["βασ]ιληίῳ", "e", "«Regale»: un unguento pregiato, che Plinio collega ai re di Persia."]]], "{0:e} {1:con molto} {2:unguento}\n{3:profumato}\n{4:ti ungesti}, {5:e anche} con uno {6:da re},", "désti luce al tuo corpo con unguenti\nprofumati di fiori e con prezioso\nolio da re. Poi, stesa sopra morbide", "e … con unguento\nprezioso … e\ndegno di re tutta ti cospargesti,", "Tra «unguento» e «profumo» scegliamo «unguento», perché ci si ungeva. «Da re» rende βασιληίῳ alla lettera ed è chiaro anche in italiano.", "βασιληίῳ: «da re» per noi, «prezioso olio da re» per il libro, «degno di re» per Neri. Il libro aggiunge la «luce» sul corpo."], ["vv. 21-23", [[["καὶ", "c", "«E»."], ["στρώμν[αν", "eU", "Coltre, giaciglio: qui con valore di genitivo plurale."], ["ἐ]πὶ", "", "«Su»."], ["μολθάκαν", "eU", "«Morbidi» (att. μαλθακῶν)."]], [["ἀπάλαν", "eU", "Genitivo plurale (att. ἁπαλῶν): «delicate», con νεανίδων."], ["παρ.[ ]ονων", "", "Parole in gran parte perdute: non se ne ricava un senso sicuro. Secondo una ricostruzione qui c’era un richiamo a Sardi, capitale della Lidia, allora importante per Lesbo sul piano culturale e commerciale."]], [["ἐξίης", "ve", "2ª singolare di ἐξίημι: «scacciavi, appagavi»."], ["πόθο[ν", "", "«Desiderio»: la mancanza di chi è assente o non ancora raggiunto."], ["νεα]νίδων", "", "«Di fanciulle»: integrata."]]], "{0:e} {2:su} un {3:morbido} {1:letto}\n{5:…}\n{6:appagavi} {7:il desiderio}\n{4:di delicate} {8:fanciulle}", "coltri, placavi spasimi d’amore\ndi fanciulle; né nozze o sacri riti", "e su giacigli morbidi\ndi tenere …\nscacciavi il desiderio …", "«Appagavi» conserva la seconda persona di ἐξίης, riferita alla ragazza; «delicate» va con «fanciulle», come ἀπάλαν con νεανίδων. I puntini segnano ciò che è perduto.", "ἐξίης πόθον: «appagavi», «placavi spasimi d’amore», «scacciavi il desiderio»."], ["vv. 24-26", [[["κωὔτε", "", "Crasi di καὶ οὔτε: «e né»."], ["τις", "B", "«Qualche»: con la negazione, «nessuna»."], ["[γάμος.]…", "B", "«Nozze, festa nuziale»: integrazione di Bowra."], ["τι", "U", "Indefinito in un punto lacunoso."]], [["ἶρον", "U", "Eolico per ἱερόν: «rito» o «santuario»."], ["οὐδ’", "c", "Per οὐδέ: «né»."], ["ὐ[ ]", "", "Inizio di parola perduta."]], [["ἔπλετ’", "v", "Aoristo medio, 3ª singolare, di πέλω: «c’era»."], ["ὄππ[οθεν", "a", "«Da dove»."], ["ἄμ]μες", "e", "Eolico per ἡμεῖς: «noi»."], ["ἀπέσκομεν", "v", "Imperfetto iterativo di ἄπειμι: «eravamo assenti»."]]], "{0:e non} (crasi per καὶ οὔτε) {7:c’era} {1:alcuna} {2:festa nuziale}\n{5:nè} alcun {4:rito sacro}\n(nè) {8:da dove} {9:noi} {10:eravamo assenti}", "c’erano, ove non fossimo anche noi.", "e non c’era … né tempio\nalcuno, né …\nda dove noi restassimo lontani,", "La serie di negazioni resta come nel greco, con «nozze» integrato.", "γάμος: «festa nuziale» per noi, «nozze» per il libro; in Neri è lacuna."], ["vv. 27-29", [[["οὐκ", "", "Negazione: «non»."], ["ἄλσος.[…", "", "«Bosco sacro»: una delle poche parole sicure."], ["χ]όρος", "", "«Danza, coro»: integrazione di Lobel e Page."]], [["… [κροτάλων]", "", "«Dei crotali», strumenti a percussione: integrazione di Theander."], ["ψόφος", "", "«Strepito, suono»."]], [["]…οιδιαι", "", "Lettere finali di una parola perduta."]]], "{0:non} {1:bosco sacro}... non {2:danza}\n...{4:lo strepito} {3:dei crotali}\n....", "Non c’era bosco sacro o danza, in cui\nnon si udisse lo strepito dei cròtali\n…", "non boschetto …\n… suono …\n…", "I puntini lasciano vedere le lacune invece di riempirle.", "κροτάλων: presente nella nostra e nel libro; Neri lascia solo «suono»."]];
+const NOMI={v:'verbo',e:'forma eolica',c:'congiunzione',a:'avverbio',r:'elemento correlato'};
+const word=(t,i)=>{const [w,c]=t,cl=[...c].map(k=>k=='B'||k=='U'?'r-'+k:k+'-w').join(' ');return `<button class="w ${cl}" data-i="${i}">${w}</button>`};
+const ital=x=>x.replace(/\{([\d,]+):([^}]*)\}/g,'<span data-t="$1">$2</span>');
+$('strofe').innerHTML=S.map((s,i)=>{let n=0;return `<article class="strofa" id="s${i+1}" data-s="${i}"><h3>${s[0]}</h3><div class="greco" lang="grc">${s[1].map(l=>`<p>${l.map(t=>word(t,n++)).join(' ')}</p>`).join('')}</div><div><p class="trad">${ital(s[2])}</p><details><summary>Perché così</summary><p>${s[5]}</p></details></div></article>`}).join('');
+for(const [k,n] of [['v','Verbi'],['e','Forme eoliche'],['c','Congiunzioni'],['a','Avverbi'],['r','Elementi correlati']]){const b=document.createElement('button');b.className='pill';b.textContent=n;b.setAttribute('aria-pressed','false');b.onclick=()=>b.setAttribute('aria-pressed',document.body.classList.toggle('f-'+k));$('legenda').append(b)}
+let on;const chiudi=()=>{$('analisi').hidden=true;document.querySelectorAll('.on').forEach(e=>e.classList.remove('on'))};
+$('strofe').onclick=e=>{const w=e.target.closest('.w');if(!w)return;chiudi();const art=w.closest('.strofa'),s=S[art.dataset.s],t=s[1].flat()[w.dataset.i];
+w.classList.add('on');const it=[...art.querySelectorAll('[data-t]')].filter(x=>x.dataset.t.split(',').includes(w.dataset.i));it.forEach(x=>x.classList.add('on'));
+$('a-w').textContent=t[0].replace(/[·,.]+$/,'');$('a-c').textContent=[...new Set([...t[1]].map(k=>NOMI[k=='B'||k=='U'?'r':k]))].join(', ');$('a-t').textContent=t[2];
+$('a-i').textContent=it.length?'Nella nostra traduzione: «'+it.map(x=>x.textContent).join(' … ')+'»':'Nella nostra traduzione non ha una parola corrispondente.';$('analisi').hidden=false};
+$("a-x").onclick=chiudi;new IntersectionObserver(([x])=>x.isIntersecting||chiudi()).observe($("testo"));document.addEventListener('keydown',e=>e.key=='Escape'&&chiudi());
+function strofa(i){$('diff').textContent=S[i][6];[...$('scelta').children].forEach((b,j)=>b.setAttribute('aria-pressed',i==j));for(let k=0;k<3;k++)$('t'+k).textContent=k?S[i][2+k]:S[i][2].replace(/\{[\d,]+:([^}]*)\}/g,'$1')}
+S.forEach((s,i)=>{const b=document.createElement('button');b.className='pill';b.textContent=s[0];b.onclick=()=>strofa(i);$('scelta').append(b)});strofa(0);
+
+function fiore(x,y,s,t,a){let h=`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})">`;
+if(t==0){for(let i=0;i<5;i++)h+=`<ellipse cy="-8" rx="6" ry="9" fill="${i%2?'#8a6fd0':'#6f54b8'}" transform="rotate(${i*72})"/>`;h+='<circle r="3.5" fill="#f3c13c"/>'}
+else if(t==1){for(let i=0;i<5;i++)h+=`<circle cy="-7" r="8" fill="#c4486f" transform="rotate(${i*72})"/>`;h+='<circle r="9" fill="#d9628a"/><path d="M-5 1a5 5 0 1 1 9 3M-2 0a3 3 0 0 1 5-1" fill="none" stroke="#8e2448" stroke-width="1.6"/>'}
+else{for(let i=0;i<6;i++)h+=`<path d="M0 0C-7-6-5-14 0-17C5-14 7-6 0 0" fill="${i%2?'#e3a21f':'#f4bd3b'}" transform="rotate(${i*60})"/>`;h+='<path d="M0 0l-3-8M0 0l3-8" stroke="#b9461c" stroke-width="1.8"/>'}return h+'</g>'}
+const foglia=(x,y,a,s=1)=>`<path transform="translate(${x} ${y}) rotate(${a}) scale(${s})" d="M0 0C8-9 20-8 27 0C20 8 8 9 0 0" fill="#5f8763"/>`;
+let corona='';for(let i=0;i<22;i++){let a=i/22*6.283;corona+=foglia(100+66*Math.cos(a),100+66*Math.sin(a),i/22*360+(i%2?60:120))}
+for(let i=0;i<18;i++){let a=i/18*6.283,r=66+(i%2?5:-4);corona+=fiore(100+r*Math.cos(a),100+r*Math.sin(a),i%3==1?1.15:1,i%3,i*47)}
+let ghir='<path d="M22 30C20 215 180 215 178 30" fill="none" stroke="#8a6b45" stroke-width="2.5"/>';
+for(let i=0;i<=17;i++){let t=i/17,u=1-t,x=u*u*u*22+3*u*u*t*20+3*u*t*t*180+t*t*t*178,y=u*u*u*30+3*u*u*t*215+3*u*t*t*215+t*t*t*30;ghir+=foglia(x,y,i*67,.8)+fiore(x,y,.75+.45*Math.sin(t*3.14),[0,2,1][i%3],i*31)}
+const ampolla='<g transform="rotate(12 100 110)"><path d="M84 52h32v12c-8 4-8 12-2 20c22 24 28 60 14 84c-10 16-46 16-56 0c-14-24-8-60 14-84c6-8 6-16-2-20z" fill="#e8d3ac"/><path d="M76 104q24 9 48 0M68 130q32 11 64 0M70 150q30 10 60 0" stroke="#b08a52" stroke-width="4" fill="none"/><ellipse cx="100" cy="52" rx="24" ry="7" fill="#d2b27c"/><path d="M92 50l2-18h12l2 18z" fill="#8c5f38"/></g>';
+const coltre='<path d="M14 66Q60 50 100 66T186 66L180 146Q140 162 100 146T20 146Z" fill="#a83c62"/><path d="M14 66Q60 50 100 66T186 66L185 90Q140 104 100 90T15 90Z" fill="#c8577c"/><path d="M15 104Q60 90 100 105T183 104M18 126Q60 112 100 127T182 126" fill="none" stroke="#e3a21f" stroke-width="5"/>'+Array.from({length:21},(_,i)=>`<path d="M${22+i*7.8} ${147+7*Math.sin(i/20*12.57+3.14)}l-2 17" stroke="#e3a21f" stroke-width="2.5"/>`).join('');
+const altare='<circle cx="100" cy="100" r="88" fill="#f1dfc0"/><path d="M100 12a88 88 0 0 1 88 88H12a88 88 0 0 1 88-88" fill="#f6e9d2"/>'
++'<path d="M38 74L100 40L162 74Z" fill="#fbf8f1" stroke="#8a6b45" stroke-width="2.5" stroke-linejoin="round"/><circle cx="100" cy="62" r="6" fill="#ad3660"/><path d="M100 40q-7-9 0-17q7 8 0 17M38 74q-10-2-9-11q8 1 9 11M162 74q10-2 9-11q-8 1-9 11" fill="#e3a21f"/>'
++'<path d="M40 75h120v12H40z" fill="#fbf8f1" stroke="#8a6b45" stroke-width="2"/>'+[50,62,74,86,98,110,122,134,146].map(x=>'<path d="M'+x+' 78v6M'+(x+4)+' 78v6" stroke="#4f3878" stroke-width="1.6"/>').join('')
++[46,75,113,142].map(x=>'<path d="M'+(x-3)+' 88h18l-3 5h-12z" fill="#d9c7a3"/><path d="M'+x+' 93h12l1 52h-14z" fill="#fbf8f1" stroke="#8a6b45" stroke-width="1.5"/><path d="M'+(x+4)+' 95v48M'+(x+8)+' 95v48" stroke="#cbb893" stroke-width="1.5"/>').join('')
++'<path d="M36 145h128v8H36zM28 153h144v9H28z" fill="#d9c7a3" stroke="#8a6b45" stroke-width="1.5"/><path d="M90 125h20v20H90z" fill="#ad3660"/><path d="M87 121h26v5H87z" fill="#8e2448"/><path d="M100 98c10 10 9 22 0 22s-10-10-4-16c0 5 2 6 3 5c-2-4-1-8 1-11" fill="#e3a21f"/><path d="M100 110c4 5 3 9 0 9s-4-4 0-9" fill="#fbe08a"/>';
+const cipresso=(x,y,s,c,d)=>'<g transform="translate('+x+' '+y+') scale('+s+')"><path d="M-2.5 0h5v14h-5z" fill="#6b4a30"/><path d="M0 -96C13-72 19-40 15-18C12-4 7 2 0 2C-7 2-12-4-15-18C-19-40-13-72 0-96Z" fill="'+c+'"/><path d="M0-96C13-72 19-40 15-18C12-4 7 2 0 2C4-30 3-66 0-96Z" fill="'+d+'"/></g>';
+const bosco='<defs><clipPath id="tondo"><circle cx="100" cy="100" r="88"/></clipPath></defs><g clip-path="url(#tondo)"><path d="M0 0h200v200H0z" fill="#3b5a86"/><circle cx="146" cy="52" r="17" fill="#f7e6ad"/><circle cx="154" cy="46" r="15" fill="#3b5a86"/>'
++[[40,40],[68,24],[112,34],[172,88],[28,78],[94,58]].map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="1.8" fill="#fff"/>').join('')
++'<path d="M0 150Q55 118 110 145T200 135V200H0Z" fill="#55795c"/>'+cipresso(42,148,.78,'#2f5a45','#24483a')+cipresso(160,146,.9,'#2f5a45','#24483a')+cipresso(70,160,1.15,'#3f7152','#2f5a45')+cipresso(130,158,.98,'#3f7152','#2f5a45')+cipresso(101,156,.62,'#4f8460','#3f7152')
++'<path d="M0 165Q60 142 108 166T200 158V200H0Z" fill="#2c4a37"/><path d="M92 200Q112 176 96 164Q120 178 120 200Z" fill="#e7d3a6"/>'
++[[38,176],[58,184],[150,178],[168,170],[140,190]].map(([x,y],i)=>'<circle cx="'+x+'" cy="'+y+'" r="3.5" fill="'+['#d9628a','#e3a21f','#8a6fd0'][i%3]+'"/>').join('')+'</g>';
+const ATT=[['Portamento','Portare la veste con grazia e camminare con eleganza: fa parte dell’ideale aristocratico di raffinatezza.',0],
+['Ghirlande','Intrecciare fiori per sé e per le compagne: corone sul capo e collane di fiori.',['s5','vv. 12-17']],
+['Profumi','Cospargersi il corpo di unguenti preziosi, segno di bellezza curata e di legame con Afrodite.',['s7','vv. 18-20']],
+['Intimità','Affetto ed eros fanno parte della vita comune, sotto il segno della dea.',['s8','vv. 21-23']],
+['Riti','Onorare Afrodite con riti collettivi, in santuari e boschi sacri.',['s9','vv. 24-27']],
+['Canto e danza','La poesia nasce per essere cantata nel gruppo, con la musica e i cori.',['s10','vv. 27-29']]];
+ATT.forEach((x,i)=>{const b=document.createElement('button'),a=i/6*6.283-1.571;b.style.left=50+35*Math.cos(a)+'%';b.style.top=50+35*Math.sin(a)+'%';b.textContent=x[0];b.onclick=()=>att(i);$('ruota').append(b)});
+function att(i){[...$('ruota').querySelectorAll('button')].forEach((b,j)=>b.setAttribute('aria-pressed',i==j));const v=ATT[i][2];$('att').innerHTML=`<h3>${ATT[i][0]}</h3><p>${ATT[i][1]}</p><p class="nel">${v?`<a href="#${v[0]}">Leggi i versi (${v[1]})</a>`:'Di questo il fr. 94 non parla.'}</p>`}
+att(0);
+$('corona-hero').innerHTML=corona;
+const I=[
+['Le corone','vv. 12-14',corona,'Viole, rose e crochi posati sul capo, accanto alla poetessa che guarda. Il ricordo comincia dagli occhi.',5],
+['Le ghirlande','vv. 15-17',ghir,'Fiori intrecciati intorno al collo delicato. È la ragazza che si adorna, e Saffo la osserva.',6],
+['I profumi','vv. 18-20',ampolla,'L’aroma intenso degli unguenti orientali, fino a quello «regale»: la memoria passa per l’olfatto.',7],
+['Le coltri','vv. 21-23',coltre,'La morbidezza dei giacigli su cui le ragazze condividono l’intimità amorosa: la memoria del tatto.',8],
+['I riti','vv. 24-26',altare,'Feste e riti sacri a cui le due, Saffo e la sua allieva, partecipavano inseparabili.',9],
+['Bosco e musica','vv. 27-29',bosco,'Il testo è devastato, ma affiorano un bosco sacro, dove camminare insieme, e forse il suono dei crotali nella danza.',10]];
+$('immagini').innerHTML=I.map((x,i)=>`<button aria-pressed="false" data-i="${i}"><svg viewBox="0 0 200 200" aria-hidden="true">${x[2]}</svg><b>${x[0]}</b><small>${x[1]}</small></button>`).join('');
+function ricordo(i){const x=I[i];[...$('immagini').children].forEach((b,j)=>b.setAttribute('aria-pressed',i==j));$('racconto').innerHTML=`<h3>${x[0]}, ${x[1]}</h3><p>${x[3]}</p><a class="pill" href="#s${x[4]}">Leggi i versi</a>`}
+$('immagini').onclick=e=>{const b=e.target.closest('button');if(b)ricordo(+b.dataset.i)};ricordo(0);
+</script>
+</body>
+</html>
